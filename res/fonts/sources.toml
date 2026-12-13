@@ -28,7 +28,7 @@ copyright = "Copyright(c) 2017 M+ FONTS PROJECT"
 sha256 = "b95f5d41da12b616a4d7d2b153ddd4a926f7611db17c6afd82d629ccf8e9ab14"
 upstream = "https://mplus-fonts.osdn.jp/about.html (M+ FONTS, M+ 1m medium)"
 license = "M+ FONTS license: free to use, copy and distribute, with or without modification"
-license_source = "The font's own name table (nameID 13)."
+license_source = "The font's own name table (nameID 13). The upstream page could not be read: mplus-fonts.osdn.jp redirected away on 2026-12-14."
 changes = "None: the whole font is bundled. The release archive it came from was not recorded."
 
 [[font]]
@@ -51,8 +51,8 @@ version = "Version 8.900"
 copyright = "Nozomi Seto"
 sha256 = "198fa1642af9fcfeee84e00878db97a6cdaabab58735b3e1fd1e2faf5326b522"
 upstream = "https://ja.osdn.net/projects/setofont/releases/p14368 (SetoFont-SP 8.900)"
-license = "SIL Open Font License 1.1, as the SetoFont project states; not checked against the upstream page for this list"
-license_source = "Not in the font: its name table has no license record, and the repository holds no copy of the upstream license."
+license = "SIL Open Font License 1.1 (SetoFont has been under it since version 6.20, released 2014-09-24)"
+license_source = "https://forest.watch.impress.co.jp/docs/news/668464.html (the release note of 6.20, read 2026-12-14), and kose-font, which derives from SetoFont under the same license. The font's name table has no license record, and the upstream page could not be read: ja.osdn.net did not resolve on 2026-12-14."
 changes = "Cut down to the Latin letters the pinyin uses (57 glyphs). The commands were not recorded when the file was added (2020-12-19)."
 
 [[font]]
@@ -78,15 +78,3 @@ upstream = "https://github.com/be5invis/Sarasa-Gothic release v1.0.44, SarasaMon
 license = "SIL Open Font License 1.1 (see the note on the Sarasa Gothic SC entry)"
 license_source = "https://github.com/be5invis/Sarasa-Gothic/blob/main/LICENSE . The font's name table has no license record."
 changes = "Cut down with fontTools to the letters the pinyin uses (70 glyphs), letters drawn with components redrawn as plain contours, post table format 2.0, hinting dropped. The steps are in sans/README.md."
-
-[[font]]
-path = "SawarabiMincho-Regular.ttf"
-used_for = "Nothing: neither the build nor a test reads it. It is kept until someone decides to remove it."
-family = "Sawarabi Mincho"
-version = "Version 1.00"
-copyright = "Copyright 2016 The Sawarabi Mincho Project Authors."
-sha256 = "5f6442ce866656ba6d0555487af8e0bdbf02b6694ecceb05b9d2eaf2d2a7a3e6"
-upstream = "Sawarabi Mincho 1.00 (The Sawarabi Mincho Project Authors). Where the file was downloaded from was not recorded."
-license = "SIL Open Font License 1.1"
-license_source = "The font's own name table (nameID 13)."
-changes = "None recorded."
