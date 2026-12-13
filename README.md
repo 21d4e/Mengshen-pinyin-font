@@ -150,10 +150,10 @@ Thank you to the following people and repositories.
 - [@cyrus07424](https://github.com/cyrus07424)-san
 - [BPMF IVS](https://github.com/ButTaiwan/bpmfvs)
 - [kose-font](https://github.com/lxgw/kose-font)
-- [SetoFontSP](https://ja.osdn.net/projects/setofont/releases/p14368)
+- [SetoFontSP](https://web.archive.org/web/20210410132048/https://ja.osdn.net/projects/setofont/releases/p14368) (archived copy; OSDN has closed)
 - [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic)
 - [Source-Han-TrueType](https://github.com/Pal3love/Source-Han-TrueType)
-- [M+ M Type-1](https://mplus-fonts.osdn.jp/about.html)
+- [M+ M Type-1](https://web.archive.org/web/20200114105016/http://mplus-fonts.osdn.jp/about.html) (archived copy; OSDN has closed. M+ FONTS is now at [mplusfonts.github.io](https://mplusfonts.github.io))
 
 ## About
 
