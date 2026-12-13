@@ -47,6 +47,7 @@ outputs/webapp/
 
 # built font binaries (every style, so a new style needs no line here)
 outputs/*.ttf
+outputs/Mengshen-LICENSES.txt
 
 # Claude Code local state
 .claude/tmp/
