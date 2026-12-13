@@ -6,6 +6,7 @@ from pathlib import Path
 
 import pytest
 
+from mengshen.config.styles import STYLE_NAMES
 from mengshen.utils.pinyin_utils import (
     PINYIN_TONE_TO_NUMERIC,
     split_pinyin_letters,
@@ -62,7 +63,7 @@ def test_no_capitalized_readings():
         assert all(r == r.lower() for r in readings), char
 
 
-@pytest.mark.parametrize("style", ["serif", "handwritten"])
+@pytest.mark.parametrize("style", STYLE_NAMES)
 def test_every_used_letter_has_a_glyph(style):
     """Guards against letters silently dropped from the built pinyin."""
     path = Path(str(ALPHABET_JSON).format(style=style))

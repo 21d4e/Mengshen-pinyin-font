@@ -30,6 +30,7 @@ MAX_NUM_GLYPHS = 65535  # maxp.numGlyphs is a uint16
 STYLE_FILES = {
     "serif": ("serif.ttf", "Mengshen-Serif.ttf"),
     "handwritten": ("handwritten.ttf", "Mengshen-Handwritten.ttf"),
+    "sans": ("sans.ttf", "Mengshen-Sans.ttf"),
 }
 failed = False
 

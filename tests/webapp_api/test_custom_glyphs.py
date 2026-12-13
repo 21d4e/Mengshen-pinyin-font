@@ -8,6 +8,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from mengshen.config import style_named
+from mengshen.config.styles import STYLE_NAMES
 from webapp.backend.schemas import CustomGlyphRecipe, ReadingOverride
 from webapp.backend.services import custom_glyphs, glyph_composer
 from webapp.backend.services.glyph_composer import BBox, Glyph
@@ -511,7 +512,7 @@ class TestSingleStoryA:
             assert abs(mark_box[1] - body_box[3] - caron_gap) <= 1, letter
             assert glyph["advanceWidth"] == caron["advanceWidth"]
 
-    @pytest.mark.parametrize("style", ["serif", "handwritten"])
+    @pytest.mark.parametrize("style", STYLE_NAMES)
     def test_status_is_bundled(self, client, style):
         project_id = _project(client, style)
         letters = _letters(client, project_id)

@@ -11,6 +11,7 @@ import pytest
 
 from mengshen.cli.main import generate_font
 from mengshen.config import BuildInputs, FontType
+from mengshen.config.styles import STYLE_NAMES
 
 
 class TestCompletePipeline:
@@ -213,7 +214,7 @@ class TestCompletePipeline:
 
     def _create_mock_template_files(self, temp_dir, write_template):
         """Create mock template files for testing."""
-        for style in ("serif", "handwritten"):
+        for style in STYLE_NAMES:
             write_template(
                 temp_dir / "tmp" / "json" / f"template_{style}",
                 {"20013": "cid00001", "22269": "cid00002"},  # 中 国

@@ -3,7 +3,7 @@
 
     python .claude/skills/phrase-interference/scripts/check.py --fonts DIR
 
-DIR holds serif.ttf and handwritten.ttf built from this checkout
+DIR holds serif.ttf, handwritten.ttf and sans.ttf built from this checkout
 (`scripts/run.sh` builds them and calls this).
 
 Property: when every listed phrase that occurs in a text agrees on the reading
@@ -43,7 +43,7 @@ from phrase_check import Shaper
 from mengshen.phonics import phrase_source
 from mengshen.variant_glyphs import DEFAULT_READING
 
-STYLES = ("serif", "handwritten")
+STYLES = ("serif", "handwritten", "sans")
 KNOWN = SKILL / "known-findings.tsv"
 KNOWN_HEADER = "# text\texpected\tshown\tphrases (regenerate with --write-known)\n"
 
