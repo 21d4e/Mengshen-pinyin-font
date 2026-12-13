@@ -50,7 +50,7 @@ import time
 import unicodedata
 from pathlib import Path
 
-STYLES = ("serif", "handwritten")
+STYLES = ("serif", "handwritten", "sans")
 MERGED = "outputs/merged-mapping-table.txt"
 DUO = "res/phonics/duo_yin_zi"
 # phrases.txt is the single phrase table; the other names are read only for

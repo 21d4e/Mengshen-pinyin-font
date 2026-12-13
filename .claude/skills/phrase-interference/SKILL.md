@@ -40,7 +40,7 @@ From the repository root (the worktree root in `.claude/worktrees/*`). About 25 
 sh .claude/skills/phrase-interference/scripts/run.sh
 ```
 
-It builds `serif` and `handwritten` from the working tree, uncommitted edits included, into `.claude/tmp/phrase-interference/<time>/` (gitignored) and runs `scripts/check.py --fonts <that dir>`. Options after `run.sh` go to `check.py` (`--limit N`, `--styles serif`). To check fonts that are already built, for example a `verify` run, call `check.py --fonts "$RUN/build/head"` directly.
+It builds `serif`, `handwritten` and `sans` from the working tree, uncommitted edits included, into `.claude/tmp/phrase-interference/<time>/` (gitignored) and runs `scripts/check.py --fonts <that dir>`. Options after `run.sh` go to `check.py` (`--limit N`, `--styles serif`). To check fonts that are already built, for example a `verify` run, call `check.py --fonts "$RUN/build/head"` directly.
 
 The build reads `outputs/`. After a change to `phrases.txt`, `overwrite.txt` or the generation scripts, regenerate first (the commands are in `CLAUDE.md`), otherwise the fonts show the old rules.
 
@@ -53,6 +53,7 @@ One line per font, then the comparison with the known findings:
 ```text
 serif: 2249 phrases, 4130 ambiguous, 8118 checked, 0 violations
 handwritten: 2249 phrases, 4130 ambiguous, 8118 checked, 0 violations
+sans: 2249 phrases, 4130 ambiguous, 8118 checked, 0 violations
 known findings still violated: 0
 RESULT: OK (no violation beyond the known findings)
 ```

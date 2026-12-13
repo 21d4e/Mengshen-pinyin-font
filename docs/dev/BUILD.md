@@ -92,7 +92,7 @@ Run a hook by hand with `hk run pre-commit` (add `--all` for every file, `--chec
 
 ```bash
 scripts/build-fonts.sh                # both styles
-scripts/build-fonts.sh serif      # one style (or handwritten)
+scripts/build-fonts.sh serif      # one style (or handwritten, sans)
 ```
 
 The dump of each base font is kept in `tmp/json/template_<style>/` (ignored by git, about 300 MB). The next build of the same font skips the dump and writes only the glyphs that changed. Delete the directory to start from a new dump.
@@ -123,6 +123,7 @@ Dumps each base font into `tmp/json/template_<style>/` with `otfccdump --format 
 ```bash
 PYTHONPATH=src python -m mengshen.scripts.make_template_jsons --style serif
 PYTHONPATH=src python -m mengshen.scripts.make_template_jsons --style handwritten
+PYTHONPATH=src python -m mengshen.scripts.make_template_jsons --style sans
 ```
 
 #### 3. Extract the letters for the pinyin
@@ -132,6 +133,7 @@ Only a fixed-width Latin font can be used for the pinyin.
 ```bash
 PYTHONPATH=src python -m mengshen.scripts.retrieve_latin_alphabet --style serif
 PYTHONPATH=src python -m mengshen.scripts.retrieve_latin_alphabet --style handwritten
+PYTHONPATH=src python -m mengshen.scripts.retrieve_latin_alphabet --style sans
 ```
 
 #### 4. Build the fonts
@@ -139,6 +141,7 @@ PYTHONPATH=src python -m mengshen.scripts.retrieve_latin_alphabet --style handwr
 ```bash
 PYTHONPATH=src python -m mengshen.cli.main -t serif     # outputs/Mengshen-Serif.ttf
 PYTHONPATH=src python -m mengshen.cli.main -t handwritten   # outputs/Mengshen-Handwritten.ttf
+PYTHONPATH=src python -m mengshen.cli.main -t sans          # outputs/Mengshen-Sans.ttf
 ```
 
 `scripts/check-built-fonts.sh` checks the built fonts (the GSUB parses and every reading shows). CI runs it on each pull request and before a release.
