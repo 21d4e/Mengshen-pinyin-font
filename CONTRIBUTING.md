@@ -90,4 +90,4 @@ A style is a base font for the characters and a font for the pinyin letters.
 
 ## Language
 
-Issues and pull requests are welcome in English, Japanese or Chinese. Commit subjects and pull request titles are in English.
+Write issues, pull request descriptions and comments in any language you like. Only commit subjects and pull request titles are in English, because they become the changelog.
