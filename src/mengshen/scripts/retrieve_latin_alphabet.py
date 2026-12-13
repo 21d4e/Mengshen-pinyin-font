@@ -35,6 +35,44 @@ REQUIRED_ALPHABET = [c for c in ALPHABET if c not in OPTIONAL_ALPHABET]
 UNICODE_ALPHABET = [ord(c) for c in ALPHABET]
 
 
+class PinyinLetterError(ValueError):
+    """The font's letters cannot be laid out as pinyin."""
+
+
+def check_letters(alphabet_glyphs: FontTable) -> None:
+    """Raise PinyinLetterError for letters the pinyin layout would break.
+
+    Pinyin is laid out with every letter at one width, and a letter is
+    copied by its own contours, so a letter drawn with components (í as a
+    stem and a mark) would lose them.
+    """
+    with_components = [
+        letter for letter, glyph in alphabet_glyphs.items() if glyph.get("references")
+    ]
+    if with_components:
+        raise PinyinLetterError(
+            "The pinyin letters must be drawn with their own contours, but "
+            f"these are drawn with components: {' '.join(with_components)}. "
+            "Decompose them in the letter font."
+        )
+
+    letters_by_width: dict[float, list[str]] = {}
+    for letter, glyph in alphabet_glyphs.items():
+        width = glyph["advanceWidth"]
+        if not isinstance(width, int | float):
+            raise PinyinLetterError(f"The letter {letter} has no advance width.")
+        letters_by_width.setdefault(width, []).append(letter)
+    if len(letters_by_width) > 1:
+        widths = "; ".join(
+            f"{width:g}: {' '.join(letters)}"
+            for width, letters in sorted(letters_by_width.items())
+        )
+        raise PinyinLetterError(
+            "The pinyin letters must come from a fixed-width font, but their "
+            f"advance widths differ ({widths})."
+        )
+
+
 class LatinAlphabetRetriever:
     """Retrieves Latin alphabet glyphs for pinyin display from fonts."""
 
@@ -84,6 +122,8 @@ class LatinAlphabetRetriever:
         """Write the pinyin letters of the font to `output` and return them.
 
         otfccdump dumps the font into a temporary directory, which is removed.
+        Letters the pinyin layout would break raise PinyinLetterError, and
+        nothing is written.
         """
         with tempfile.TemporaryDirectory() as work:
             dump = Path(work) / "font.json"
@@ -94,6 +134,7 @@ class LatinAlphabetRetriever:
 
         alphabet_glyphs = self.filter_alphabet_glyphs(cmap_table, glyf_table)
         alphabet_glyphs = self.add_bundled_glyphs(alphabet_glyphs, source_font_name)
+        check_letters(alphabet_glyphs)
         output.write_bytes(orjson.dumps(alphabet_glyphs, option=orjson.OPT_INDENT_2))
         return alphabet_glyphs
 

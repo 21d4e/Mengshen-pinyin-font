@@ -350,6 +350,8 @@ export const en: Resources = {
   errors: {
     only_ttf_otf: 'Only .ttf / .otf files are supported',
     pinyin_missing_glyphs: 'Pinyin font is missing required glyphs: {{glyphs}}',
+    pinyin_not_fixed_width:
+      'The pinyin font must be fixed-width, but its letters have different advance widths ({{widths}})',
     invalid_font: 'Could not read the font file',
     glyph_count_exceeded:
       'Too many glyphs ({{count}}). The limit is around 65,000',

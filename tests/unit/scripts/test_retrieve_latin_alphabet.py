@@ -9,7 +9,10 @@ from typing import override
 import pytest
 
 from mengshen.config import ProjectPaths
-from mengshen.scripts.retrieve_latin_alphabet import LatinAlphabetRetriever
+from mengshen.scripts.retrieve_latin_alphabet import (
+    LatinAlphabetRetriever,
+    PinyinLetterError,
+)
 from mengshen.utils.shell_utils import CommandFailedError, ShellExecutor
 
 A_GLYPH = {"advanceWidth": 500, "contours": [[{"x": 0, "y": 0, "on": True}]]}
@@ -90,3 +93,37 @@ def test_a_failing_otfccdump_is_reported_as_such(tmp_path):
 
     with pytest.raises(CommandFailedError, match="otfccdump exited with status 1"):
         retriever.retrieve_alphabet("font.ttf", tmp_path / "alphabet.json")
+
+
+@pytest.mark.unit
+def test_letters_of_different_widths_stop_the_build_and_name_the_letters(tmp_path):
+    narrow = {**A_GLYPH, "advanceWidth": 242}
+    dump = {
+        "cmap": {str(ord("a")): "glyph1", str(ord("i")): "glyph2"},
+        "glyf": {"glyph1": A_GLYPH, "glyph2": narrow},
+    }
+    output = tmp_path / "alphabet.json"
+
+    with pytest.raises(PinyinLetterError, match=r"fixed-width.*242: i.*500: a"):
+        LatinAlphabetRetriever(DumpOnlyShell(dump)).retrieve_alphabet(
+            "font.ttf", output
+        )
+
+    assert not output.exists()
+
+
+@pytest.mark.unit
+def test_a_letter_drawn_with_components_stops_the_build_and_names_it(tmp_path):
+    composite = {"advanceWidth": 500, "references": [{"glyph": "glyph1", "x": 0}]}
+    dump = {
+        "cmap": {str(ord("i")): "glyph1", str(ord("í")): "glyph2"},
+        "glyf": {"glyph1": A_GLYPH, "glyph2": composite},
+    }
+    output = tmp_path / "alphabet.json"
+
+    with pytest.raises(PinyinLetterError, match="components: í"):
+        LatinAlphabetRetriever(DumpOnlyShell(dump)).retrieve_alphabet(
+            "font.ttf", output
+        )
+
+    assert not output.exists()

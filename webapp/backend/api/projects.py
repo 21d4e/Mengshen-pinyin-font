@@ -182,6 +182,17 @@ async def upload_font(project_id: str, role: FontRole, file: UploadFile) -> Proj
                     f"Pinyin font is missing required glyphs: {glyphs}",
                     glyphs=glyphs,
                 )
+            letters_by_width = font_inspector.pinyin_letter_widths(target, ALPHABET)
+            if len(letters_by_width) > 1:
+                widths = "; ".join(
+                    f"{width}: {' '.join(letters[:8])}{' …' if len(letters) > 8 else ''}"
+                    for width, letters in letters_by_width.items()
+                )
+                raise FontValidationError(
+                    "pinyin_not_fixed_width",
+                    f"Pinyin font is not fixed-width: {widths}",
+                    widths=widths,
+                )
             target = font_inspector.normalize_pinyin_font(target, ALPHABET)
     except FontValidationError as e:
         target.unlink(missing_ok=True)

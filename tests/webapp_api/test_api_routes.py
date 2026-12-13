@@ -222,6 +222,29 @@ class TestPinyinFontUpload:
             )
         assert result.status_code == 200, result.json()
 
+    def test_font_with_letters_of_different_widths_rejected(self, client, tmp_path):
+        from fontTools.ttLib import TTFont
+
+        font = TTFont(style_named("sans").alphabet_font)
+        narrow = (font.getBestCmap() or {})[ord("i")]
+        font["hmtx"][narrow] = (242, font["hmtx"][narrow][1])
+        proportional = tmp_path / "proportional.ttf"
+        font.save(proportional)
+
+        project_id = client.post("/api/projects", json={"name": "T"}).json()["id"]
+        with open(proportional, "rb") as f:
+            result = client.post(
+                f"/api/projects/{project_id}/fonts/pinyin",
+                files={"file": ("proportional.ttf", f, "font/ttf")},
+            )
+
+        assert result.status_code == 422
+        detail = result.json()["detail"]
+        assert detail["code"] == "pinyin_not_fixed_width"
+        assert detail["params"]["widths"].startswith("242: i")
+        project = client.get(f"/api/projects/{project_id}").json()
+        assert project["pinyin_font"] is None
+
 
 class TestPrepareState:
     """A project says prepare is done only while its template is on disk."""

@@ -159,7 +159,7 @@ The table that the generator hands to otfccbuild has this shape (`lookupOrder` l
 - A font holds at most 65,535 glyphs (`maxp.numGlyphs` is a uint16). The builder stops with an error when the glyf table has more (`FontConstants.MAX_GLYPHS` in `font_config.py`)
 - The glyf table is large, so the template step writes it to its own JSON file
 - Duplicately defined Chinese characters share one pinyin glyph when the base font's cmap points them at the same glyph. In serif, 兀 U+FA0C and 嗀 U+FA0D share the glyphs of U+5140 and U+55C0. In handwritten each has its own glyph and gets its own pinyin. ⺎ U+2E8E is not in the reading table; in serif's cmap it points at the same glyph as U+5140
-- The pinyin letters must come from a fixed-width Latin font, and each letter must be a plain outline: the builder places every letter at one width and copies it without its components. `tests/unit/config/test_styles.py` checks both for the built-in styles
+- The pinyin letters must come from a fixed-width Latin font, and each letter must be a plain outline: the builder places every letter at one width and copies it without its components. `tests/unit/config/test_styles.py` checks both for the built-in styles. `retrieve_latin_alphabet` stops with the letters and their widths when a font breaks either rule, and Font Studio rejects such an upload (it decomposes components itself).
 - The json of the standard python library becomes bloated and slow when converted to dict, so use [orjson](https://github.com/ijl/orjson)
     Refer to [Choosing a faster JSON library for Python](https://pythonspeed.com/articles/faster-json-library/),
     [PythonのJSONパーサのメモリ使用量と処理時間を比較してみる](https://postd.cc/memory-use-and-speed-of-json-parsers/)
