@@ -171,6 +171,11 @@ class FontPlan:
     composite_letters: bool = False
     # A letter glyph (U+0067) reaching this far below the baseline; 0 for none.
     latin_descent: int = 0
+    # Letter -> the letter it is drawn exactly like, as é without its mark
+    # is e.
+    same_shape: dict[str, str] = field(default_factory=dict)
+    # Letters whose glyph draws nothing.
+    empty_letters: Sequence[str] = ()
 
 
 def _annotated(
@@ -262,18 +267,39 @@ def _hanzi_glyphs(
 def _letter_glyphs(
     plan: FontPlan, letters: Sequence[str], glyphs: dict[str, Glyph]
 ) -> None:
-    """Adds a glyph for each letter: a box, or a body with a mark above it."""
+    """Adds a glyph for each letter: a box, or a body with a mark above it.
+    Each letter has a shape of its own inside the same bounding box: a
+    notch, or a mark, further right than the letter before."""
     if plan.composite_letters:
         glyphs["lt_body"] = _box(50, 0, 450, 380)
         glyphs["lt_mark"] = _box(150, 0, 350, 120)
-    for letter in letters:
-        if plan.composite_letters:
+    for index, letter in enumerate(letters):
+        if letter in plan.empty_letters:
+            glyphs[letter_glyph_name(letter)] = Glyph()
+        elif plan.composite_letters:
             glyphs[letter_glyph_name(letter)] = _composite(
-                [("lt_body", (1, 0, 0, 1, 0, 0)), ("lt_mark", (1, 0, 0, 1, 0, 380))],
+                [
+                    ("lt_body", (1, 0, 0, 1, 0, 0)),
+                    ("lt_mark", (1, 0, 0, 1, index - 50, 380)),
+                ],
                 glyphs,
             )
         else:
-            glyphs[letter_glyph_name(letter)] = _box(50, 0, 450, 500)
+            glyphs[letter_glyph_name(letter)] = _notched_box(index)
+    for letter, other in plan.same_shape.items():
+        glyphs[letter_glyph_name(letter)] = glyphs[letter_glyph_name(other)]
+
+
+def _notched_box(index: int) -> Glyph:
+    """The box of a letter with a small hole `index` units from its left."""
+    pen = TTGlyphPen(None)
+    for x0, y0, x1, y1 in ((50, 0, 450, 500), (100 + index, 100, 110 + index, 110)):
+        pen.moveTo((x0, y0))
+        pen.lineTo((x1, y0))
+        pen.lineTo((x1, y1))
+        pen.lineTo((x0, y1))
+        pen.closePath()
+    return pen.glyph()
 
 
 def make_font(path: Path, plan: FontPlan | None = None) -> Path:  # noqa: C901

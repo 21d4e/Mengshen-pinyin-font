@@ -280,6 +280,8 @@ Not detected:
 | `geometry/centered` | WARN | ✓ implemented | The center of the annotation is at the center of the advance width (within `center_tolerance`) |
 | `geometry/baseline-aligned` | WARN | ✓ implemented | The baselines of the annotations line up across glyphs |
 | `geometry/min-scale` | WARN | ✓ implemented | The shrink ratio of long readings is at least `min_scale` |
+| `geometry/letter-spacing` | ERROR | ✓ implemented | The letters of an annotation each take the same room, within `spacing_tolerance`: letters of different widths set at one step fail |
+| `geometry/letter-shapes` | ERROR | ✓ implemented | Every letter glyph draws something, and no two letters draw the same outline |
 | `geometry/line-gap` | WARN | ✓ implemented | With the specified line spacing, the annotations and base characters of adjacent lines do not collide |
 
 The implementation fixed the definitions of `centered`, `baseline-aligned`, `min-scale` and `line-gap` as follows.

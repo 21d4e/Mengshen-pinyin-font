@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 
 import uharfbuzz as hb
+from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont
 
@@ -54,13 +55,15 @@ class Part:
     covers there. `x` and `y` are where its origin lands (for a letter, the
     baseline); `scale` is the size it is drawn at relative to its own design:
     the smaller of its horizontal and vertical factors, so a letter squeezed
-    in one direction only counts as squeezed."""
+    in one direction only counts as squeezed. `x_scale` is the horizontal
+    factor alone: its advance is drawn that much narrower."""
 
     glyph: str
     x: float
     y: float
     box: Box
     scale: float = 1.0
+    x_scale: float = 1.0
 
 
 def union(boxes: Sequence[Box]) -> Box | None:
@@ -191,6 +194,13 @@ class FontUnderTest:
                 found[name] = (glyph.yMin, glyph.yMax)
         return found
 
+    def outline(self, glyph: str) -> tuple:
+        """What `glyph` draws, its components drawn out: equal for two
+        glyphs that look the same, and empty for one that draws nothing."""
+        pen = DecomposingRecordingPen(self.tt.getGlyphSet())
+        self.tt.getGlyphSet()[glyph].draw(pen)
+        return tuple(pen.value)
+
     def units_per_em(self) -> int:
         return int(self.tt["head"].unitsPerEm)  # ty: ignore[missing-attribute]
 
@@ -310,8 +320,9 @@ class FontUnderTest:
             self._collect(name, matrix, offset, depth, inner)
             box = union([part.box for part in inner])
             if box is not None:
-                scale = min(math.hypot(a, b), math.hypot(c, d))
-                found.append(Part(name, offset[0], offset[1], box, scale))
+                across = math.hypot(a, b)
+                scale = min(across, math.hypot(c, d))
+                found.append(Part(name, offset[0], offset[1], box, scale, across))
             return
         if not glyph.isComposite():
             if glyph.numberOfContours > 0:
@@ -326,8 +337,9 @@ class FontUnderTest:
                     max(x for x, _ in corners),
                     max(y for _, y in corners),
                 )
-                scale = min(math.hypot(a, b), math.hypot(c, d))
-                found.append(Part(name, offset[0], offset[1], box, scale))
+                across = math.hypot(a, b)
+                scale = min(across, math.hypot(c, d))
+                found.append(Part(name, offset[0], offset[1], box, scale, across))
             return
         for component in glyph.components:
             # An anchored component has no offset of its own.

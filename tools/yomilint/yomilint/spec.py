@@ -60,6 +60,9 @@ class Spec:
     # How far an annotation's baseline may be from the font's usual one, as a
     # part of the em.
     baseline_tolerance: float = 0.001
+    # How much the room between the letters of one annotation may differ,
+    # as a part of the em.
+    spacing_tolerance: float = 0.005
     # The smallest an annotation may be drawn, relative to the largest.
     min_scale: float = 0.6
     glyph_headroom: int = 500
@@ -144,6 +147,7 @@ def load_spec(path: Path) -> Spec:
         min_gap=data.get("geometry", {}).get("min_gap", 0),
         center_tolerance=data.get("geometry", {}).get("center_tolerance", 0.01),
         baseline_tolerance=data.get("geometry", {}).get("baseline_tolerance", 0.001),
+        spacing_tolerance=data.get("geometry", {}).get("spacing_tolerance", 0.005),
         min_scale=data.get("geometry", {}).get("min_scale", 0.6),
         glyph_headroom=data.get("limits", {}).get("glyph_headroom", 500),
     )
@@ -156,6 +160,7 @@ def load_spec(path: Path) -> Spec:
         spec.baseline = directory / data["ignore"]["path"]
     _in_range(spec.center_tolerance, "center_tolerance", 0, 1, high_open=True)
     _in_range(spec.baseline_tolerance, "baseline_tolerance", 0, 1, high_open=True)
+    _in_range(spec.spacing_tolerance, "spacing_tolerance", 0, 1, high_open=True)
     _in_range(spec.min_scale, "min_scale", 0, 1, low_open=True)
     if spec.profile not in PROFILES:
         known = ", ".join(sorted(PROFILES))

@@ -156,6 +156,8 @@ together (`ci-pipeline.yml` and `release.yml` call it).
 | `geometry/centered` | WARN | The center of the annotation is within `[geometry] center_tolerance` (a fraction of the em, default 0.01) of the center of the advance width |
 | `geometry/baseline-aligned` | WARN | The annotation baseline is the same across glyphs (tolerance `baseline_tolerance`, a fraction of the em, default 0.001) |
 | `geometry/min-scale` | WARN | Long readings are scaled to at least `[geometry] min_scale` (default 0.6) (relative to the most common size) |
+| `geometry/letter-spacing` | ERROR | The letters of an annotation each take the same room: the room after a letter (to the origin of the next, less its own advance) differs by at most `[geometry] spacing_tolerance` (a fraction of the em, default 0.005). Letters of different widths set at one step fail |
+| `geometry/letter-shapes` | ERROR | Every letter glyph draws something, and no two letters draw the same outline (a letter that lost its tone mark draws what the bare letter draws) |
 | `geometry/line-gap` | WARN | At the hhea line spacing, annotations are at least `min_gap` away from every glyph of the font on the adjacent line (including the parts of Latin letters below the baseline) |
 | `format/glyph-count` | WARN | The glyph count has headroom |
 | `format/tables-parse` | ERROR | fontTools can read every table |
@@ -167,8 +169,8 @@ the base character and the annotation. In a font whose spec file has no `[resolv
 whose annotation letters are not in the cmap either, they cannot split them and report nothing.
 A letter that is a composite glyph, such as a base letter and a tone mark, is still treated as one
 letter. `centered`, `baseline-aligned` and `line-gap` look only at annotations above or below the
-base character (`position` is `top` or `bottom`). `center_tolerance` and
-`baseline_tolerance` are fractions of the em (at least 0 and less than 1); a value out of range is
+base character (`position` is `top` or `bottom`), and so does `letter-spacing`. `center_tolerance`,
+`spacing_tolerance` and `baseline_tolerance` are fractions of the em (at least 0 and less than 1); a value out of range is
 a spec file error.
 Each check is defined in section 5 of the design document.
 

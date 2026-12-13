@@ -5,6 +5,7 @@ import tempfile
 from collections import Counter
 from collections.abc import Callable, Iterable, Iterator
 from dataclasses import dataclass, field
+from itertools import pairwise
 
 from fontTools.ttLib import TTFont
 
@@ -726,6 +727,87 @@ def min_scale(context: Context):
                 )
 
     yield from once_per_character(found())
+
+
+@check(
+    "geometry/letter-spacing",
+    ERROR,
+    "The letters of a reading are set a fixed step apart, so each must take "
+    "the same room: after a narrow letter there is a hole, and a wide one "
+    "runs into the next. The room after each letter of an annotation (to "
+    "the origin of the next, less its own advance) must be the same within "
+    "[geometry] spacing_tolerance.",
+)
+def letter_spacing(context: Context):
+    if not _beside_the_line(context):
+        return
+    em = context.font.units_per_em()
+    tolerance = context.spec.spacing_tolerance
+
+    def found():
+        for item in context.annotations():
+            letters = sorted(item.letters, key=lambda part: part.x)
+            room = [
+                after.x - (part.x + context.font.advance(part.glyph) * part.x_scale)
+                for part, after in pairwise(letters)
+            ]
+            if room and (max(room) - min(room)) / em > tolerance:
+                yield (
+                    item.char,
+                    (
+                        f"{item.glyph}: the room after its letters runs from "
+                        f"{min(room):.1f} to {max(room):.1f} units, "
+                        f"{(max(room) - min(room)) / em:.4f} em apart, more than "
+                        f"{tolerance:g} em"
+                    ),
+                )
+
+    yield from once_per_character(found())
+
+
+@check(
+    "geometry/letter-shapes",
+    ERROR,
+    "A reading is told by the names of its letter glyphs, so a letter that "
+    "draws nothing, or draws what another letter draws (é without its mark "
+    "is e), shows a wrong reading that every other check passes.",
+)
+def letter_shapes(context: Context):
+    # The glyphs annotations are drawn from, and those the spec names as
+    # letters: a letter that draws nothing is no part of any annotation.
+    # A glyph the cmap maps to a letter is the font's own Latin, not these.
+    names = {part.glyph for item in context.annotations() for part in item.letters}
+    resolver = None
+    for candidate in (context.resolver, context.second_resolver):
+        if isinstance(candidate, ComponentsResolver):
+            resolver = candidate
+            break
+    if resolver is None:
+        return
+    if resolver.letter_pattern is not None:
+        names |= {
+            glyph
+            for glyph in context.font.glyph_order
+            if resolver.letter_pattern.match(glyph)
+        }
+    letters: dict[str, str] = {}
+    for glyph in sorted(names, key=context.font.glyph_order.index):
+        letter = resolver.letter(glyph)
+        if letter is not None:
+            letters[glyph] = letter
+    first: dict[tuple, str] = {}
+    for glyph, letter in letters.items():
+        outline = context.font.outline(glyph)
+        if not outline:
+            yield glyph, f"the glyph of {letter} draws nothing"
+            continue
+        same = first.setdefault(outline, glyph)
+        if letters[same] != letter:
+            yield (
+                glyph,
+                f"the glyph of {letter} draws what {same}, the glyph of "
+                f"{letters[same]}, draws",
+            )
 
 
 @check(
