@@ -343,6 +343,8 @@ export const zh: Resources = {
   errors: {
     only_ttf_otf: '仅支持 .ttf / .otf 文件',
     pinyin_missing_glyphs: '拼音字体缺少必要字形：{{glyphs}}',
+    pinyin_not_fixed_width:
+      '拼音字体必须是等宽字体，但字母的宽度不一致（{{widths}}）',
     invalid_font: '无法读取该字体文件',
     glyph_count_exceeded: '字形数量过多（{{count}}）。上限约为 65,000',
     no_cmap: '该字体没有 cmap 表',

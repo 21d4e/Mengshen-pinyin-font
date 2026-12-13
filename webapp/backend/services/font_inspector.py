@@ -93,6 +93,26 @@ def pinyin_coverage(path: Path, alphabet: list[str]) -> list[str]:
         font.close()
 
 
+def pinyin_letter_widths(path: Path, alphabet: list[str]) -> dict[int, list[str]]:
+    """The alphabet letters of the font by advance width, narrowest first.
+
+    Pinyin is laid out with every letter at one width, so a font that
+    gives more than one width cannot be used for the letters.
+    """
+    font = TTFont(str(path))
+    try:
+        cmap = best_cmap(font)
+        metrics = font["hmtx"]
+        letters_by_width: dict[int, list[str]] = {}
+        for char in alphabet:
+            glyph_name = cmap.get(ord(char))
+            if glyph_name is not None:
+                letters_by_width.setdefault(metrics[glyph_name][0], []).append(char)
+        return dict(sorted(letters_by_width.items()))
+    finally:
+        font.close()
+
+
 def normalize_pinyin_font(path: Path, alphabet: list[str]) -> Path:
     """Decompose composite alphabet glyphs into contours (TrueType only).
 

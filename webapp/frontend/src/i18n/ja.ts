@@ -347,6 +347,8 @@ export const ja = {
   errors: {
     only_ttf_otf: '対応形式は .ttf / .otf のみです',
     pinyin_missing_glyphs: '拼音フォントに必要なグリフがありません: {{glyphs}}',
+    pinyin_not_fixed_width:
+      '拼音フォントは等幅でなければなりません。字によって幅が違います（{{widths}}）',
     invalid_font: 'フォントファイルを読み込めませんでした',
     glyph_count_exceeded:
       'グリフ数が多すぎます（{{count}}）。上限は 65,000 前後です',
