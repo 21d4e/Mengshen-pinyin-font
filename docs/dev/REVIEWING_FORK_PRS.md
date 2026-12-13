@@ -17,7 +17,7 @@ Approve again after each push, and read what the push changed first. A force-pus
 
 ## 2. Check the binaries by hand
 
-CI cannot tell where a font came from. For each file added under `res/fonts/`:
+CI cannot tell where a font came from. It only checks that each file under `res/fonts/` is the one `res/fonts/sources.toml` describes. For each file added:
 
 - Compare its SHA-256, or that of the upstream file it was made from, with the upstream release.
 - Read its name table (family, version, copyright, license) and compare with what the pull request says.

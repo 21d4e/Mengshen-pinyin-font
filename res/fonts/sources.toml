@@ -1,0 +1,92 @@
+# The font files this repository bundles: where each came from, under what
+# license, and what was done to it. tests/unit/repo/test_bundled_font_sources.py
+# fails when a file under res/fonts is not listed here, or is not the file an
+# entry describes (SHA-256, family, version and copyright of its name table).
+#
+# "not recorded" means the fact was not written down when the file was added
+# and has not been reconstructed. A new font must record all of it: see
+# "Adding a font file" in CONTRIBUTING.md.
+
+[[font]]
+path = "serif/SourceHanSerifCN-Regular.ttf"
+used_for = "The characters of the serif style."
+family = "Source Han Serif CN"
+version = "Version 1.001;PS 1.001;hotconv 16.6.54;makeotf.lib2.5.65590"
+copyright = "Copyright © 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'."
+sha256 = "da293f645cabeaba88468ef3aab9d0326a679fc0c3539cbf0797c6f5c0121f80"
+upstream = "https://github.com/Pal3love/Source-Han-TrueType (Source Han Serif CN with TrueType outlines; the original is https://github.com/adobe-fonts/source-han-serif)"
+license = "SIL Open Font License 1.1, with Reserved Font Name 'Source'"
+license_source = "The font's own name table (nameID 13 and 0) and LICENSE.txt of Source-Han-TrueType."
+changes = "None recorded. The release and the URL the file was downloaded from were not recorded when it was added (2020-11-01)."
+
+[[font]]
+path = "serif/mplus-1m-medium.ttf"
+used_for = "The pinyin letters of the serif style."
+family = "M+ 1m medium"
+version = "Version 1.063"
+copyright = "Copyright(c) 2017 M+ FONTS PROJECT"
+sha256 = "b95f5d41da12b616a4d7d2b153ddd4a926f7611db17c6afd82d629ccf8e9ab14"
+upstream = "https://mplus-fonts.osdn.jp/about.html (M+ FONTS, M+ 1m medium)"
+license = "M+ FONTS license: free to use, copy and distribute, with or without modification"
+license_source = "The font's own name table (nameID 13)."
+changes = "None: the whole font is bundled. The release archive it came from was not recorded."
+
+[[font]]
+path = "handwritten/XiaolaiMonoSC-without-Hangul-Regular.ttf"
+used_for = "The characters of the handwritten style."
+family = "xiaolaiMonoSC"
+version = "Version 3.110"
+copyright = "Copyright © 2020 LXGW"
+sha256 = "13b88e392153f9b3bd31076decb342d7c43a8821505fb9629f0398686799849f"
+upstream = "https://github.com/lxgw/kose-font (Xiaolai Mono SC 3.110)"
+license = "SIL Open Font License 1.1"
+license_source = "OFL.txt of kose-font. The font's name table has no license record."
+changes = "Hangul (U+A960 to U+D7FB) removed so that the built font fits in 65,535 glyphs. The commands were not recorded when the file was added (2020-12-19)."
+
+[[font]]
+path = "handwritten/latin-alphabet-of-SetoFont-SP.ttf"
+used_for = "The pinyin letters of the handwritten style."
+family = "SetoFont-SP"
+version = "Version 8.900"
+copyright = "Nozomi Seto"
+sha256 = "198fa1642af9fcfeee84e00878db97a6cdaabab58735b3e1fd1e2faf5326b522"
+upstream = "https://ja.osdn.net/projects/setofont/releases/p14368 (SetoFont-SP 8.900)"
+license = "SIL Open Font License 1.1, as the SetoFont project states; not checked against the upstream page for this list"
+license_source = "Not in the font: its name table has no license record, and the repository holds no copy of the upstream license."
+changes = "Cut down to the Latin letters the pinyin uses (57 glyphs). The commands were not recorded when the file was added (2020-12-19)."
+
+[[font]]
+path = "sans/SarasaGothicSC-Regular.ttf"
+used_for = "The characters of the sans style."
+family = "Sarasa Gothic SC"
+version = "Version 1.0.44; ttfautohint (v1.8.4)"
+copyright = "Copyright (c) 2015-2025, Renzhi Li (aka. Belleve Invis, belleve@typeof.net). Portions Copyright (c) 2016 The Inter Project Authors. Portions Copyright (c) 2014-2021 Adobe Systems Incorporated (http://www.adobe.com/). Portions Copyright (c) 2012 Google Inc."
+sha256 = "7c210318392155e6c3e6faa6e56d803a5b95092dac792d446b3550d1c8aea8ff"
+upstream = "https://github.com/be5invis/Sarasa-Gothic release v1.0.44 (Sarasa Gothic SC Regular)"
+license = "SIL Open Font License 1.1. The upstream LICENSE gives the Adobe portion 'with Reserved Font Name Source'; the font's name table leaves that clause out"
+license_source = "https://github.com/be5invis/Sarasa-Gothic/blob/main/LICENSE . The font's name table has no license record."
+changes = "Cut down with fontTools to the code points the other two base fonts cover (48,741 glyphs to 35,210), and the post table changed from format 3.0 to 2.0. The options are in sans/README.md; the script that made the list of code points was not recorded."
+
+[[font]]
+path = "sans/latin-alphabet-of-SarasaMonoSC-Regular.ttf"
+used_for = "The pinyin letters of the sans style."
+family = "Sarasa Mono SC"
+version = "Version 1.0.44; ttfautohint (v1.8.4)"
+copyright = "Copyright (c) 2015-2025, Renzhi Li (aka. Belleve Invis, belleve@typeof.net). Portions Copyright (c) 2016 The Inter Project Authors. Portions Copyright (c) 2014-2021 Adobe Systems Incorporated (http://www.adobe.com/). Portions Copyright (c) 2012 Google Inc."
+sha256 = "ec715f37bb246c67e14f5328425187a45db3239dd12a522c733cd3c651a57c77"
+upstream = "https://github.com/be5invis/Sarasa-Gothic release v1.0.44, SarasaMonoSC-TTF-1.0.44.7z (SHA-256 202e7dc6edf6edc8b289be28784e2b92e4fcff6e77d3df5ffe780073d9abd2d7), Sarasa Mono SC Regular"
+license = "SIL Open Font License 1.1 (see the note on the Sarasa Gothic SC entry)"
+license_source = "https://github.com/be5invis/Sarasa-Gothic/blob/main/LICENSE . The font's name table has no license record."
+changes = "Cut down with fontTools to the letters the pinyin uses (70 glyphs), letters drawn with components redrawn as plain contours, post table format 2.0, hinting dropped. The steps are in sans/README.md."
+
+[[font]]
+path = "SawarabiMincho-Regular.ttf"
+used_for = "Nothing: neither the build nor a test reads it. It is kept until someone decides to remove it."
+family = "Sawarabi Mincho"
+version = "Version 1.00"
+copyright = "Copyright 2016 The Sawarabi Mincho Project Authors."
+sha256 = "5f6442ce866656ba6d0555487af8e0bdbf02b6694ecceb05b9d2eaf2d2a7a3e6"
+upstream = "Sawarabi Mincho 1.00 (The Sawarabi Mincho Project Authors). Where the file was downloaded from was not recorded."
+license = "SIL Open Font License 1.1"
+license_source = "The font's own name table (nameID 13)."
+changes = "None recorded."

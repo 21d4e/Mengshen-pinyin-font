@@ -12,6 +12,8 @@
 
 ### Base Fonts
 
+[res/fonts/sources.toml](/res/fonts/sources.toml) lists every bundled font file with its upstream, version, SHA-256, license and what was changed.
+
 #### serif
 
 The base is `res/fonts/serif/SourceHanSerifCN-Regular.ttf`, Source Han Serif CN 1.001 with TrueType (glyf) outlines, from [Source-Han-TrueType](https://github.com/Pal3love/Source-Han-TrueType). Source Han Sans is not used. All required Chinese characters are included.

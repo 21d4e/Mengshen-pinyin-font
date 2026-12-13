@@ -16,4 +16,4 @@
 - [ ] The title is `type(scope): subject`
 - [ ] A change to `overwrite.txt`, `phrases.txt` or `src/` started with a failing test
 - [ ] Generated files (`outputs/*`, `docs/DUOYINZI_DICTIONARY.md`) were regenerated, not edited
-- [ ] A font file added under `res/fonts/` has its source, SHA-256, license and processing steps in the `README.md` next to it
+- [ ] A font file added under `res/fonts/` is listed in `res/fonts/sources.toml` with its source, SHA-256, license and processing steps
