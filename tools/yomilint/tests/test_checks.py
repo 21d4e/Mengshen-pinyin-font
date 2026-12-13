@@ -140,6 +140,30 @@ def test_an_annotation_wider_than_the_character(project):
     assert set(built.findings()) == {"geometry/annotation-within-advance"}
 
 
+def test_letters_set_at_one_step_whatever_their_widths(project):
+    # h is 500 wide and the other letters 1000: set 150 apart all the same,
+    # the room after h differs from the room after the others.
+    built = project(plan=FontPlan(advances={"py_alphabet_h": 500}))
+    assert set(built.findings()) == {"geometry/letter-spacing"}
+
+
+def test_letters_unevenly_spaced_within_the_tolerance(project):
+    plan = FontPlan(advances={"py_alphabet_h": 990})
+    built = project(plan=plan, geometry={"spacing_tolerance": 0.005})
+    assert built.findings() == []
+
+
+def test_a_letter_that_lost_its_tone_mark(project):
+    # è drawn exactly as e: bèi still resolves, by the name of the glyph.
+    built = project(plan=FontPlan(same_shape={"è": "e"}))
+    assert built.findings() == ["geometry/letter-shapes"]
+
+
+def test_a_letter_that_draws_nothing(project):
+    built = project(plan=FontPlan(empty_letters=["è"]))
+    assert "geometry/letter-shapes" in built.findings()
+
+
 def test_an_annotation_off_the_center(project):
     # 着's second reading is 60 units (0.06 em) to the right of the middle
     # of the advance; the tolerance is 0.01 em.
