@@ -121,6 +121,8 @@ uv run scripts/build-fonts.sh sans
 
 See the [Build Guide](./docs/dev/BUILD.md) for details and other platforms.
 
+Pull requests are welcome: see [CONTRIBUTING.md](./CONTRIBUTING.md).
+
 ## Font Studio (web app)
 
 The repository also ships **Mengshen Font Studio**, a web app that runs on your own machine. In the browser you can select the fonts, review the license, adjust the pinyin position with a live preview, browse glyphs, inspect homographs and the GSUB table, edit the reading of each character, and export a TTF. No command line is needed after it starts.

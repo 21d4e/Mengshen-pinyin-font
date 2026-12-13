@@ -4,6 +4,8 @@ What the font covers, its base fonts and its format constraints are in [FONT_SPE
 
 Run every command from the repository root unless a step says otherwise.
 
+What a pull request needs is in [CONTRIBUTING.md](../../CONTRIBUTING.md), and how a maintainer reviews one from a fork in [REVIEWING_FORK_PRS.md](./REVIEWING_FORK_PRS.md).
+
 ## Environment Requirements
 
 ### Tools (mise)

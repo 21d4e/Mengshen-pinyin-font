@@ -121,6 +121,8 @@ uv run scripts/build-fonts.sh sans
 
 详情及其他平台的步骤请参阅 [字体构建指南（英文）](./docs/dev/BUILD.md)。
 
+欢迎提交 Pull Request，请参阅 [CONTRIBUTING.md（英文）](./CONTRIBUTING.md)。
+
 ## Font Studio（网页应用）
 
 除了命令行构建方式，本仓库还提供本地网页应用 **Mengshen Font Studio**：可在浏览器中选择字体、确认许可、调整拼音位置（附实时预览）、浏览字形、查看/验证多音字与 GSUB 表、编辑各字读音，并生成 TTF 文件下载，全程无需使用命令行。

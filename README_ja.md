@@ -121,6 +121,8 @@ uv run scripts/build-fonts.sh sans
 
 詳細とほかの環境での手順は [フォント生成ガイド（英語）](./docs/dev/BUILD.md) を参照してください。
 
+プルリクエストを歓迎します。出し方は [CONTRIBUTING.md（英語）](./CONTRIBUTING.md) にあります。
+
 ## Font Studio（Web アプリ）
 
 このリポジトリには、手元のマシンで動く Web アプリ **Mengshen Font Studio** も入っています。ブラウザで、フォントの選択、ライセンスの確認、拼音の位置の調整（プレビュー付き）、グリフの閲覧、多音字と GSUB テーブルの確認、字ごとの読みの編集、TTF の書き出しができます。起動したあとはコマンドラインを使いません。
