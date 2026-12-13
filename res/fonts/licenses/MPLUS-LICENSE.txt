@@ -1,0 +1,9 @@
+M+ FONTS
+Copyright(c) 2017 M+ FONTS PROJECT
+
+This font is free software. Unlimited permission is granted to use, copy,
+and distribute it, with or without modification, either commercially or
+noncommercially. THIS FONT IS PROVIDED "AS IS" WITHOUT WARRANTY.
+
+(The license record of mplus-1m-medium.ttf, name ID 13, with the copyright
+notice of its name ID 0.)

@@ -1,3 +1,9 @@
+Copyright (c) 2020 mengshen project (https://github.com/u21d4e/Mengshen-pinyin-font)
+
+The fonts bundled under res/fonts, and the parts of the built fonts that come
+from them, keep the copyright and the license of their authors:
+res/fonts/sources.toml lists them and res/fonts/licenses holds the texts.
+
 This Font Software is licensed under the SIL Open Font License,
 Version 1.1.
 

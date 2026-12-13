@@ -69,7 +69,7 @@ scripts/check-built-fonts.sh    # every reading shows, the GSUB parses, yomilint
 
 ## Adding a font file
 
-A pull request that adds or replaces a font under `res/fonts/` is reviewed file by file, because CI cannot tell where a binary came from. Give all of this in the `README.md` next to the font (see [`res/fonts/sans/README.md`](./res/fonts/sans/README.md)):
+A pull request that adds or replaces a font under `res/fonts/` is reviewed file by file, because CI cannot tell where a binary came from. Add an entry to [`res/fonts/sources.toml`](./res/fonts/sources.toml), and give the details in a `README.md` next to the font (see [`res/fonts/sans/README.md`](./res/fonts/sans/README.md)). A test fails for a font file that the list does not describe. Record all of this:
 
 - The upstream project, the release and the URL of the file you downloaded.
 - The SHA-256 of the downloaded file.
