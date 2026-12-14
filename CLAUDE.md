@@ -82,7 +82,7 @@ PYTHONPATH=src python -m mengshen.cli.main -t serif    # handwritten・sans も�
 python -m pytest tests/unit -q
 ```
 
-`scripts/build-fonts.sh` と `tests/integration` は追跡中の `tmp/json/alphabet_for_pinyin_<style>.json` を書き直す（otfcc-rs が同じなら中身は変わらない）。実行後に `git status` を見て、変わっていたら `git checkout -- tmp/json` で戻す。ベースフォントのダンプ `tmp/json/template_<style>/` は git 管理外で、次のビルドが使い回す。
+ビルドが `tmp/json/` に書くファイル（拼音の文字 `alphabet_for_pinyin_<style>.json`、ベースフォントのダンプ `template_<style>/`）は git 管理外。ダンプは次のビルドが使い回す。
 
 ## 外部依存
 

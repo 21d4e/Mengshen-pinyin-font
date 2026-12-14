@@ -161,7 +161,7 @@ PYTHONPATH=src python -m pytest tests/security/ -v
 
 Changes to `overwrite.txt`, `phrases.txt` and `src/` start with a test that fails.
 
-`tests/integration` writes the tracked `tmp/json/alphabet_for_pinyin_serif.json` again. After running it (or a bare `pytest`, which includes it), run `git status` and, if it changed, restore it with `git checkout -- tmp/json`.
+The build and `tests/integration` write `tmp/json/alphabet_for_pinyin_<style>.json` (the pinyin letters). Git ignores it, like the dump of the base font.
 
 ## Code quality
 

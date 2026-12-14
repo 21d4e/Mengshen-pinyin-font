@@ -181,7 +181,6 @@ python -m yomilint diff OLD.ttf NEW.ttf --spec mengshen.toml
 - [ ] 再生成の後の `git status` で `outputs/` の 4 ファイル（`duoyinzi_single.txt`、`duoyinzi_multi.json`、`duoyinzi_overlap.json`、`merged-mapping-table.txt`）の差分が意図どおり
 - [ ] `sim_regress.py` の REGRESSED を確認し、一级・二级の語はパターン追加で直すか残課題として記録
 - [ ] `python -m pytest tests/unit/data -q` と `python -m pytest tests/ -q`
-- [ ] integration テスト後に `git status` を見て、`tmp/json/alphabet_for_pinyin_serif.json` が書き換わっていたら `git checkout --` で戻す
 - [ ] 本家採用待ちの一時行（順序・集合の修正）は #81 の upstream 候補表に追記し、PR 本文にも書く
 - [ ] 台湾 国语 の読みは overwrite に入れず u21d4e/pinyin-data#1 に記録
 - [ ] 読みのデータを変えるコミットの件名は `data(scope): ...` にする（次のリリースの変更履歴に載る）。PR 本文に検証結果を書く

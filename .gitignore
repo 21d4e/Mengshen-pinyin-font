@@ -11,6 +11,8 @@ tmp/json/template_glyf_serif.json
 # The dump of each base font (any style name) and its lock
 tmp/json/template_*/
 tmp/json/template_*.lock
+# The pinyin letters the build takes from each letter font
+tmp/json/alphabet_for_pinyin_*.json
 tmp/cmap.json
 tools/SVGCleaner.app
 tools/ttf2ufo.pe

@@ -1,12 +1,13 @@
 """Readings restored to overwrite.txt and pinyin letter glyph coverage."""
 
-import json
 import unicodedata
 from pathlib import Path
 
 import pytest
+from fontTools.ttLib import TTFont
 
-from mengshen.config.styles import STYLE_NAMES
+from mengshen.config.styles import STYLE_NAMES, style_named
+from mengshen.scripts.retrieve_latin_alphabet import LatinAlphabetRetriever
 from mengshen.utils.pinyin_utils import (
     PINYIN_TONE_TO_NUMERIC,
     split_pinyin_letters,
@@ -14,7 +15,6 @@ from mengshen.utils.pinyin_utils import (
 
 ROOT = Path(__file__).resolve().parents[3]
 MERGED = ROOT / "outputs" / "merged-mapping-table.txt"
-ALPHABET_JSON = ROOT / "tmp" / "json" / "alphabet_for_pinyin_{style}.json"
 
 # Expected merged readings: pinyin-data order first, overwrite-only readings after
 EXPECTED = {
@@ -63,11 +63,21 @@ def test_no_capitalized_readings():
         assert all(r == r.lower() for r in readings), char
 
 
+def _letters_of(letter_font: Path) -> set[str]:
+    """The pinyin letters the build takes from a letter font and its bundle."""
+    font = TTFont(letter_font, lazy=True)
+    cmap = {str(code): glyph for code, glyph in (font.getBestCmap() or {}).items()}
+    retriever = LatinAlphabetRetriever()
+    in_font = retriever.filter_alphabet_glyphs(
+        cmap, {glyph: {"advanceWidth": 0} for glyph in font.getGlyphOrder()}
+    )
+    return set(retriever.add_bundled_glyphs(in_font, letter_font))
+
+
 @pytest.mark.parametrize("style", STYLE_NAMES)
 def test_every_used_letter_has_a_glyph(style):
     """Guards against letters silently dropped from the built pinyin."""
-    path = Path(str(ALPHABET_JSON).format(style=style))
-    alphabet = json.loads(path.read_text(encoding="utf-8"))
+    alphabet = _letters_of(style_named(style).alphabet_font)
     available = {PINYIN_TONE_TO_NUMERIC.get(letter, letter) for letter in alphabet}
     used = {
         letter
