@@ -5,12 +5,19 @@ Each image is an HTML page that loads a built font and is captured by headless
 Chrome, so the pinyin in the image is what the font itself produces.
 
     python tools/make_intro_images.py
+    python tools/make_intro_images.py --check Mengshen-Serif.ttf
+
+Each run also records what the images show (the glyphs the font chooses for
+every line of text, and the character counts) in imgs/intro_images.json.
+--check compares that record with the fonts and fails when an image is out of
+date; it needs no Chrome. scripts/check-built-fonts.sh runs it.
 
 Build the fonts first. Chrome is found in the usual places; set CHROME to the
 binary to use another one.
 """
 
 import argparse
+import json
 import os
 import re
 import shutil
@@ -24,6 +31,8 @@ from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parent.parent
 WIDTH, HEIGHT = 1200, 848
+# What the images show, for --check
+RECORD = "intro_images.json"
 
 CHROME_CANDIDATES = (
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -235,6 +244,62 @@ def coverage(font: Path) -> dict[str, str]:
     return counts
 
 
+def shown_lines(body: str) -> list[str]:
+    """The lines of Chinese text a page shows, each as the browser shapes it.
+
+    Inline elements (the coloured characters) do not break a line: the font
+    reads 银行 as one phrase whether or not 行 is coloured.
+    """
+    text = re.sub(r"</?(?:em|i|b|span)\b[^>]*>", "", body)
+    lines = (line.strip() for line in re.sub(r"<[^>]+>", "\n", text).splitlines())
+    return [line for line in lines if any(is_hanzi(ord(char)) for char in line)]
+
+
+def shown(page: Page, fonts: Path) -> dict[str, object]:
+    """What the image of the page shows of its font."""
+    import uharfbuzz as hb
+
+    path = fonts / page.font
+    font = hb.Font(hb.Face(hb.Blob.from_file_path(path)))
+    glyphs = {}
+    for line in shown_lines(page.body.format(**coverage(path))):
+        buffer = hb.Buffer()
+        buffer.add_str(line)
+        buffer.guess_segment_properties()
+        hb.shape(font, buffer)
+        glyphs[line] = " ".join(
+            font.glyph_to_string(info.codepoint) for info in buffer.glyph_infos
+        )
+    return {"font": page.font, "glyphs": glyphs}
+
+
+def check(fonts: Path, record: Path, font_names: list[str]) -> int:
+    """Compare the record with the fonts. Return the number of stale images."""
+    recorded = json.loads(record.read_text(encoding="utf-8"))
+    pages = [page for page in PAGES if not font_names or page.font in font_names]
+    unknown = set(font_names) - {page.font for page in pages}
+    if unknown:
+        sys.exit(f"No introduction image shows {', '.join(sorted(unknown))}.")
+    stale = 0
+    for page in pages:
+        now = shown(page, fonts)
+        then = recorded.get(page.name, {})
+        if now == then:
+            print(f"{page.name}.png shows what {page.font} shows")
+            continue
+        stale += 1
+        print(f"STALE {page.name}.png: {page.font} no longer shows what it did")
+        lines = now["glyphs"]
+        assert isinstance(lines, dict)
+        for line, glyphs in lines.items():
+            before = then.get("glyphs", {}).get(line)
+            if before != glyphs:
+                print(f"  {line}\n    image: {before}\n    font:  {glyphs}")
+    if stale:
+        print("Build the fonts, run tools/make_intro_images.py and look at the images.")
+    return stale
+
+
 def find_chrome() -> str:
     """Return the Chrome binary, or exit with what to do."""
     for candidate in (os.environ.get("CHROME"), *CHROME_CANDIDATES):
@@ -287,11 +352,31 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--fonts", type=Path, default=ROOT / "outputs")
     parser.add_argument("--out", type=Path, default=ROOT / "imgs")
+    parser.add_argument(
+        "--check",
+        nargs="*",
+        metavar="FONT",
+        help="draw nothing: fail when an image no longer shows what its font "
+        "shows (the images of these font files; all of them when none is named)",
+    )
     args = parser.parse_args()
+    record = args.out / RECORD
+    if args.check is not None:
+        sys.exit(1 if check(args.fonts, record, args.check) else 0)
     chrome = find_chrome()
     with tempfile.TemporaryDirectory() as tmp:
         for page in PAGES:
             print(render(page, args.fonts, args.out, chrome, Path(tmp)))
+    record.write_text(
+        json.dumps(
+            {page.name: shown(page, args.fonts) for page in PAGES},
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    print(record)
 
 
 if __name__ == "__main__":

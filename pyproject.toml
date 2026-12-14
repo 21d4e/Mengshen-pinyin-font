@@ -90,6 +90,10 @@ unsound-return = "error"
 # @override, so renaming the parent's method is reported in every subclass.
 missing-override-decorator = "error"
 
+[tool.ty.analysis]
+# uharfbuzz is a compiled module without type stubs (tools/make_intro_images.py).
+replace-imports-with-any = ["uharfbuzz.**"]
+
 # Ruff lints and formats the Python of this repository (scripts/check-lint.sh).
 # The version is pinned in the dev extra because a new release can report new
 # findings or format differently. res/pinyin-data is a submodule.

@@ -1,0 +1,44 @@
+{
+  "explain_serif": {
+    "font": "Mengshen-Serif.ttf",
+    "glyphs": {
+      "萌神 明朝体": "cid35248 cid29592 cid00001 cid20731 cid21176 cid09989",
+      "✓汉字上面有拼音": "cid01322 cid23526 cid15548 cid09514 cid44566 cid21140 cid19294 cid44831",
+      "✓自动处理多音字": "cid01322 cid34086 cid11416 cid14104 cid27087 cid14147 cid44831 cid15548",
+      "✓简体字和繁体字": "cid01322 cid30715 cid09989 cid15548 cid12181 cid32254 cid09989 cid15548",
+      "银行": "cid43516 cid37503.ss02",
+      "行走": "cid37503 cid40002",
+      "快乐": "cid17898 cid09613",
+      "音乐": "cid44831 cid09613.ss02",
+      "长大以后，我想去长江。": "cid43661 cid14165 cid09832 cid11985 cid59955 cid18928 cid18352 cid11868 cid43661.ss02 cid23561 cid01398",
+      "通用规范汉字表 8105 / 8105": "cid41277 cid27680 cid38293 cid34693 cid23526 cid15548 cid37545 cid00001 cid00025 cid00018 cid00017 cid00022 cid00001 cid00016 cid00001 cid00025 cid00018 cid00017 cid00022",
+      "常用漢字表 2135 / 2136": "cid17068 cid27680 cid59834 cid15548 cid37545 cid00001 cid00019 cid00018 cid00020 cid00022 cid00001 cid00016 cid00001 cid00019 cid00018 cid00020 cid00023"
+    }
+  },
+  "explain_handwritten": {
+    "font": "Mengshen-Handwritten.ttf",
+    "glyphs": {
+      "萌神 手写体": "uni840C uni795E space uni624B uni5199 uni4F53",
+      "每个汉字上面都有拼音": "uni6BCF uni4E2A uni6C49 uni5B57 uni4E0A uni9762 uni90FD uni6709 uni62FC uni97F3",
+      "银行": "uni94F6 uni884C.ss02",
+      "音乐": "uni97F3 uni4E50.ss02",
+      "长大": "uni957F uni5927",
+      "长大以后，我想去长江。": "uni957F uni5927 uni4EE5 uni540E uniFF0C uni6211 uni60F3 uni53BB uni957F.ss02 uni6C5F uni3002",
+      "通用规范汉字表 8105 / 8105Big5 13069 / 13069": "uni901A uni7528 uni89C4 uni8303 uni6C49 uni5B57 uni8868 space eight one zero five space slash space eight one zero five B i g five space one three zero six nine space slash space one three zero six nine",
+      "常用漢字表 2136 / 2136SIL OFL 1.1": "uni5E38 uni7528 uni6F22 uni5B57 uni8868 space two one three six space slash space two one three six S I L space O F L space one period one"
+    }
+  },
+  "explain_sans": {
+    "font": "Mengshen-Sans.ttf",
+    "glyphs": {
+      "音": "uni2FB3",
+      "萌神 黑体": "uni840C uni795E space uni2FCA uni4F53",
+      "银行": "uni94F6 uni2F8F.ss02",
+      "音乐": "uni2FB3 uni4E50.ss02",
+      "长大": "uni2ED3 uni2F24",
+      "长大以后，我想去长江。": "uni2ED3 uni2F24 uni4EE5 uni540E uniFF0C uni6211 uni60F3 uni53BB uni2ED3.ss02 uni6C5F uni3002",
+      "通用规范汉字表 8105 / 8105Big5 13069 / 13069": "uni901A uni2F64 uni89C4 uni8303 uni6C49 uni5B57 uni8868 space eight one zero five space slash space eight one zero five B i g five space one three zero six nine space slash space one three zero six nine",
+      "常用漢字表 2136 / 2136SIL OFL 1.1": "uni5E38 uni2F64 uni6F22 uni5B57 uni8868 space two one three six space slash space two one three six S I L space O F L space one period one"
+    }
+  }
+}

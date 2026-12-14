@@ -9,7 +9,10 @@
 # it runs
 #   1. tests/integration/test_built_font_gsub.py (GSUB parses, aalt covers the
 #      homographs), and
-#   2. yomilint check with that style's baseline (a missing reading is an ERROR).
+#   2. yomilint check with that style's baseline (a missing reading is an ERROR),
+#      and
+#   3. tools/make_intro_images.py --check (the README image of the style still
+#      shows what the font shows).
 # A missing font is a failure, and so is a skipped test: a gate that skips is
 # not a gate. It installs nothing: it needs python with only fonttools,
 # uharfbuzz >= 0.56.3 and pytest on PATH (override with PYTHON=...).
@@ -54,16 +57,21 @@ for style in "${styles[@]}"; do
   rc=$?
   echo "$out" | tail -n 15
   if [ $rc -ne 0 ]; then
-    echo "FAIL [$style] check 1/2 built-font GSUB test (test_built_font_gsub.py)"
+    echo "FAIL [$style] check 1/3 built-font GSUB test (test_built_font_gsub.py)"
     failed=1
   elif echo "$out" | grep -q "skipped"; then
-    echo "FAIL [$style] check 1/2 built-font GSUB test skipped; a skip is not a pass"
+    echo "FAIL [$style] check 1/3 built-font GSUB test skipped; a skip is not a pass"
     failed=1
   fi
 
   if ! (cd "$root/tools/yomilint" && "$python_bin" -m yomilint check "$font" --spec mengshen.toml \
     --baseline "baselines/$name.json"); then
-    echo "FAIL [$style] check 2/2 yomilint (readings, phrases, geometry)"
+    echo "FAIL [$style] check 2/3 yomilint (readings, phrases, geometry)"
+    failed=1
+  fi
+
+  if ! (cd "$root" && "$python_bin" tools/make_intro_images.py --fonts "$fonts_dir" --check "$name.ttf"); then
+    echo "FAIL [$style] check 3/3 README image (imgs/intro_images.json) is out of date"
     failed=1
   fi
 done

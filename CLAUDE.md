@@ -47,6 +47,7 @@ pstack の poteto-mode で進める。ここに書くのは、このリポジト
 | 統合テスト（`tests/integration/test_complete_pipeline.py`。実物の otfccdump を使う）が通る | `.github/workflows/ci-pipeline.yml` の Build Font ジョブが、ビルドと検査のあとに実行する。hk の pre-push には入っていない |
 | カバレッジ | `.github/workflows/ci-pipeline.yml` の test ジョブが `--cov=src/mengshen --cov-fail-under=62` で実行する（ローカルの `pytest.ini` には入れない） |
 | リリースはリリース PR をマージしたときだけ出る | `.github/workflows/release.yml`（release-please が `release-please-config.json` と `.release-please-manifest.json` を読み、リリース PR を更新する。マージされると `vX.Y.Z` のタグと下書きのリリースを作り、フォントをビルドして検査に通ったら公開する）。検査で止まった下書きは、同じワークフローを手動でタグを指定して実行し直す |
+| README の紹介画像（`imgs/explain_<書体>.png`）は、いまのフォントが出す読みと字数を示していること | `tools/make_intro_images.py --check`（画像を作ったときの記録 `imgs/intro_images.json` を、ビルドしたフォントと比べる）。`scripts/check-built-fonts.sh` が呼ぶ。字形や字間だけの変化は検出しない |
 | ビルド済みフォントは、すべての読みが表示され、GSUB が読めること | `scripts/check-built-fonts.sh`（GSUB のテスト `tests/integration/test_built_font_gsub.py` と、ベースライン付きの `yomilint check`）。`.github/workflows/ci-pipeline.yml`（PR で書体ごとにビルドして実行）と `.github/workflows/release.yml`（公開の前に実行し、失敗すればタグもリリースも作らない）が呼ぶ |
 | マージは ユーザー の指示があったときだけ | なし（文章のみ） |
 | PR の題名は `type(scope): subject` で、型は `release-please-config.json` にあるもの（題名が master のコミットになる。知らない型は変更履歴から黙って落ちる） | `scripts/check_pr_title.py`（型を `release-please-config.json` から読む）。`.github/workflows/pr-title.yml` がすべての PR で実行する。`tests/unit/scripts/test_check_pr_title.py` |
