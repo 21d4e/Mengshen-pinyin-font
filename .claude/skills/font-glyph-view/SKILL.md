@@ -27,6 +27,7 @@ uv run --with pillow --with fonttools --with freetype-py --with "uharfbuzz>=0.56
 
 ## 注意
 
+- CI の Build Font ジョブも、このスクリプトで書体ごとの画像（成果物 `glyphs-<書体>`）を作る。引数を変えるときは `.github/workflows/ci-pipeline.yml` の呼び出しも確かめる。
 - 整形は HarfBuzz（uharfbuzz 0.56.3 以上。それより古い版は、グリフが 32,768 を超えるフォントで別のグリフを選ぶ）、描画は FreeType。CoreText / DirectWrite / Android の表示とは一致しない場合がある（最終確認は実機）。
 - IVS の一覧はフォントの cmap format 14 から取る。読みは画像の拼音で読める。表と照らすなら `outputs/merged-mapping-table.txt` の該当行と突き合わせる。
 - `python` は bare で OK（uv 管理）。`uv run --with` は一時環境なのでプロジェクトの venv を汚さない。
