@@ -1,5 +1,26 @@
 # Changelog
 
+## [3.1.0](https://github.com/u21d4e/Mengshen-pinyin-font/compare/v3.0.0...v3.1.0) (2026-12-14)
+
+
+### Features
+
+* **font:** add the sans style based on Sarasa Gothic SC ([#206](https://github.com/u21d4e/Mengshen-pinyin-font/issues/206)) ([492e284](https://github.com/u21d4e/Mengshen-pinyin-font/commit/492e2842a6ef4ff0f5a994af65a5ee9ed4a52c1c))
+* **webapp:** add an interactive link map of rclt substitutions ([#208](https://github.com/u21d4e/Mengshen-pinyin-font/issues/208)) ([b950f12](https://github.com/u21d4e/Mengshen-pinyin-font/commit/b950f127060062c78ba467d7f680b75e769ac206))
+
+
+### Bug Fixes
+
+* **build:** stop when the pinyin letters are not fixed-width or use components ([#232](https://github.com/u21d4e/Mengshen-pinyin-font/issues/232)) ([c620476](https://github.com/u21d4e/Mengshen-pinyin-font/commit/c6204769554984f906fa2689414718a473b125be))
+* **fonts:** keep the copyright notices of the upstream fonts in the built fonts ([#252](https://github.com/u21d4e/Mengshen-pinyin-font/issues/252)) ([78bcb8c](https://github.com/u21d4e/Mengshen-pinyin-font/commit/78bcb8c55baae2db0fca9cbfacbc03234c35cc25))
+* **sans:** take the pinyin letters from the fixed-width Sarasa Mono SC ([#221](https://github.com/u21d4e/Mengshen-pinyin-font/issues/221)) ([64c6b26](https://github.com/u21d4e/Mengshen-pinyin-font/commit/64c6b26817e32397988876be4118bf2fed7d57e4))
+* **webapp:** report the build progress when the server logs only warnings ([#218](https://github.com/u21d4e/Mengshen-pinyin-font/issues/218)) ([84d6014](https://github.com/u21d4e/Mengshen-pinyin-font/commit/84d6014945da907c14cb2f8c94586f9a4f7d45d2))
+
+
+### Performance Improvements
+
+* **phonics:** scan phrase containments once and drop per-glyph copies ([#212](https://github.com/u21d4e/Mengshen-pinyin-font/issues/212)) ([3e35b0d](https://github.com/u21d4e/Mengshen-pinyin-font/commit/3e35b0db8db7a868ad265b93dffcdda3a720649b))
+
 ## [3.0.0](https://github.com/MaruTama/Mengshen-pinyin-font/compare/v2.0.2...v3.0.0) (2026-12-09)
 
 
