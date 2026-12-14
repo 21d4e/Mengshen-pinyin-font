@@ -36,6 +36,15 @@ opts = subset.Options(
 )
 ```
 
+この加工は `tools/make_bundled_fonts.py` にまとめてあります。上流のフォントを渡すと、
+同梱しているファイルとバイト単位で同じものができます（2 つとも確認済み。
+`uv.lock` が固定する fontTools での結果です）:
+
+```bash
+python tools/make_bundled_fonts.py sans-base SarasaGothicSC-Regular.ttf
+python tools/make_bundled_fonts.py sans-letters SarasaMonoSC-Regular.ttf
+```
+
 元のフォントは Sarasa Gothic のリリースから入手できます。
 ライセンスは SIL Open Font License 1.1 です（Sarasa Gothic 自体の
 著作権表記は `src/mengshen/config/font_name_tables.py` の `SANS` に
