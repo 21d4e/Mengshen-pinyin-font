@@ -1,8 +1,13 @@
 """The name records each font is built with."""
 
+import tomllib
+from pathlib import Path
+
 import pytest
 
+from mengshen.config import ProjectPaths
 from mengshen.config.font_name_tables import HANDWRITTEN, SANS, SERIF, NameID
+from mengshen.config.styles import STYLES
 
 WINDOWS = 3
 WINDOWS_UNICODE_BMP = 1
@@ -60,3 +65,33 @@ def test_the_copyright_keeps_the_project_name_in_hanzi(table):
 
     assert copyrights
     assert all("萌神" in text for text in copyrights)
+
+
+def _upstream_notices(font: Path) -> list[str]:
+    """The copyright notices the license of a bundled font carries."""
+    fonts = ProjectPaths().fonts_dir
+    listed = tomllib.loads((fonts / "sources.toml").read_text(encoding="utf-8"))
+    entry = next(e for e in listed["font"] if fonts / e["path"] == font)
+    license_file = fonts / str(entry["license_file"])
+    header = license_file.read_text(encoding="utf-8").split("\n\n")
+    notices = [line.strip() for line in header[0].splitlines() if "Copyright" in line]
+    return notices or [str(entry["copyright"])]
+
+
+@pytest.mark.parametrize("style", STYLES.values(), ids=lambda style: style.name)
+def test_the_copyright_keeps_the_notices_of_the_fonts_it_is_made_from(style):
+    """The licenses ask that their copyright notices stay with every copy."""
+    copyrights = {
+        entry["nameString"] for entry in style.name_table if entry["nameID"] == 0
+    }
+
+    for font in (style.base_font, style.alphabet_font):
+        for notice in _upstream_notices(font):
+            assert all(notice in text for text in copyrights), notice
+
+
+@TABLES
+def test_the_license_is_recorded(table):
+    recorded = {entry["nameID"] for entry in table}
+
+    assert {NameID.LICENSE, NameID.LICENSE_URL} <= recorded

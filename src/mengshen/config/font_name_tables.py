@@ -108,7 +108,7 @@ SERIF = name_table(
         Language.JAPANESE: "萌神明朝体",
     },
     {
-        NameID.COPYRIGHT: "Copyright © 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n[萌神PROJECT] Copyright(c) 2020 mengshen project",
+        NameID.COPYRIGHT: "Copyright © 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\nCopyright(c) 2017 M+ FONTS PROJECT\n[萌神PROJECT] Copyright(c) 2020 mengshen project",
         NameID.TRADEMARK: "Source is a trademark of Adobe Systems Incorporated in the United States and/or other countries.",
         NameID.MANUFACTURER: "Adobe Systems Incorporated",
         NameID.DESIGNER: "[Source Han Sans]\nRyoko NISHIZUKA 西塚涼子 (kana & ideographs); Paul D. Hunt (Latin, Greek & Cyrillic); Wenlong ZHANG 张文龙 (bopomofo); Sandoll Communication 산돌커뮤니케이션, Soo-young JANG 장수영 & Joo-yeon KANG 강주연 (hangul elements, letters & syllables)\n[mengshen project] Yuya Maruyama 丸山裕也 (Tama)",
@@ -126,7 +126,7 @@ SANS = name_table(
         Language.JAPANESE: "萌神ゴシック体",
     },
     {
-        NameID.COPYRIGHT: "Copyright (c) 2015-2025, Renzhi Li (aka. Belleve Invis, belleve@typeof.net). Portions Copyright (c) 2016 The Inter Project Authors. Portions Copyright (c) 2014-2021 Adobe Systems Incorporated (http://www.adobe.com/). Portions Copyright (c) 2012 Google Inc.\n[萌神PROJECT] Copyright(c) 2020 mengshen project",
+        NameID.COPYRIGHT: "Copyright (c) 2015-2025, Renzhi Li (aka. Belleve Invis, belleve@typeof.net). Portions Copyright (c) 2016 The Inter Project Authors. Portions Copyright (c) 2014-2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. Portions Copyright (c) 2012 Google Inc.\n[萌神PROJECT] Copyright(c) 2020 mengshen project",
         NameID.DESIGNER: "[Sarasa Gothic]\nRenzhi Li (aka. Belleve Invis)\n[mengshen project] Yuya Maruyama 丸山裕也 (Tama)",
         NameID.LICENSE: LICENSE,
         NameID.LICENSE_URL: "http://scripts.sil.org/OFL",
@@ -141,7 +141,9 @@ HANDWRITTEN = name_table(
         Language.JAPANESE: "萌神手書き体",
     },
     {
-        NameID.COPYRIGHT: "[萌神PROJECT] Copyright © 2020 mengshen project with Copyright © 2020 LXGW",
+        NameID.COPYRIGHT: "Copyright 2020-2024 LXGW (https://github.com/lxgw/kose-font)\nCopyright 2014 Nozomi Seto (https://ja.osdn.net/projects/setofont/)\n[萌神PROJECT] Copyright(c) 2020 mengshen project",
         NameID.DESIGNER: "Nozomi Seto 瀬戸のぞみ \n[mengshen project] Yuya Maruyama 丸山裕也",
+        NameID.LICENSE: LICENSE,
+        NameID.LICENSE_URL: "http://scripts.sil.org/OFL",
     },
 )
