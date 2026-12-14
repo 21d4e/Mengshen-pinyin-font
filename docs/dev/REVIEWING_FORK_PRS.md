@@ -27,7 +27,7 @@ CI cannot tell where a font came from. It only checks that each file under `res/
 
 ## 3. Do not run the fork's code on your machine
 
-Review the diff, and take the built fonts from CI. Each `Build Font (<style>)` job uploads its font as an artifact (`font-serif`, `font-handwritten`, `font-sans`):
+Review the diff, and take the built fonts from CI. Each `Build Font (<style>)` job uploads its font as an artifact (`font-serif`, `font-handwritten`, `font-sans`) and a picture of it (`glyphs-serif` and so on: every reading of 着 and 行, and a line of text). Look at the pictures first: a font can pass every check and still look wrong.
 
 ```bash
 gh run download <run-id> -n font-sans -D /tmp/pr-fonts

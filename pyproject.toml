@@ -55,6 +55,12 @@ font-check = [
     "opentype-sanitizer>=9.0.0",
     "pytest>=7.0.0",
 ]
+# What .claude/skills/font-glyph-view/render_glyphs.py needs besides font-check:
+# the build job draws a sheet of each built font with it.
+glyph-view = [
+    "pillow>=10.0.0",
+    "freetype-py>=2.4.0",
+]
 
 # uv.lock pins every dependency; CI installs with `uv sync --locked`, so a
 # local `uv sync --all-extras` gets the versions CI runs. After changing a

@@ -105,9 +105,10 @@ jobs:
           install_args: python uv
 
       - name: Install the build and built-font check dependencies
-        # The versions uv.lock pins. font-check is for the check below.
+        # The versions uv.lock pins. font-check is for the check below and
+        # glyph-view for the sheet.
         run: |
-          uv sync --locked --extra font-check
+          uv sync --locked --extra font-check --extra glyph-view
           # Later steps run the tools of .venv, as `uv run` would
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
 
@@ -120,6 +121,25 @@ jobs:
 
       - name: Check the built font
         run: scripts/check-built-fonts.sh ${{ matrix.font-style }}
+
+      # For the reviewer to look at: the checks above do not see how the
+      # font looks. One row per character with every reading a variation
+      # selector chooses, then a line of text with the readings its phrases
+      # choose and three long readings side by side.
+      - name: Draw a sheet of the built font
+        run: |
+          python .claude/skills/font-glyph-view/render_glyphs.py outputs/*.ttf \
+            --chars 着行 --text "背着手行不行银行，双庄窗" --out "glyphs-$FONT_STYLE.png"
+        env:
+          FONT_STYLE: ${{ matrix.font-style }}
+
+      - name: Upload the sheet
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: glyphs-${{ matrix.font-style }}
+          path: glyphs-${{ matrix.font-style }}.png
+          retention-days: 14
+          if-no-files-found: error
 
       - name: Run the pipeline integration tests
         # Here and not in the test job: they run the real otfccdump, which
