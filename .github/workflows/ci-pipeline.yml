@@ -136,6 +136,23 @@ jobs:
           retention-days: 3
           if-no-files-found: error
 
+  # One check for master to require, whatever the styles are called: it
+  # passes only when every Build Font job passed. `always()` makes it run,
+  # and fail, when a build failed or the tests stopped the builds; a check
+  # that is skipped counts as passed.
+  build-fonts:
+    name: Build Fonts (all styles)
+    runs-on: ubuntu-latest
+    needs: build-font
+    if: always()
+
+    steps:
+      - name: Every style was built and passed its checks
+        env:
+          RESULT: ${{ needs.build-font.result }}
+        run: |
+          echo "Build Font jobs: $RESULT"
+          [ "$RESULT" = success ]
 
   performance-test:
     name: Performance Benchmark
