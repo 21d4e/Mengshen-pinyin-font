@@ -32,6 +32,7 @@ pstack の poteto-mode で進める。ここに書くのは、このリポジト
 | --- | --- |
 | `overwrite.txt`・`phrases.txt`・`src/` は失敗するテストを先に書く | なし（文章のみ） |
 | 生成物（`outputs/*`、`docs/DUOYINZI_DICTIONARY.md`）は手で直さず、mapping → pattern → dictionary の順に再生成する | `tests/unit/data/test_pattern_table_consistency.py`、`tests/unit/data/test_output_order.py`（`outputs/duoyinzi_*`）、`tests/unit/tools/test_make_duoyinzi_dictionary.py`（文書）、`tests/unit/data/test_merged_mapping_table_fresh.py`（`outputs/merged-mapping-table.txt`）。`.github/workflows/ci-pipeline.yml` は `outputs/**`、`docs/DUOYINZI_DICTIONARY.md`、生成スクリプト、`res/pinyin-data` の変更でも動く |
+| ビルドが書くファイル（`outputs/*.ttf`、`tmp/json/` のダンプと拼音の文字）は追跡しない。CI とリリースは `outputs/*.ttf` をすべて上げるので、追跡したフォントは一緒に配られる | `tests/unit/repo/test_tracked_tmp_files.py`（`outputs/` と `tmp/` で追跡してよいファイルの一覧と照合する）、`.gitignore` |
 | `phrases.txt` は `語句: 読み/読み` の書式で、`format_phrases.py` で整形済み | `tests/unit/data/test_format_phrases.py`、`tests/unit/data/test_phrase_source.py`、`make_pattern_table.py` の検査（誤りで終了コード 1） |
 | 読みの方針（既定の読み・残す読み・消した読み） | `tests/unit/data/test_*.py` とフィクスチャ `tests/unit/data/aligned_defaults.tsv`、`kept_added_defaults.tsv`、`unattested_kept_readings.tsv`。hk pre-push の `core-tests` と `.github/workflows/ci-pipeline.yml` が実行する |
 | Python は Ruff の lint と整形に従う（`pyproject.toml` の `[tool.ruff]`） | `scripts/check-lint.sh`。hk pre-commit の `lint-python`（ステージ済みのファイルを直して検査）と pre-push の `lint`、`.github/workflows/code-quality.yml`、`.github/workflows/yomilint.yml` が呼ぶ |
