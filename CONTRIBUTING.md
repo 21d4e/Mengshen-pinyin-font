@@ -86,7 +86,6 @@ A style is a base font for the characters and a font for the pinyin letters.
 - Define the style in `src/mengshen/config/styles.py` and its name table in `src/mengshen/config/font_name_tables.py`.
 - Run `PYTHONPATH=src python -m pytest tests/unit/config -q`. `test_style_lists.py` fails for each place that lists the styles by hand (scripts, workflows, the bug report form, the skills) until it names the new one.
 - Add the built font's yomilint baseline (`tools/yomilint/README.md`), a preview image and the README lines.
-- Tell the maintainer that the new `Build Font (<style>)` check has to be made a required check.
 
 ## Language
 
