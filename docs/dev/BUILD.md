@@ -187,7 +187,8 @@ python tools/make_intro_images.py
 - The script lays each image out as an HTML page, loads the font from `outputs/` and captures the page with headless Chrome, so the pinyin and the homograph readings in the image are what the font produces.
 - The character-list counts are counted from the font's cmap: characters that have a glyph, with or without pinyin.
 - Chrome or Chromium is required. Set `CHROME` to the binary when it is not found. `--fonts` and `--out` change the input and output folders.
-- CI does not run the script. Run it after a change to a reading or a glyph that the images show, and look at the result before committing: the pixels can differ a little between Chrome versions.
+- Each run records what the images show in `imgs/intro_images.json`: the glyphs the font chooses for every line of text, and the character counts. `scripts/check-built-fonts.sh` runs `python tools/make_intro_images.py --check`, which compares the record with the built fonts and needs no Chrome. When a reading or a count that an image shows changes, the check fails until the images are drawn again.
+- CI does not draw the images. Look at the result before committing: the pixels can differ a little between Chrome versions. The check does not see a change of shape or spacing that keeps the same glyphs.
 - To change the text or the look, edit the HTML and CSS in the script.
 
 ## Releases
