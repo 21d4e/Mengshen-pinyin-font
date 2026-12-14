@@ -24,8 +24,8 @@
   （`otfccdump --format v2`。グリフごとに 1 ファイル）。同じフォントと同じ otfccdump のダンプが残っていれば何もしない。
   ビルドはこのディレクトリにグリフを書き、次のビルドは変わったグリフだけを書く。
   根拠: `src/mengshen/generation/template_dir.py`、`src/mengshen/scripts/make_template_jsons.py`
-- 追跡中の `tmp/json/template_main_<style>.json` はビルドでは使わない。テストが cmap を読む。
-  根拠: `tests/unit/generation/test_compat_ideograph_glyphs.py`、`tests/unit/generation/test_no_pinyin_glyph_advance.py`
+- テストは、ベースフォントの cmap をフォントから直接読む（fontTools の `getBestCmap()`。otfccdump の cmap と同じ内容）。追跡するダンプは無い。
+  根拠: `tests/conftest.py` の `base_font_mapping`
 - otfccdump の JSON は厳密な UTF-8 でないことがあるので、読み込みは latin-1 に落とす。
   根拠: `src/mengshen/scripts/make_template_jsons.py:21`
 
