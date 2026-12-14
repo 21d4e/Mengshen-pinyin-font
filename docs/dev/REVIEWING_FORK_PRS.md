@@ -48,7 +48,7 @@ Ask before pushing to the contributor's branch. Small follow-ups are often simpl
 - Squash-merge. The title becomes the commit and the changelog line, so fix the title first if it does not describe the change.
 - A pull request that changes `.github/workflows/` cannot be merged with a `gh` token that lacks the `workflow` scope ("refusing to allow an OAuth App to create or update workflow"). Merge it in the browser.
 - Merge font-changing pull requests one at a time, and wait for the release pull request to be updated before merging it.
-- When a style is added, add its `Build Font (<style>)` check to the required checks of master.
+- master requires `Build Fonts (all styles)`, which passes only when every `Build Font (<style>)` job passed, so a new style needs no change to the branch protection.
 
 ## 7. Afterwards
 
