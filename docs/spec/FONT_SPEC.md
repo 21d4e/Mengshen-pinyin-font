@@ -17,13 +17,13 @@
 #### serif
 
 The base is `res/fonts/serif/SourceHanSerifCN-Regular.ttf`, Source Han Serif CN 1.001 with TrueType (glyf) outlines, from [Source-Han-TrueType](https://github.com/Pal3love/Source-Han-TrueType). Source Han Sans is not used. All required Chinese characters are included.
-[M+ M Type-1's mplus-1m-medium.ttf](https://mplus-fonts.osdn.jp/about.html) is used for the pinyin part of this font.
+[M+ M Type-1's mplus-1m-medium.ttf](https://web.archive.org/web/20200114105016/http://mplus-fonts.osdn.jp/about.html) is used for the pinyin part of this font (the link is an archived copy: OSDN has closed, and the [current M+ FONTS](https://mplusfonts.github.io) are a different release under another license).
 
 #### handwritten
 
 The font used here is based on [小赖字体/Xiaolai Font](https://github.com/lxgw/kose-font).
 And remove Hangul characters(a960 #ꥠ ~ d7fb #ퟻ) from this font to reduce glyphs.
-[SetoFontSP](https://ja.osdn.net/projects/setofont/releases/p14368) is used for the pinyin part of this font.
+[SetoFontSP](https://web.archive.org/web/20210410132048/https://ja.osdn.net/projects/setofont/releases/p14368) is used for the pinyin part of this font (the link is an archived copy: OSDN has closed).
 
 #### sans
 
