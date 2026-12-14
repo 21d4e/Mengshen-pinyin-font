@@ -6,6 +6,14 @@
 # license_file is the license text as upstream distributes it, kept under
 # res/fonts/licenses so that it travels with the fonts.
 #
+# Reserved font names (checked 2026-12-14): the only name these licenses
+# reserve is 'Source', by Adobe, for Source Han Serif and for the Adobe part of
+# Sarasa. No file cut down here carries it: they keep their upstream names
+# (Sarasa Gothic SC, Sarasa Mono SC, xiaolaiMonoSC, SetoFont-SP), and the
+# fonts built from them are named Mengshen. SourceHanSerifCN-Regular.ttf is
+# bundled as upstream distributes it. The copyright notices of these licenses
+# are kept in the built fonts: tests/unit/config/test_font_name_tables.py.
+#
 # "not recorded" means the fact was not written down when the file was added
 # and has not been reconstructed. A new font must record all of it: see
 # "Adding a font file" in CONTRIBUTING.md.
