@@ -10,17 +10,12 @@ from typing import override
 
 import pytest
 
-from mengshen.config import FontType, ProjectPaths
-from mengshen.data import CharacterDataManager, MappingDataManager, hanzi_in_font
+from mengshen.config import FontType
+from mengshen.data import CharacterDataManager, hanzi_in_font
 from mengshen.font_types import GlyphData
 from mengshen.generation.hanzi_glyphs import hanzi_glyphs
 from mengshen.generation.pinyin_glyphs import PinyinMetrics
 from mengshen.utils.pinyin_utils import simplification_pronunciation
-
-TEMPLATE_MAIN = {
-    FontType.SERIF: "template_main_serif.json",
-    FontType.HANDWRITTEN: "template_main_handwritten.json",
-}
 
 # Written as chr(): editors and Unicode normalization fold U+FA0C/U+FA0D
 # into U+5140/U+55C0.
@@ -52,10 +47,9 @@ def _reading(glyphs: dict, name: str) -> str | None:
 
 
 @pytest.fixture(params=[FontType.SERIF, FontType.HANDWRITTEN], ids=lambda t: t.name)
-def generated(request):
+def generated(request, base_font_mapping):
     font_type = request.param
-    template = ProjectPaths().json_temp_dir / TEMPLATE_MAIN[font_type]
-    mapping = MappingDataManager.from_template(template)
+    mapping = base_font_mapping(font_type)
     chars = {**COMPAT, **UNIFIED}
     glyf: dict[str, GlyphData] = {}
     for c in chars:

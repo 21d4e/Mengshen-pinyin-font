@@ -9,8 +9,8 @@ from typing import override
 
 import pytest
 
-from mengshen.config import ProjectPaths
-from mengshen.data import CharacterDataManager, MappingDataManager, hanzi_in_font
+from mengshen.config import FontType
+from mengshen.data import CharacterDataManager, hanzi_in_font
 from mengshen.generation.hanzi_glyphs import hanzi_glyphs
 from mengshen.generation.pinyin_glyphs import PinyinMetrics
 
@@ -30,9 +30,8 @@ class _PinyinGlyphs(dict):
 
 
 @pytest.fixture(scope="module")
-def generator_and_mapping():
-    template = ProjectPaths().json_temp_dir / "template_main_handwritten.json"
-    mapping = MappingDataManager.from_template(template)
+def generator_and_mapping(base_font_mapping):
+    mapping = base_font_mapping(FontType.HANDWRITTEN)
     hanzi = hanzi_in_font(CharacterDataManager().iter_all_characters(), mapping)
 
     def generate(glyf: dict) -> dict:

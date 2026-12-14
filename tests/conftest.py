@@ -15,6 +15,26 @@ sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 from mengshen.config import FontType, ProjectPaths
 
 
+@pytest.fixture(scope="session")
+def base_font_mapping():
+    """The character map of a style's base font, read from the font itself."""
+    from functools import cache
+
+    from fontTools.ttLib import TTFont
+
+    from mengshen.config import style_of
+    from mengshen.data import MappingDataManager
+
+    @cache
+    def mapping(font_type: FontType) -> MappingDataManager:
+        font = TTFont(style_of(font_type).base_font, lazy=True)
+        return MappingDataManager(
+            {str(code): glyph for code, glyph in (font.getBestCmap() or {}).items()}
+        )
+
+    return mapping
+
+
 @pytest.fixture
 def temp_dir():
     """Create a temporary directory for test files."""
