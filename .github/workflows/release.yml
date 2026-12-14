@@ -155,8 +155,13 @@ jobs:
           )"
           echo "version=$version" >> "$GITHUB_OUTPUT"
 
-      - name: Attach the fonts
-        run: gh release upload "$TAG" outputs/*.ttf --clobber
+      # The licenses of the fonts these are made from ask that their notices
+      # travel with the fonts.
+      - name: Write the license notice
+        run: python tools/make_license_notice.py --out outputs/Mengshen-LICENSES.txt
+
+      - name: Attach the fonts and the license notice
+        run: gh release upload "$TAG" outputs/*.ttf outputs/Mengshen-LICENSES.txt --clobber
 
       - name: Publish the release
         env:
