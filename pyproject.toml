@@ -35,7 +35,7 @@ dev = [
     "pytest-benchmark>=4.0.0",
     "pytest-watch>=4.2.0",
     "hypothesis>=6.0.0",
-    "ty==1.1.0",
+    "ty==1.3.0",
     "ruff==0.17.6",
     # scripts/check-workflows.sh
     "actionlint-py==1.7.12.25",
