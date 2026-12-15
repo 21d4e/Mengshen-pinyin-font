@@ -11,3 +11,13 @@ Scan one of the codes with Alipay. The left code sends 1 yuan. The right code le
 ## Cloudflare Wallet
 
 The handle `21d4e` ([21d4e.cloudflare.pay](https://21d4e.cloudflare.pay/)) is reserved for this project. Cloudflare Wallets cannot receive funds yet, so please do not send anything to it for now. This page will say so when it can.
+
+## Worldcoin
+
+Send Worldcoin (WLD) on World Chain to this address:
+
+```text
+0x2c3e0c7b232abf42b26a925dbe680d6d09b8021d
+```
+
+Please use World Chain only. A transfer on another network may not arrive.
