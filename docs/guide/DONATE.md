@@ -21,3 +21,13 @@ Send Worldcoin (WLD) on World Chain to this address:
 ```
 
 Please use World Chain only. A transfer on another network may not arrive.
+
+## JPYC
+
+Send JPYC on Polygon to `21d4e.myna.eth`, which is this address:
+
+```text
+0xe465721B05766538bb3c2d07391DC1385c758a10
+```
+
+Please use Polygon only. A transfer on another network may not arrive.
