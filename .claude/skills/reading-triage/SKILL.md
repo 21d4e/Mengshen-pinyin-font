@@ -3,7 +3,7 @@ name: reading-triage
 description: Mengshen 拼音フォントの漢字の読み（overwrite.txt と pinyin-data の pinyin.txt の差）を監査し、修正先（overwrite.txt に残す / 削除 / フォーク u21d4e/pinyin-data 経由で本家 mozillazg/pinyin-data に PR / 台湾向けリポジトリ）を決めて回帰を検証するスキル。Issue #63–#74（追跡 #75、upstream 候補 #81）のような「この字の読み・既定の読みは正しいか」「間違った拼音を見つけた」「overwrite の行を消してよいか」「読みの順序を変えたら何が壊れるか」「重なり語句を足したい」「pinyin-data に PR を出したい」を扱うときに使う。$ARGUMENTS に漢字を渡せる。
 ---
 
-<!-- cspell:words Hanyu Pinlu TGHZ cedict moedict uharfbuzz shèn mozillazg unihan wàng yomilint rclt HarfBuzz -->
+<!-- cspell:words Hanyu Pinlu TGHZ cedict moedict uharfbuzz shèn mozillazg unihan wàng yomilint rclt HarfBuzz kuàng -->
 
 # reading-triage
 
@@ -155,6 +155,20 @@ python .claude/skills/reading-triage/scripts/sim_regress.py --base origin/master
 - 比較内容: numGlyphs と残り、银行サニティ（银行 → 行 háng）、既定/集合が変わった字と `--chars` の単独表示、base+head の `phrases.txt`（この表より前の ref では `phrase_of_pattern_one/two.txt` と `phrase_of_exceptional_pattern.txt`）（+ `--extra`）全語。newly broken（base OK・head NG）があるか numGlyphs が変わると exit 1（意図した増減は `--allow-glyph-change`）。base でも head でも期待と違う語句は `failing in both` として一覧に出す（exit には影響しない）。
 - uharfbuzz が 0.53.2〜0.56.2（HarfBuzz 12.3.0〜14.5.0）で、グリフが 32768 個を超えるフォントを `compare` すると、理由と入れ直しの手順を出して止まる（yomilint を import せず、同じ判定を持っている）。
 - 1 スタイルの build は otfcc-rs で約 10 秒（初回はベースフォントのダンプが約 4 秒加わる）。同じダンプを使う build は 1 つずつ進む（2 つ目は待つ）。
+
+### dict_lookup.py — macOS 内蔵の辞書を引く（stdlib のみ、macOS だけ）
+
+```bash
+python .claude/skills/reading-triage/scripts/dict_lookup.py 框 难得
+python .claude/skills/reading-triage/scripts/dict_lookup.py --dict 規範 --dict 牛津 < words.txt
+python .claude/skills/reading-triage/scripts/dict_lookup.py --list
+```
+
+- 既定は 3 冊: 现代汉语规范词典（`規範`）、牛津英汉汉英词典（`牛津`）、超級クラウン中日辞典（`クラウン`）。辞書.app の設定で有効にしておく。#81 の「辞書」の列はこの 3 冊。
+- 出力は 1 件 1 行の TSV（語、辞書、見出し、本文）。見出しに読みが入る（`框  kuàng`、`框【kuàng】`）。単字は簡体字の見出しで返ることがある（績 → `绩  jì`）。
+- 辞書を選ぶために Dictionary Services の非公開の関数（`DCSCopyRecordsForSearchString` など）を `ctypes` で呼ぶ。macOS の更新で動かなくなることがある。
+- 辞書の本文は出版社のものなので、出力をリポジトリにコミットしない。issue や PR には読みと見出しだけを書く。
+- 现代汉语词典（第 7 版）は内蔵されていない。本家はこの版を重視するので、確かめられるときは別に引く。
 
 ### yomilint — ビルドしたフォントの検査と差分（`tools/yomilint`）
 
