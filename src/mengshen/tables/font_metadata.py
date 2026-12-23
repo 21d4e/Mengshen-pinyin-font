@@ -43,3 +43,24 @@ def raise_ascent_for_pinyin(font_data: FontJson, height_with_pinyin: float) -> N
     os2 = font_data.get("OS_2", {})
     if "usWinAscent" in os2:
         os2["usWinAscent"] = height_with_pinyin
+
+
+def lower_descent_for_pinyin(font_data: FontJson, pinyin_height: float) -> None:
+    """Make room below the hanzi for pinyin `pinyin_height` tall.
+
+    Each descent grows by that height, OS/2.sTypoDescender too: a font with
+    USE_TYPO_METRICS (Sarasa Gothic) takes its line spacing from it. head.yMin
+    (the box around every outline) only grows. A value the template lacks is
+    left out.
+    """
+    hhea = font_data.get("hhea", {})
+    if "descender" in hhea:
+        hhea["descender"] -= pinyin_height
+    os2 = font_data.get("OS_2", {})
+    if "sTypoDescender" in os2:
+        os2["sTypoDescender"] -= pinyin_height
+    if "usWinDescent" in os2:
+        os2["usWinDescent"] += pinyin_height
+    head = font_data.get("head", {})
+    if "yMin" in head and "descender" in hhea:
+        head["yMin"] = min(head["yMin"], hhea["descender"])

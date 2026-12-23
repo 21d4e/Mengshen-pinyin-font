@@ -25,7 +25,9 @@ def letter_reach() -> tuple[float, float]:
     glyphs = [font["glyf"][cmap[ord(c)]] for c in ALPHABET if ord(c) in cmap]
     advance_height, _ = font["vmtx"][cmap[ord("ǚ")]]
     scale = CANVAS.height / advance_height
-    return min(g.yMin for g in glyphs) * scale, max(g.yMax for g in glyphs) * scale
+    lowest = float(min(g.yMin for g in glyphs) * scale)
+    highest = float(max(g.yMax for g in glyphs) * scale)
+    return lowest, highest
 
 
 def test_it_is_not_one_of_the_styles_ci_and_the_release_build():

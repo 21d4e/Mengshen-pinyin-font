@@ -7,11 +7,12 @@ from pathlib import Path
 
 import orjson
 
-from ..config import FontMetadata
+from ..config import FontMetadata, PinyinPosition
 from ..font_types import GlyphData, GlyphInstruction
 from ..utils.pinyin_utils import simplification_pronunciation, split_pinyin_letters
 
-# verticalOrigin as a share of advanceHeight. Chosen by eye.
+# verticalOrigin as a share of the height from the bottom of the hanzi to the
+# top of the glyph. Chosen by eye.
 VERTICAL_ORIGIN_PER_HEIGHT = 0.88
 # A pinyin letter glyph without advanceHeight is taken to be this many times
 # as tall as it is wide.
@@ -55,7 +56,7 @@ def compose_pinyin(
     hanzi_size: tuple[float, float],
     pronunciations: Iterable[str],
 ) -> tuple[PinyinLetters, PinyinMetrics]:
-    """Place the letters of each pronunciation above a hanzi of `hanzi_size`.
+    """Place the letters of each pronunciation above or below a hanzi of `hanzi_size`.
 
     The canvases of `config` are given for its hanzi canvas; they are scaled
     to the advance of the hanzi glyphs of this font. A letter the alphabet
@@ -69,10 +70,13 @@ def compose_pinyin(
     base_line = config.pinyin_canvas.base_line * height_scale
     tracking = config.pinyin_canvas.tracking * width_scale
     advance_height = hanzi_height + canvas_height
+    below = config.pinyin_canvas.position is PinyinPosition.BELOW
+    # Vertical text starts a glyph at its top: the pinyin, or the hanzi itself
+    height_to_top = hanzi_height if below else advance_height
     metrics = PinyinMetrics(
         width=hanzi_width,
         height=advance_height,
-        vertical_origin=advance_height * VERTICAL_ORIGIN_PER_HEIGHT,
+        vertical_origin=height_to_top * VERTICAL_ORIGIN_PER_HEIGHT,
     )
 
     letter_width, letter_height = _letter_size(alphabet)

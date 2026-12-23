@@ -148,6 +148,14 @@ PYTHONPATH=src python -m mengshen.cli.main -t sans          # outputs/Mengshen-S
 
 `scripts/check-built-fonts.sh` checks the built fonts (the GSUB parses and every reading shows). CI runs it on each pull request and before a release.
 
+#### Pinyin below the character (trial)
+
+sans also has a version with the pinyin below the character. It reads the same dump and letters as sans (steps 2 and 3) and writes `outputs/Mengshen-Sans-Below.ttf`:
+
+```shell
+PYTHONPATH=src python -m mengshen.cli.main -t sans --pinyin-position below
+```
+
 ## Tests
 
 ```bash

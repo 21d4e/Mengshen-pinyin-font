@@ -93,14 +93,18 @@ class HeadTable(TypedDict, total=False):
     created: int
     modified: int
     yMax: float
+    yMin: float
 
 
 class HheaTable(TypedDict, total=False):
     ascender: float
+    descender: float
 
 
 class OS2Table(TypedDict, total=False):
     usWinAscent: float
+    usWinDescent: float
+    sTypoDescender: float
 
 
 class FontJson(TypedDict, total=False):

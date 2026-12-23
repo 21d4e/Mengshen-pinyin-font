@@ -15,6 +15,13 @@ class FontType(Enum):
     CUSTOM = "custom"
 
 
+class PinyinPosition(Enum):
+    """The side of the hanzi the pinyin is on."""
+
+    ABOVE = "above"
+    BELOW = "below"
+
+
 @dataclass(frozen=True)
 class PinyinCanvas:
     """Pinyin canvas configuration."""
@@ -23,6 +30,8 @@ class PinyinCanvas:
     height: float
     base_line: float
     tracking: float
+    # Which side of the line grows to hold the canvas; base_line places it
+    position: PinyinPosition = PinyinPosition.ABOVE
 
 
 @dataclass(frozen=True)

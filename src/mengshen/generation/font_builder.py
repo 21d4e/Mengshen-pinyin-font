@@ -9,6 +9,7 @@ from ..config import (
     BuildInputs,
     FontMetadata,
     FontType,
+    PinyinPosition,
 )
 from ..config.styles import style_of
 from ..data import (
@@ -19,7 +20,12 @@ from ..data import (
     hanzi_in_font,
 )
 from ..font_types import FontJson, GlyphData, NameTable
-from ..tables.font_metadata import name_table_for, raise_ascent_for_pinyin, stamp_head
+from ..tables.font_metadata import (
+    lower_descent_for_pinyin,
+    name_table_for,
+    raise_ascent_for_pinyin,
+    stamp_head,
+)
 from ..tables.glyf_table import check_glyph_limit, over_template
 from ..tables.gsub_table_generator import gsub_table
 from ..tables.hanzi_variants import build_cmap_uvs, build_glyph_order
@@ -106,10 +112,11 @@ class FontBuilder:
         alphabet = load_alphabet(self.inputs.alphabet_pinyin)
 
         sample = self.mapping_manager.convert_hanzi_to_cid(SAMPLE_HANZI)
+        hanzi_size = hanzi_metrics(template_glyphs.get(sample) if sample else None)
         pinyin, metrics = compose_pinyin(
             alphabet,
             self.font_config,
-            hanzi_metrics(template_glyphs.get(sample) if sample else None),
+            hanzi_size,
             {p for glyph in self.hanzi for p in glyph.pronunciations},
         )
 
@@ -131,7 +138,7 @@ class FontBuilder:
         )
         font["GSUB"] = gsub_table(tables, self.hanzi, self.mapping_manager)
 
-        self._set_metadata(font, metrics.height)
+        self._set_metadata(font, hanzi_size[1], metrics.height)
 
         logger.info("Saving and converting font...")
         self.template.write_font(font)
@@ -154,12 +161,17 @@ class FontBuilder:
         logger.debug("glyf num : %d", len(glyf))
         return glyf
 
-    def _set_metadata(self, font: FontJson, height_with_pinyin: float) -> None:
+    def _set_metadata(
+        self, font: FontJson, hanzi_height: float, height_with_pinyin: float
+    ) -> None:
         """Stamp the build, name the font and make room for the pinyin."""
         built_at = datetime.now(UTC)
         stamp_head(font["head"], built_at)
         font["name"] = name_table_for(self.font_type, self.name_table)
-        raise_ascent_for_pinyin(font, height_with_pinyin)
+        if self.font_config.pinyin_canvas.position is PinyinPosition.BELOW:
+            lower_descent_for_pinyin(font, height_with_pinyin - hanzi_height)
+        else:
+            raise_ascent_for_pinyin(font, height_with_pinyin)
         logger.info(
             "Font metadata set - Version: %s, Generated: %s",
             VERSION,

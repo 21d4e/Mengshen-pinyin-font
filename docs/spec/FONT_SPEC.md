@@ -49,6 +49,15 @@ The values are set per style in `STYLES` in [src/mengshen/config/styles.py](../.
 
 The values are in units of the 1000 × 1000 expected canvas. The builder scales them by the advance width and height of the base font's 一 divided by 1000 (`generate_pronunciation_glyphs` in [src/mengshen/generation/pinyin_glyphs.py](../../src/mengshen/generation/pinyin_glyphs.py)).
 
+#### Pinyin below the character (trial, sans only)
+
+`STYLES_BELOW` in the same file holds a version of sans with the pinyin below the character. Only these values differ from sans:
+
+- `pinyin_canvas.base_line` is -376, the height at which the tallest letter (ǚ) does not touch the character that reaches lowest (涄, y = -99).
+- `pinyin_canvas.position` is `PinyinPosition.BELOW`. The build then leaves the ascent as it is and lowers `hhea.descender`, `OS/2.sTypoDescender` and `OS/2.usWinDescent` by `pinyin_canvas.height`. Sarasa Gothic sets `USE_TYPO_METRICS`, so browsers take the line from the typo values.
+
+CI and the release do not build it. [BUILD.md](../dev/BUILD.md) has the command.
+
 ### Componentization of the glyfs
 
 glyf can be componentized and referenced.
