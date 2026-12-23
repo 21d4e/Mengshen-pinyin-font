@@ -16,3 +16,13 @@ def test_metrics_do_not_need_a_pronunciation(compose):
     _, metrics = compose(set())
 
     assert metrics.height == 1200
+
+
+def test_pinyin_below_takes_the_same_room_and_leaves_the_hanzi_at_the_top(
+    compose_below,
+):
+    """In vertical text the cell starts at the top of the hanzi, not above it."""
+    _, metrics = compose_below({"nǐ"})
+
+    assert metrics.height == 1200
+    assert metrics.vertical_origin == pytest.approx(1000 * 0.88)

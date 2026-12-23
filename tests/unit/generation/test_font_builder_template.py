@@ -6,6 +6,7 @@ instead of run, and the tests read what it wrote into the template directory.
 """
 
 import subprocess
+from dataclasses import replace
 from pathlib import Path
 from typing import override
 from unittest.mock import Mock
@@ -13,7 +14,14 @@ from unittest.mock import Mock
 import orjson
 import pytest
 
-from mengshen.config import BuildInputs, FontConstants, FontType
+from mengshen.config import (
+    BuildInputs,
+    FontConstants,
+    FontMetadata,
+    FontType,
+    PinyinPosition,
+    style_of,
+)
 from mengshen.data import CharacterDataManager, CharacterInfo
 from mengshen.generation.font_builder import FontBuilder
 from mengshen.utils.shell_utils import ShellExecutor
@@ -85,12 +93,20 @@ def inputs(tmp_path) -> BuildInputs:
     )
 
 
-def _build(inputs: BuildInputs, shell: RecordingShell | None = None) -> RecordingShell:
+def _build(
+    inputs: BuildInputs,
+    shell: RecordingShell | None = None,
+    font_config: FontMetadata | None = None,
+) -> RecordingShell:
     shell = shell or RecordingShell()
     characters = Mock(spec=CharacterDataManager)
     characters.iter_all_characters.return_value = CHARACTERS
     builder = FontBuilder(
-        FontType.SERIF, inputs, character_manager=characters, shell=shell
+        FontType.SERIF,
+        inputs,
+        character_manager=characters,
+        shell=shell,
+        font_config=font_config,
     )
     builder.build(Path("/out/font.ttf"))
     return shell
@@ -205,6 +221,25 @@ def test_the_ascent_makes_room_for_the_pinyin(inputs):
     height = _glyph(inputs, "cid00002")["advanceHeight"]
     assert height > 1000
     assert _font(inputs)["hhea"] == {"ascender": height}
+
+
+def test_pinyin_below_makes_room_under_the_hanzi_and_not_above(inputs):
+    dumped = DUMPED_FONT | {"hhea": {"ascender": 880, "descender": -120}}
+    (inputs.template / "font.template.json").write_bytes(orjson.dumps(dumped))
+    metadata = style_of(FontType.SERIF).metadata
+    canvas = replace(
+        metadata.pinyin_canvas, base_line=-400.0, position=PinyinPosition.BELOW
+    )
+
+    _build(inputs, font_config=replace(metadata, pinyin_canvas=canvas))
+
+    assert _font(inputs)["hhea"] == {
+        "ascender": 880,
+        "descender": pytest.approx(-120 - canvas.height),
+    }
+    assert _font(inputs)["OS_2"] == {"usWinAscent": 880}
+    letters = _glyph(inputs, "cid00002")["references"][:-1]
+    assert [letter["y"] for letter in letters] == [-400.0, -400.0]
 
 
 def test_each_letter_glyph_is_stored_as_read(inputs):

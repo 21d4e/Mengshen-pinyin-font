@@ -9,7 +9,7 @@ from pathlib import Path
 import pytest
 
 from mengshen.cli import main as cli
-from mengshen.config import paths
+from mengshen.config import FontType, paths, style_below, style_of
 
 INPUTS = (
     "tmp/json/alphabet_for_pinyin_{style}.json",
@@ -23,10 +23,12 @@ class FakeBuilder:
     """Writes the output path instead of building a font."""
 
     built: list[tuple[str, Path]] = []
+    options: dict = {}
 
-    def __init__(self, font_type, inputs):
+    def __init__(self, font_type, inputs, **options):
         self.font_type = font_type
         self.inputs = inputs
+        FakeBuilder.options = options
 
     def build(self, output_path: Path) -> None:
         output_path.write_bytes(b"font")
@@ -38,6 +40,7 @@ def root(tmp_path, monkeypatch):
     monkeypatch.setattr(paths, "PROJECT_ROOT", tmp_path)
     monkeypatch.setattr(cli, "FontBuilder", FakeBuilder)
     FakeBuilder.built = []
+    FakeBuilder.options = {}
     return tmp_path
 
 
@@ -88,6 +91,45 @@ def test_the_sans_font_goes_to_its_own_file(root):
     assert FakeBuilder.built == [
         ("template_sans", root / "outputs" / "Mengshen-Sans.ttf")
     ]
+
+
+def test_pinyin_below_builds_its_own_font_from_the_inputs_of_the_style(root):
+    make_inputs(root, "sans")
+
+    assert cli.main(["-t", "sans", "--pinyin-position", "below"]) == 0
+
+    below = style_below(FontType.SANS)
+    assert FakeBuilder.built == [
+        ("template_sans", root / "outputs" / "Mengshen-Sans-Below.ttf")
+    ]
+    assert FakeBuilder.options == {
+        "font_config": below.metadata,
+        "name_table": below.name_table,
+    }
+
+
+def test_pinyin_above_is_the_default(root):
+    make_inputs(root, "sans")
+
+    assert cli.main(["-t", "sans", "--pinyin-position", "above"]) == 0
+
+    above = style_of(FontType.SANS)
+    assert FakeBuilder.built == [
+        ("template_sans", root / "outputs" / "Mengshen-Sans.ttf")
+    ]
+    assert FakeBuilder.options == {
+        "font_config": above.metadata,
+        "name_table": above.name_table,
+    }
+
+
+def test_a_style_without_a_version_below_fails_with_its_name(root, capsys):
+    make_inputs(root, "serif")
+
+    assert cli.main(["-t", "serif", "--pinyin-position", "below"]) == 1
+
+    assert "serif has no version with the pinyin below" in capsys.readouterr().out
+    assert FakeBuilder.built == []
 
 
 def test_dry_run_names_the_sans_type(root, capsys):

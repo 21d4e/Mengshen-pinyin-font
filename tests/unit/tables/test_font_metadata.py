@@ -9,6 +9,7 @@ from mengshen.config import FONT_REVISION, HANDWRITTEN, SERIF, FontType
 from mengshen.font_types import FontJson, HeadTable
 from mengshen.tables.font_metadata import (
     font_timestamp,
+    lower_descent_for_pinyin,
     name_table_for,
     raise_ascent_for_pinyin,
     stamp_head,
@@ -89,3 +90,40 @@ def test_a_table_the_template_lacks_is_not_created():
     raise_ascent_for_pinyin(font, 1400.0)
 
     assert font == {"head": {}}
+
+
+def bottom_tables(y_min: float, descender: float, win_descent: float) -> FontJson:
+    return {
+        "head": {"yMax": 880, "yMin": y_min},
+        "hhea": {"ascender": 880, "descender": descender},
+        "OS_2": {
+            "usWinAscent": 880,
+            "usWinDescent": win_descent,
+            "sTypoDescender": descender,
+        },
+    }
+
+
+def test_the_font_grows_downward_by_the_height_of_the_pinyin():
+    """Every descent grows: which one sets the line depends on the program."""
+    font = bottom_tables(y_min=-120, descender=-120, win_descent=120)
+
+    lower_descent_for_pinyin(font, 300.0)
+
+    assert font == bottom_tables(y_min=-420.0, descender=-420.0, win_descent=420.0)
+
+
+def test_a_font_with_a_deeper_outline_keeps_its_lower_bound():
+    font = bottom_tables(y_min=-1000, descender=-120, win_descent=120)
+
+    lower_descent_for_pinyin(font, 300.0)
+
+    assert font == bottom_tables(y_min=-1000, descender=-420.0, win_descent=420.0)
+
+
+def test_a_descent_the_template_lacks_is_not_created():
+    font: FontJson = {"head": {}, "hhea": {"ascender": 880}}
+
+    lower_descent_for_pinyin(font, 300.0)
+
+    assert font == {"head": {}, "hhea": {"ascender": 880}}
