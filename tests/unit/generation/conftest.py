@@ -6,7 +6,7 @@ from typing import cast
 
 import pytest
 
-from mengshen.config import FontMetadata
+from mengshen.config import FontMetadata, PinyinPosition
 from mengshen.font_types import GlyphData
 from mengshen.generation.pinyin_glyphs import (
     PinyinLetters,
@@ -21,12 +21,15 @@ ALPHABET: dict[str, GlyphData] = {
 }
 
 
-def _font_config(avoid_overlapping: bool = False) -> FontMetadata:
+def _font_config(
+    avoid_overlapping: bool = False,
+    position: PinyinPosition = PinyinPosition.ABOVE,
+) -> FontMetadata:
     # Duck-typed stand-in: only the fields compose_pinyin reads.
     stand_in = SimpleNamespace(
         hanzi_canvas=SimpleNamespace(width=1000, height=1000),
         pinyin_canvas=SimpleNamespace(
-            width=1000, height=200, base_line=800, tracking=0
+            width=1000, height=200, base_line=800, tracking=0, position=position
         ),
         is_avoid_overlapping_mode=avoid_overlapping,
         x_scale_reduction_for_avoid_overlapping=0.1,
@@ -41,5 +44,14 @@ Compose = Callable[[Iterable[str]], tuple[PinyinLetters, PinyinMetrics]]
 def compose() -> Compose:
     def run(pronunciations: Iterable[str]) -> tuple[PinyinLetters, PinyinMetrics]:
         return compose_pinyin(ALPHABET, _font_config(), (1000, 1000), pronunciations)
+
+    return run
+
+
+@pytest.fixture
+def compose_below() -> Compose:
+    def run(pronunciations: Iterable[str]) -> tuple[PinyinLetters, PinyinMetrics]:
+        config = _font_config(position=PinyinPosition.BELOW)
+        return compose_pinyin(ALPHABET, config, (1000, 1000), pronunciations)
 
     return run

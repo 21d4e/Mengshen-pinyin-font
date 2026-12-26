@@ -9,7 +9,10 @@ from ..config import (
     STYLE_NAMES,
     BuildInputs,
     FontType,
+    PinyinPosition,
     ProjectPaths,
+    Style,
+    style_below,
     style_named,
     style_of,
 )
@@ -28,6 +31,7 @@ Examples:
   %(prog)s -t serif     Generate serif style font
   %(prog)s -t handwritten   Generate handwritten style font
   %(prog)s -t sans     Generate sans style font
+  %(prog)s -t sans --pinyin-position below   Put the pinyin below (trial)
   %(prog)s --help           Show this help message
             """,
     )
@@ -43,6 +47,12 @@ Examples:
         "--output",
         type=Path,
         help="Output font file path (default: outputs/Mengshen-{type}.ttf)",
+    )
+    parser.add_argument(
+        "--pinyin-position",
+        choices=[position.value for position in PinyinPosition],
+        default=PinyinPosition.ABOVE.value,
+        help="Side of the hanzi the pinyin is on (below: a trial, sans only)",
     )
     parser.add_argument(
         "--verbose", "-v", action="store_true", help="Enable verbose output"
@@ -67,14 +77,21 @@ def build_inputs(font_type: FontType, paths: ProjectPaths) -> BuildInputs:
     )
 
 
-def _output_path(font_type: FontType, output: Path | None, paths: ProjectPaths) -> Path:
-    return output or paths.outputs_dir / style_of(font_type).output_file
+def _style(font_type: FontType, position: PinyinPosition) -> Style:
+    if position is PinyinPosition.BELOW:
+        return style_below(font_type)
+    return style_of(font_type)
+
+
+def _output_path(style: Style, output: Path | None, paths: ProjectPaths) -> Path:
+    return output or paths.outputs_dir / style.output_file
 
 
 def generate_font(
     font_type: FontType,
     output_path: Path | None = None,
     paths: ProjectPaths | None = None,
+    position: PinyinPosition = PinyinPosition.ABOVE,
 ) -> Path:
     """Build a built-in style and return the path of the font.
 
@@ -83,14 +100,20 @@ def generate_font(
     """
     paths = paths or ProjectPaths()
     inputs = build_inputs(font_type, paths)
-    output_path = _output_path(font_type, output_path, paths)
+    style = _style(font_type, position)
+    output_path = _output_path(style, output_path, paths)
 
     missing_files = inputs.missing()
     if missing_files:
         raise FileNotFoundError(f"Missing required files: {missing_files}")
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    FontBuilder(font_type=font_type, inputs=inputs).build(output_path)
+    FontBuilder(
+        font_type=font_type,
+        inputs=inputs,
+        font_config=style.metadata,
+        name_table=style.name_table,
+    ).build(output_path)
     return output_path
 
 
@@ -114,7 +137,8 @@ def main(args: list[str] | None = None) -> int:
     try:
         paths = ProjectPaths()
         font_type = style_named(options.style).font_type
-        output_path = _output_path(font_type, options.output, paths)
+        position = PinyinPosition(options.pinyin_position)
+        output_path = _output_path(_style(font_type, position), options.output, paths)
 
         if options.verbose:
             logger.info("Font type: %s", font_type.name)
@@ -124,7 +148,7 @@ def main(args: list[str] | None = None) -> int:
             _dry_run(font_type, output_path, paths)
             return 0
 
-        final_output_path = generate_font(font_type, output_path, paths)
+        final_output_path = generate_font(font_type, output_path, paths, position)
 
         if options.verbose:
             logger.info("Verbose mode: Build completed successfully")

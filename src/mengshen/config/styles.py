@@ -4,11 +4,17 @@ Everything that differs between serif and handwritten is here. Code that
 needs one of these takes it from the style, not from a branch on the name.
 """
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
-from .font_config import FontMetadata, FontType, HanziCanvas, PinyinCanvas
-from .font_name_tables import HANDWRITTEN, SANS, SERIF, FontNameEntry
+from .font_config import (
+    FontMetadata,
+    FontType,
+    HanziCanvas,
+    PinyinCanvas,
+    PinyinPosition,
+)
+from .font_name_tables import HANDWRITTEN, SANS, SANS_BELOW, SERIF, FontNameEntry
 from .paths import ProjectPaths
 
 _FONTS = ProjectPaths().fonts_dir
@@ -109,6 +115,36 @@ STYLES: dict[FontType, Style] = {
     ),
 }
 
+
+def _with_pinyin_below(
+    style: Style, base_line: float, output_file: str, name_table: list[FontNameEntry]
+) -> Style:
+    """`style` with its pinyin at `base_line`, below the hanzi."""
+    canvas = replace(
+        style.metadata.pinyin_canvas,
+        base_line=base_line,
+        position=PinyinPosition.BELOW,
+    )
+    return replace(
+        style,
+        output_file=output_file,
+        metadata=replace(style.metadata, pinyin_canvas=canvas),
+        name_table=name_table,
+    )
+
+
+# The styles that also have a version with the pinyin below the hanzi (issue
+# #19). It is a trial: CI and the release build only STYLES.
+STYLES_BELOW: dict[FontType, Style] = {
+    FontType.SANS: _with_pinyin_below(
+        STYLES[FontType.SANS],
+        # 最も下に出る漢字（涄、y = -99）に、最も背の高い ǚ（276）が触れない高さ
+        base_line=-376.0,
+        output_file="Mengshen-Sans-Below.ttf",
+        name_table=SANS_BELOW,
+    ),
+}
+
 STYLE_NAMES = tuple(style.name for style in STYLES.values())
 
 
@@ -127,3 +163,12 @@ def style_of(font_type: FontType) -> Style:
     if font_type not in STYLES:
         raise ValueError(f"Unsupported font type: {font_type}")
     return STYLES[font_type]
+
+
+def style_below(font_type: FontType) -> Style:
+    """The version of a built-in style with the pinyin below the hanzi."""
+    if font_type not in STYLES_BELOW:
+        raise ValueError(
+            f"{font_type.value} has no version with the pinyin below the hanzi"
+        )
+    return STYLES_BELOW[font_type]

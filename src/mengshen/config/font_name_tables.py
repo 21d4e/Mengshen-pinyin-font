@@ -118,6 +118,13 @@ SERIF = name_table(
     },
 )
 
+_ABOUT_SANS = {
+    NameID.COPYRIGHT: "Copyright (c) 2015-2025, Renzhi Li (aka. Belleve Invis, belleve@typeof.net). Portions Copyright (c) 2016 The Inter Project Authors. Portions Copyright (c) 2014-2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. Portions Copyright (c) 2012 Google Inc.\n[萌神PROJECT] Copyright(c) 2020 mengshen project",
+    NameID.DESIGNER: "[Sarasa Gothic]\nRenzhi Li (aka. Belleve Invis)\n[mengshen project] Yuya Maruyama 丸山裕也 (Tama)",
+    NameID.LICENSE: LICENSE,
+    NameID.LICENSE_URL: "http://scripts.sil.org/OFL",
+}
+
 SANS = name_table(
     {
         Language.ENGLISH: "Mengshen Sans",
@@ -125,12 +132,18 @@ SANS = name_table(
         Language.TRADITIONAL_CHINESE: "萌神黑體",
         Language.JAPANESE: "萌神ゴシック体",
     },
+    _ABOUT_SANS,
+)
+
+# The sans font with the pinyin below the hanzi (issue #19)
+SANS_BELOW = name_table(
     {
-        NameID.COPYRIGHT: "Copyright (c) 2015-2025, Renzhi Li (aka. Belleve Invis, belleve@typeof.net). Portions Copyright (c) 2016 The Inter Project Authors. Portions Copyright (c) 2014-2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. Portions Copyright (c) 2012 Google Inc.\n[萌神PROJECT] Copyright(c) 2020 mengshen project",
-        NameID.DESIGNER: "[Sarasa Gothic]\nRenzhi Li (aka. Belleve Invis)\n[mengshen project] Yuya Maruyama 丸山裕也 (Tama)",
-        NameID.LICENSE: LICENSE,
-        NameID.LICENSE_URL: "http://scripts.sil.org/OFL",
+        Language.ENGLISH: "Mengshen Sans Below",
+        Language.SIMPLIFIED_CHINESE: "萌神黑体 下拼音",
+        Language.TRADITIONAL_CHINESE: "萌神黑體 下拼音",
+        Language.JAPANESE: "萌神ゴシック体 下拼音",
     },
+    _ABOUT_SANS,
 )
 
 HANDWRITTEN = name_table(
