@@ -19,7 +19,12 @@ from ..data import (
     hanzi_in_font,
 )
 from ..font_types import FontJson, GlyphData, NameTable
-from ..tables.font_metadata import name_table_for, raise_ascent_for_pinyin, stamp_head
+from ..tables.font_metadata import (
+    name_table_for,
+    raise_ascent_for_pinyin,
+    set_vendor_id,
+    stamp_head,
+)
 from ..tables.glyf_table import check_glyph_limit, over_template
 from ..tables.gsub_table_generator import gsub_table
 from ..tables.hanzi_variants import build_cmap_uvs, build_glyph_order
@@ -155,11 +160,12 @@ class FontBuilder:
         return glyf
 
     def _set_metadata(self, font: FontJson, height_with_pinyin: float) -> None:
-        """Stamp the build, name the font and make room for the pinyin."""
+        """Stamp the build, name the font, make room for the pinyin and set the vendor."""
         built_at = datetime.now(UTC)
         stamp_head(font["head"], built_at)
         font["name"] = name_table_for(self.font_type, self.name_table)
         raise_ascent_for_pinyin(font, height_with_pinyin)
+        set_vendor_id(font, self.font_type)
         logger.info(
             "Font metadata set - Version: %s, Generated: %s",
             VERSION,

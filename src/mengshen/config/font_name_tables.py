@@ -65,6 +65,9 @@ LICENSE = (
     "use of this Font Software."
 )
 VENDOR_URL = "http://www.mengshen-project.com/"
+# The vendor ID registered with Microsoft for the foundry Tama. OS/2.achVendID
+# of the built-in styles carries it.
+VENDOR_ID = "TAMA"
 
 
 def name_table(
