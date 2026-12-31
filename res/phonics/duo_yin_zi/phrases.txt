@@ -260,6 +260,10 @@
 # 比 bǐ
 比率: bǐ/lǜ
 
+# ==== 边（既定 biān）
+# 边 biān
+边长在: biān/cháng/zài
+
 # ==== 便（既定 biàn）
 # 便 pián
 便佞: pián/nìng
@@ -437,7 +441,16 @@
 长江: cháng/jiāng
 长短: cháng/duǎn
 长话: cháng/huà
+专长在: zhuān/cháng/zài
+保长期: bǎo/cháng/qī
+全长在: quán/cháng/zài
+周长在: zhōu/cháng/zài
 州长江: zhōu/cháng/jiāng
+擅长在: shàn/cháng/zài
+时长在: shí/cháng/zài
+波长在: bō/cháng/zài
+特长在: tè/cháng/zài
+确保长: què/bǎo/cháng
 组长度: zǔ/cháng/dù
 部长江: bù/cháng/jiāng
 长大衣: cháng/dà/yī
@@ -447,6 +460,7 @@
 乡长: xiāng/zhǎng
 亭长: tíng/zhǎng
 会长: huì/zhǎng
+保长: bǎo/zhǎng
 兄长: xiōng/zhǎng
 军长: jūn/zhǎng
 助长: zhù/zhǎng
@@ -494,6 +508,7 @@
 生长: shēng/zhǎng
 疯长: fēng/zhǎng
 痴长: chī/zhǎng
+盟长: méng/zhǎng
 省长: shěng/zhǎng
 矿长: kuàng/zhǎng
 社长: shè/zhǎng
@@ -522,6 +537,7 @@
 长势: zhǎng/shì
 长史: zhǎng/shǐ
 长吏: zhǎng/lì
+长在: zhǎng/zài
 长大: zhǎng/dà
 长女: zhǎng/nǚ
 长姊: zhǎng/zǐ
@@ -553,10 +569,13 @@
 院长: yuàn/zhǎng
 馆长: guǎn/zhǎng
 首长: shǒu/zhǎng
+万户长: wàn/hù/zhǎng
 乘务长: chéng/wù/zhǎng
 典狱长: diǎn/yù/zhǎng
 军士长: jūn/shì/zhǎng
 列车长: liè/chē/zhǎng
+副段长: fù/duàn/zhǎng
+千户长: qiān/hù/zhǎng
 参谋长: cān/móu/zhǎng
 司务长: sī/wù/zhǎng
 委员长: wěi/yuán/zhǎng
@@ -570,6 +589,7 @@
 灵长类: líng/zhǎng/lèi
 理事长: lǐ/shì/zhǎng
 百夫长: bǎi/fū/zhǎng
+百户长: bǎi/hù/zhǎng
 监狱长: jiān/yù/zhǎng
 秘书长: mì/shū/zhǎng
 营运长: yíng/yùn/zhǎng
@@ -579,6 +599,7 @@
 里长伯: lǐ/zhǎng/bó
 长不大: zhǎng/bu/dà
 长不高: zhǎng/bu/gāo
+长公主: zhǎng/gōng/zhǔ
 长知识: zhǎng/zhī/shi
 长见识: zhǎng/jiàn/shi
 长记性: zhǎng/jì/xing
@@ -1777,6 +1798,10 @@
 降服: xiáng/fú
 降顺: xiáng/shùn
 
+# ==== 胶（既定 jiāo）
+# 胶 jiāo
+胶卷》: jiāo/juǎn/-
+
 # ==== 角（既定 jiǎo）
 # 角 jiǎo
 角度: jiǎo/dù
@@ -1800,8 +1825,14 @@
 教练: jiào/liàn
 教育: jiào/yù
 教训: jiào/xùn
+教学生产: jiào/xué/shēng/chǎn
+教学生动: jiào/xué/shēng/dòng
+教学生态: jiào/xué/shēng/tài
+教学生活: jiào/xué/shēng/huó
+教学生涯: jiào/xué/shēng/yá
 # 教 jiāo
 教书: jiāo/shū
+教学生: jiāo/xué/shēng
 
 # ==== 接（既定 jiē）
 # 接 jiē
@@ -1900,6 +1931,12 @@
 拮据: jié/jū
 
 # ==== 卷（既定 juǎn）
+# 卷 juǎn
+》卷入: -/juǎn/rù
+》卷起: -/juǎn/qǐ
+席卷》: xí/juǎn/-
+席卷之: xí/juǎn/zhī
+春卷》: chūn/juǎn/-
 # 卷 juàn
 0卷: -/juàn
 1卷: -/juàn
@@ -1911,6 +1948,8 @@
 7卷: -/juàn
 8卷: -/juàn
 9卷: -/juàn
+·卷: -/juàn
+》卷: -/juàn
 一卷: yī/juàn
 七卷: qī/juàn
 万卷: wàn/juàn
@@ -1923,10 +1962,12 @@
 二卷: èr/juàn
 五卷: wǔ/juàn
 交卷: jiāo/juàn
+余卷: yú/juàn
 兩卷: liǎng/juàn
 八卷: bā/juàn
 六卷: liù/juàn
 十卷: shí/juàn
+千卷: qiān/juàn
 卷0: juàn/-
 卷1: juàn/-
 卷2: juàn/-
@@ -1937,9 +1978,11 @@
 卷7: juàn/-
 卷8: juàn/-
 卷9: juàn/-
+卷》: juàn/-
 卷一: juàn/yī
 卷七: juàn/qī
 卷三: juàn/sān
+卷之: juàn/zhī
 卷九: juàn/jiǔ
 卷二: juàn/èr
 卷五: juàn/wǔ
@@ -1949,22 +1992,31 @@
 卷四: juàn/sì
 卷宗: juàn/zōng
 卷帙: juàn/zhì
+卷数: juàn/shù
+卷數: juàn/shù
+卷末: juàn/mò
+卷第: juàn/dì
 卷軸: juàn/zhóu
 卷轴: juàn/zhóu
 卷面: juàn/miàn
+卷首: juàn/shǒu
 压卷: yā/juàn
+各卷: gè/juàn
 吊卷: diào/juàn
 問卷: wèn/juàn
 四卷: sì/juàn
 图卷: tú/juàn
 圖卷: tú/juàn
 壓卷: yā/juàn
+宝卷: bǎo/juàn
+寶卷: bǎo/juàn
 开卷: kāi/juàn
 批卷: pī/juàn
 披卷: pī/juàn
 掩卷: yǎn/juàn
 文卷: wén/juàn
 書卷: shū/juàn
+本卷: běn/juàn
 案卷: àn/juàn
 残卷: cán/juàn
 殘卷: cán/juàn
@@ -1974,14 +2026,18 @@
 百卷: bǎi/juàn
 答卷: dá/juàn
 經卷: jīng/juàn
+繪卷: huì/juàn
 经卷: jīng/juàn
+绘卷: huì/juàn
 考卷: kǎo/juàn
 萬卷: wàn/juàn
 評卷: píng/juàn
 試卷: shì/juàn
+該卷: gāi/juàn
 課卷: kè/juàn
 评卷: píng/juàn
 试卷: shì/juàn
+该卷: gāi/juàn
 课卷: kè/juàn
 调卷: diào/juàn
 释卷: shì/juàn
@@ -1994,6 +2050,9 @@
 闭卷: bì/juàn
 问卷: wèn/juàn
 阅卷: yuè/juàn
+餘卷: yú/juàn
+最終卷: zuì/zhōng/juàn
+最终卷: zuì/zhōng/juàn
 死海古卷: sǐ/hǎi/gǔ/juàn
 青灯黄卷: qīng/dēng/huáng/juàn
 青燈黃卷: qīng/dēng/huáng/juàn
@@ -2281,6 +2340,10 @@
 # ==== 门（既定 mén）
 # 门 mén
 门牙: mén/yá
+
+# ==== 盟（既定 méng）
+# 盟 méng
+盟长期: méng/cháng/qī
 
 # ==== 蒙（既定 méng）
 # 蒙 méng
@@ -2853,6 +2916,10 @@
 退避三舍: tuì/bì/sān/shè
 魂不守舍: hún/bù/shǒu/shè
 
+# ==== 身（既定 shēn）
+# 身 shēn
+身长在: shēn/cháng/zài
+
 # ==== 牲（既定 shēng）
 # 牲 shēng
 牲畜: shēng/chù
@@ -2977,6 +3044,10 @@
 提花: tí/huā
 # 提 dī
 提防: dī/fáng
+
+# ==== 体（既定 tǐ）
+# 体 tǐ
+体长在: tǐ/cháng/zài
 
 # ==== 天（既定 tiān）
 # 天 tiān
@@ -3779,6 +3850,8 @@
 卷土重来: juǎn/tǔ/chóng/lái
 重紕貤繆: chóng/pī/yí/miù
 重纰貤缪: chóng/pī/yí/miù
+》卷土重来: -/juǎn/tǔ/chóng/lái
+本卷土重来: běn/juǎn/tǔ/chóng/lái
 
 # ==== 轴（既定 zhóu）
 # 轴 zhóu

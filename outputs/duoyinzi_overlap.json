@@ -1,6 +1,8 @@
 {
     "lookup_table": {
         "lookup_overlap_0": {
+            "重": "重.ss02",
+            "卷": "卷.ss02",
             "长": "长.ss02",
             "丧": "丧.ss02",
             "寸": "寸.ss02",
@@ -10,6 +12,7 @@
             "结": "结.ss02",
             "强": "强.ss02",
             "发": "发.ss02",
+            "教": "教.ss02",
             "晃": "晃.ss02",
             "薄": "薄.ss02",
             "中": "中.ss02",
@@ -39,6 +42,96 @@
         }
     },
     "patterns": {
+        "》卷土重来": {
+            "ignore": "》 卷' 土 重 来",
+            "pattern": [
+                {
+                    "》": null
+                },
+                {
+                    "卷": null
+                },
+                {
+                    "土": null
+                },
+                {
+                    "重": "lookup_overlap_0"
+                },
+                {
+                    "来": null
+                }
+            ]
+        },
+        "》卷入": {
+            "ignore": "》 卷' 入",
+            "pattern": [
+                {
+                    "》": null
+                },
+                {
+                    "卷": null
+                },
+                {
+                    "入": null
+                }
+            ]
+        },
+        "》卷起": {
+            "ignore": "》 卷' 起",
+            "pattern": [
+                {
+                    "》": null
+                },
+                {
+                    "卷": null
+                },
+                {
+                    "起": null
+                }
+            ]
+        },
+        "》卷": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "》": null
+                },
+                {
+                    "卷": "lookup_overlap_0"
+                }
+            ]
+        },
+        "本卷土重来": {
+            "ignore": "本 卷' 土 重 来",
+            "pattern": [
+                {
+                    "本": null
+                },
+                {
+                    "卷": null
+                },
+                {
+                    "土": null
+                },
+                {
+                    "重": "lookup_overlap_0"
+                },
+                {
+                    "来": null
+                }
+            ]
+        },
+        "本卷": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "本": null
+                },
+                {
+                    "卷": "lookup_overlap_0"
+                }
+            ]
+        },
         "一无所长": {
             "ignore": "一 无 所 长'",
             "pattern": [
@@ -399,6 +492,105 @@
                 }
             ]
         },
+        "教学生产": {
+            "ignore": "教' 学 生 产",
+            "pattern": [
+                {
+                    "教": null
+                },
+                {
+                    "学": null
+                },
+                {
+                    "生": null
+                },
+                {
+                    "产": null
+                }
+            ]
+        },
+        "教学生动": {
+            "ignore": "教' 学 生 动",
+            "pattern": [
+                {
+                    "教": null
+                },
+                {
+                    "学": null
+                },
+                {
+                    "生": null
+                },
+                {
+                    "动": null
+                }
+            ]
+        },
+        "教学生态": {
+            "ignore": "教' 学 生 态",
+            "pattern": [
+                {
+                    "教": null
+                },
+                {
+                    "学": null
+                },
+                {
+                    "生": null
+                },
+                {
+                    "态": null
+                }
+            ]
+        },
+        "教学生活": {
+            "ignore": "教' 学 生 活",
+            "pattern": [
+                {
+                    "教": null
+                },
+                {
+                    "学": null
+                },
+                {
+                    "生": null
+                },
+                {
+                    "活": null
+                }
+            ]
+        },
+        "教学生涯": {
+            "ignore": "教' 学 生 涯",
+            "pattern": [
+                {
+                    "教": null
+                },
+                {
+                    "学": null
+                },
+                {
+                    "生": null
+                },
+                {
+                    "涯": null
+                }
+            ]
+        },
+        "教学生": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "教": "lookup_overlap_0"
+                },
+                {
+                    "学": null
+                },
+                {
+                    "生": null
+                }
+            ]
+        },
         "晃晃悠悠": {
             "ignore": "晃 晃 悠' 悠",
             "pattern": [
@@ -528,6 +720,157 @@
                 },
                 {
                     "养": null
+                }
+            ]
+        },
+        "专长在": {
+            "ignore": "专 长' 在",
+            "pattern": [
+                {
+                    "专": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "体长在": {
+            "ignore": "体 长' 在",
+            "pattern": [
+                {
+                    "体": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "全长在": {
+            "ignore": "全 长' 在",
+            "pattern": [
+                {
+                    "全": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "周长在": {
+            "ignore": "周 长' 在",
+            "pattern": [
+                {
+                    "周": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "擅长在": {
+            "ignore": "擅 长' 在",
+            "pattern": [
+                {
+                    "擅": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "时长在": {
+            "ignore": "时 长' 在",
+            "pattern": [
+                {
+                    "时": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "波长在": {
+            "ignore": "波 长' 在",
+            "pattern": [
+                {
+                    "波": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "特长在": {
+            "ignore": "特 长' 在",
+            "pattern": [
+                {
+                    "特": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "身长在": {
+            "ignore": "身 长' 在",
+            "pattern": [
+                {
+                    "身": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "边长在": {
+            "ignore": "边 长' 在",
+            "pattern": [
+                {
+                    "边": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "长在": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "长": "lookup_overlap_0"
+                },
+                {
+                    "在": null
                 }
             ]
         },
@@ -827,6 +1170,45 @@
                 }
             ]
         },
+        "保长期": {
+            "ignore": "保 长' 期",
+            "pattern": [
+                {
+                    "保": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "确保长": {
+            "ignore": "确 保 长'",
+            "pattern": [
+                {
+                    "确": null
+                },
+                {
+                    "保": null
+                },
+                {
+                    "长": null
+                }
+            ]
+        },
+        "保长": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "保": null
+                },
+                {
+                    "长": "lookup_overlap_0"
+                }
+            ]
+        },
         "压轴子": {
             "ignore": null,
             "pattern": [
@@ -941,6 +1323,84 @@
                 }
             ]
         },
+        "席卷》": {
+            "ignore": "席 卷' 》",
+            "pattern": [
+                {
+                    "席": null
+                },
+                {
+                    "卷": null
+                },
+                {
+                    "》": null
+                }
+            ]
+        },
+        "春卷》": {
+            "ignore": "春 卷' 》",
+            "pattern": [
+                {
+                    "春": null
+                },
+                {
+                    "卷": null
+                },
+                {
+                    "》": null
+                }
+            ]
+        },
+        "胶卷》": {
+            "ignore": "胶 卷' 》",
+            "pattern": [
+                {
+                    "胶": null
+                },
+                {
+                    "卷": null
+                },
+                {
+                    "》": null
+                }
+            ]
+        },
+        "卷》": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "卷": "lookup_overlap_0"
+                },
+                {
+                    "》": null
+                }
+            ]
+        },
+        "席卷之": {
+            "ignore": "席 卷' 之",
+            "pattern": [
+                {
+                    "席": null
+                },
+                {
+                    "卷": null
+                },
+                {
+                    "之": null
+                }
+            ]
+        },
+        "卷之": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "卷": "lookup_overlap_0"
+                },
+                {
+                    "之": null
+                }
+            ]
+        },
         "干巴巴": {
             "ignore": "干 巴' 巴",
             "pattern": [
@@ -988,6 +1448,31 @@
                 },
                 {
                     "匠": "lookup_overlap_0"
+                }
+            ]
+        },
+        "盟长期": {
+            "ignore": "盟 长' 期",
+            "pattern": [
+                {
+                    "盟": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "盟长": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "盟": null
+                },
+                {
+                    "长": "lookup_overlap_0"
                 }
             ]
         },

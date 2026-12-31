@@ -90,7 +90,7 @@ happened before; see the commit
 
 - One phrase per line, `PHRASE: syl/syl/...` (one syllable per character, with tone marks)
 - Blank lines and lines starting with `#` (headings, notes) are skipped
-- An ASCII digit can stand in a phrase as context. It has no pinyin, so its reading is `-` (`3卷: -/juàn`). Rules match glyph by glyph, so `3卷` also covers 第13卷 and `卷1` covers 卷12
+- An ASCII digit, `》` or `·` can stand in a phrase as context (`phrase_source.WITHOUT_PINYIN`). It has no pinyin, so its reading is `-` (`3卷: -/juàn`, `》卷: -/juàn`). Rules match glyph by glyph, so `3卷` also covers 第13卷 and `卷1` covers 卷12
 - A phrase can be added anywhere. After adding, run `format_phrases.py`. The file is arranged by character (sections ordered by the pinyin of the section character's default reading, readings inside a section, shorter phrases first inside a reading) and the tool writes the headings. Do not arrange it by hand (`--check` reports whether it is formatted)
 - The arrangement does not affect the outputs (`make_pattern_table.py` re-sorts by phrase length and code point)
 - The writer does not choose the group. Phrases do not need to move when a default reading changes
