@@ -418,20 +418,28 @@ class TestDeriveOverlap:
         ]
         assert data["patterns"]["着手"]["ignore"] is None
 
-    def test_rule_that_cannot_block_the_inner_rule_is_an_error(self, ps):
-        """含む語句の規則が、含まれる語句の置き換えより後ろから始まると止められない。"""
+    def test_ignore_stands_next_to_a_substitution(self, ps):
+        """含む語句が別の字を替えても、既定のまま残す字の置き換えは ignore で止める。"""
         items = phrases(ps, "阿谀: ē/yú", "阿谀差: ā/yú/chā")
         families = ps.classify(items, TABLE).overlap
-        with pytest.raises(ps.PhraseSourceError, match="阿谀差"):
-            ps.derive_overlap(families, TABLE)
+        data = ps.derive_overlap(families, TABLE)
+        rule = data["patterns"]["阿谀差"]
+        assert rule["ignore"] == "阿' 谀 差"
+        assert [bool(*cell.values()) for cell in rule["pattern"]] == [
+            False,
+            False,
+            True,
+        ]
 
-    def test_inner_change_where_the_outer_keeps_the_default_is_an_error(self, ps):
-        """規則は置き換える 1 字だけを入力にするので、含む語句が既定の読みのまま
-        残す位置で含まれる語句が置き換えると、その規則は止められない。"""
-        items = phrases(ps, "着子: zhuó/zi", "背着子: bēi/zháo/zi")
+    def test_ignore_marks_every_character_that_stays(self, ps):
+        """中の語句が 2 字以上を替えるときは、残す字のすべてに印を付ける。"""
+        items = phrases(ps, "着子: zhuó/zi", "背着子: bèi/zháo/zǐ")
         families = ps.classify(items, TABLE).overlap
-        with pytest.raises(ps.PhraseSourceError, match="背着子"):
-            ps.derive_overlap(families, TABLE)
+        data = ps.derive_overlap(families, TABLE)
+        assert data["patterns"]["背着子"] == {
+            "ignore": "背 着' 子'",
+            "pattern": [{"背": None}, {"着": None}, {"子": None}],
+        }
 
 
 class TestRealData:

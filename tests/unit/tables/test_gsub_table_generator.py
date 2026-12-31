@@ -395,6 +395,45 @@ class TestRclt2:
         ]
 
     @pytest.mark.unit
+    def test_each_marked_character_gets_an_ignore_rule(self):
+        overlap: OverlapRules = {
+            "lookup_table": {},
+            "patterns": {
+                "特别": {"ignore": "特' 别'", "pattern": [{"特": None}, {"别": None}]}
+            },
+        }
+        rules = _gsub(self.CMAP, overlap=overlap)["lookups"]["lookup_rclt_2"][
+            "subtables"
+        ]
+
+        assert [(r["apply"], r["inputBegins"], r["inputEnds"]) for r in rules] == [
+            ([], 0, 1),
+            ([], 1, 2),
+        ]
+
+    @pytest.mark.unit
+    def test_an_ignore_rule_still_matches_after_the_phrase_changed_a_character(self):
+        overlap: OverlapRules = {
+            "lookup_table": {"lookup_exception_0": {"特": "特.ss10"}},
+            "patterns": {
+                "特别": {
+                    "ignore": "特 别'",
+                    "pattern": [{"特": "lookup_exception_0"}, {"别": None}],
+                }
+            },
+        }
+        rules = _gsub(self.CMAP, overlap=overlap)["lookups"]["lookup_rclt_2"][
+            "subtables"
+        ]
+
+        assert rules[0] == {
+            "match": [["uni7279", "uni7279.ss10"], ["uni522B"]],
+            "apply": [],
+            "inputBegins": 1,
+            "inputEnds": 2,
+        }
+
+    @pytest.mark.unit
     def test_empty_overlap_adds_no_lookup(self):
         lookups = _gsub({}, overlap=NO_OVERLAPS)["lookups"]
 
