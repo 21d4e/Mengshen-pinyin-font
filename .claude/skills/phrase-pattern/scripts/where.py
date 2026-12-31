@@ -60,17 +60,6 @@ class Data:
     outputs_one: list[tuple[int, str, str, list[str]]]
 
 
-def load_mapping(path: Path) -> Mapping:
-    """`U+4E0D: bù,bú,fōu  # 不` の行から {字: [読み, ...]} を作る。"""
-    mapping: Mapping = {}
-    for line in path.read_text(encoding="utf-8").splitlines():
-        head, _, rest = line.partition(": ")
-        if not head.startswith("U+") or not rest:
-            continue
-        mapping[chr(int(head[2:], 16))] = rest.split(" ")[0].split(",")
-    return mapping
-
-
 def load_tables(root: Path) -> dict[str, Table]:
     """phrases.txt を、生成と同じ規則で 1 字置換・複数字置換・重なり語句の表に分ける。"""
     phrases = phrase_source.load_phrases(root / SOURCE_FILE)
@@ -101,7 +90,7 @@ def load_outputs_one(path: Path) -> list[tuple[int, str, str, list[str]]]:
 
 
 def load_data(root: Path) -> Data:
-    mapping = load_mapping(root / MAPPING_FILE)
+    mapping = phrase_source.load_reading_table(root / MAPPING_FILE)
     return Data(mapping, load_tables(root), load_outputs_one(root / OUTPUT_SINGLE_FILE))
 
 

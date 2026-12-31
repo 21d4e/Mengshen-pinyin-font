@@ -132,7 +132,7 @@ def diff_as_text(old: str, new: str, result: FontDiff, limit: int) -> str:
     lines += _head(
         [
             f"{p.kind} {p.text}: {_shown_readings(p.old)} -> "
-            f"{_shown_readings(p.new)} (expected {'/'.join(p.expected)})"
+            f"{_shown_readings(p.new)} (expected {'/'.join(shown(r) for r in p.expected)})"
             for p in result.phrases
         ],
         limit,

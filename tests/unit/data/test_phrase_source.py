@@ -79,7 +79,9 @@ class TestParse:
     def test_load_reading_table(self, ps, tmp_path):
         path = tmp_path / "m.txt"
         path.write_text("U+7740: zháo,zhe  #着\nU+624B: shǒu  #手\n", encoding="utf-8")
-        assert ps.load_reading_table(path) == {"着": ["zháo", "zhe"], "手": ["shǒu"]}
+        hanzi = {"着": ["zháo", "zhe"], "手": ["shǒu"]}
+        digits = {digit: ["-"] for digit in "0123456789"}
+        assert ps.load_reading_table(path) == hanzi | digits
 
 
 class TestCheck:
@@ -464,6 +466,30 @@ class TestDeriveOverlap:
             "ignore": "背 着' 子'",
             "pattern": [{"背": None}, {"着": None}, {"子": None}],
         }
+
+
+class TestDigits:
+    """算用数字は拼音の無い文脈の字として語句に書ける（0卷: -/juàn）。"""
+
+    @pytest.fixture
+    def table(self, ps, tmp_path):
+        path = tmp_path / "merged-mapping-table.txt"
+        path.write_text("U+5377: juǎn,juàn  #卷\n", encoding="utf-8")
+        return ps.load_reading_table(path)
+
+    def test_a_digit_is_context(self, ps, table):
+        items = phrases(ps, "3卷: -/juàn", "卷0: juàn/-")
+        assert ps.check(items, table) == []
+        assert texts(ps.classify(items, table).single) == ["3卷", "卷0"]
+        assert ps.non_default_positions(items[0], table) == [1]
+
+    def test_a_digit_has_no_reading(self, ps, table):
+        (error,) = ps.check(phrases(ps, "3卷: sān/juàn"), table)
+        assert "3 'sān' is not one of the readings" in error
+
+    def test_a_hanzi_needs_a_reading(self, ps, table):
+        (error,) = ps.check(phrases(ps, "3卷: -/-"), table)
+        assert "卷 '-' is not one of the readings" in error
 
 
 class TestRealData:

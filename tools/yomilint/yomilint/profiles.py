@@ -5,6 +5,7 @@ nothing about pinyin; they ask the profile.
 """
 
 import unicodedata
+from collections.abc import Sequence
 from typing import override
 
 # Base letter -> the same letter with tones 1 to 4.
@@ -25,6 +26,9 @@ class Profile:
     """A kind of annotation. The base class accepts any reading as it is."""
 
     name = "generic"
+
+    def normalize_all(self, readings: Sequence[str | None]) -> list[str | None]:
+        return [None if r is None else self.normalize(r) for r in readings]
 
     def normalize(self, reading: str) -> str:
         return unicodedata.normalize("NFC", reading)

@@ -68,6 +68,11 @@ class OverlapRules(TypedDict):
     patterns: dict[str, OverlapPattern]
 
 
+# 拼音の無い字（算用数字）の読みの書き方
+NO_READING = "-"
+DIGITS = "0123456789"
+
+
 class Phrase(NamedTuple):
     text: str
     readings: tuple[str, ...]
@@ -130,8 +135,13 @@ def load_phrases(path: PathLike = SOURCE_FILE) -> list[Phrase]:
 
 
 def load_reading_table(path: PathLike = MAPPING_TABLE_FILE) -> Table:
-    """`U+7740: zháo,zhù,...  #着` の行を {字: [読み, ...]} にする。"""
-    return dict(iter_reading_lines(Path(path)))
+    """`U+7740: zháo,zhù,...  #着` の行を {字: [読み, ...]} にする。
+
+    算用数字は表に無いが、語句の文脈に書けるように足す（`3卷: -/juàn`）。
+    読みは NO_READING だけなので、置き換わることも節の字になることもない。
+    """
+    digits = {digit: [NO_READING] for digit in DIGITS}
+    return digits | dict(iter_reading_lines(Path(path)))
 
 
 def non_default_positions(phrase: Phrase, table: Table) -> list[int]:

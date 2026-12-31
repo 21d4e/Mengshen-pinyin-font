@@ -10,10 +10,11 @@ Dictionary = dict[str, list[str]]
 
 @dataclass(frozen=True)
 class Phrase:
-    """A text and the reading each of its characters should show."""
+    """A text and the reading each of its characters should show, None for a
+    character without annotation."""
 
     text: str
-    readings: list[str]
+    readings: list[str | None]
     line: int
 
     @override
@@ -48,16 +49,17 @@ def _mengshen_dictionary(path: Path) -> Dictionary:
 
 
 def _mengshen_phrases(path: Path) -> list[Phrase]:
-    # `着手: zhuó/shǒu, 背着手: bèi/zhe/shǒu`
+    # `着手: zhuó/shǒu, 背着手: bèi/zhe/shǒu`; `-` in `3卷: -/juàn` is no reading
     phrases: list[Phrase] = []
     for number, line in _lines(path):
         for part in line.split(","):
             text, separator, readings = part.partition(":")
             if not separator:
                 raise DataError(f"{path}:{number}: no readings in {part.strip()!r}")
-            phrases.append(
-                Phrase(text.strip(), [r.strip() for r in readings.split("/")], number)
-            )
+            shown = [
+                None if r.strip() == "-" else r.strip() for r in readings.split("/")
+            ]
+            phrases.append(Phrase(text.strip(), shown, number))
     return phrases
 
 

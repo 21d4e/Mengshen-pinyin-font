@@ -46,12 +46,12 @@ class PhraseView:
     text: str
     expected: list[Cell]
     actual: list[Cell]
-    wanted: list[str]
+    wanted: list[str | None]
     got: list[str | None]
     comparable: bool
 
 
-def _glyph_for_reading(context: Context, char: str, reading: str) -> str | None:
+def _glyph_for_reading(context: Context, char: str, reading: str | None) -> str | None:
     """The first glyph the font can show for `char` that reads `reading`:
     the default one, a variation sequence's, or an alternate of `aalt`."""
     for glyph in context.glyphs_of(char):
@@ -68,7 +68,7 @@ def phrase_view(context: Context, text: str) -> PhraseView | None:
     for item in context.phrases:
         if item.text != text:
             continue
-        wanted = [context.profile.normalize(r) for r in item.readings]
+        wanted = context.profile.normalize_all(item.readings)
         if len(wanted) != len(text):
             continue
         if any(font.glyph_for(c) is None for c in text):

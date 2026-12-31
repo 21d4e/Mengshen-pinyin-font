@@ -169,6 +169,13 @@ class TestVerifyClassification:
         )
         assert report["counts"] == {"ok": 1, "fallback": 1, "wrong": 0}
 
+    def test_a_digit_shows_no_reading(self):
+        cases = [{"phrase": "3", "expected": ["-"], "source": "t"}]
+        report = gsub_checker.verify_phrases(
+            TABLE, cases, CHAR_TO_GLYPH | {"3": "g3"}, GLYPH_TO_CHAR, lambda c: []
+        )
+        assert report["counts"] == {"ok": 1, "fallback": 0, "wrong": 0}
+
 
 class TestCharRuleGraph:
     def test_rules_for_target_char(self):
