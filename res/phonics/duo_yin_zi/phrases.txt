@@ -1901,6 +1901,16 @@
 
 # ==== 卷（既定 juǎn）
 # 卷 juàn
+0卷: -/juàn
+1卷: -/juàn
+2卷: -/juàn
+3卷: -/juàn
+4卷: -/juàn
+5卷: -/juàn
+6卷: -/juàn
+7卷: -/juàn
+8卷: -/juàn
+9卷: -/juàn
 一卷: yī/juàn
 七卷: qī/juàn
 万卷: wàn/juàn
@@ -1917,6 +1927,16 @@
 八卷: bā/juàn
 六卷: liù/juàn
 十卷: shí/juàn
+卷0: juàn/-
+卷1: juàn/-
+卷2: juàn/-
+卷3: juàn/-
+卷4: juàn/-
+卷5: juàn/-
+卷6: juàn/-
+卷7: juàn/-
+卷8: juàn/-
+卷9: juàn/-
 卷一: juàn/yī
 卷七: juàn/qī
 卷三: juàn/sān
