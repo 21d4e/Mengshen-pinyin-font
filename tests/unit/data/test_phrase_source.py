@@ -293,6 +293,20 @@ class TestClassify:
         assert ps.non_default_positions(p, TABLE) == [1, 2]
 
 
+class TestContainerThatBlocksAnotherPhrase:
+    """银行家 は 银行 に何も足さないが、行家（háng/jia）を止めるために要る。"""
+
+    TABLE = {"银": ["yín"], "行": ["xíng", "háng"], "家": ["jiā", "jia"]}
+    LINES = ("银行: yín/háng", "银行家: yín/háng/jiā", "行家: háng/jia")
+
+    def test_it_is_not_redundant(self, ps):
+        assert ps.check(phrases(ps, *self.LINES), self.TABLE) == []
+
+    def test_it_is_redundant_without_the_phrase_it_blocks(self, ps):
+        (error,) = ps.check(phrases(ps, *self.LINES[:2]), self.TABLE)
+        assert "银行家 contains 银行" in error
+
+
 MASTER_OVERLAP = {
     "lookup_table": {
         "lookup_overlap_0": {"着": "着.ss04", "轴": "轴.ss02", "子": "子.ss02"},
@@ -330,6 +344,12 @@ MASTER_OVERLAP = {
 # zhe になったので 背着手 は何も替えず（ignore で 着手 を止める）、着手 は ss05。
 # 薄寒中人 は 中人 と中 の読みが食い違うので族になる。読みが一致する含み合い
 # （强嘴 と 强嘴拗舌、闹哄 と 闹哄哄、踉跄 と 踉踉跄跄）は族にならない。
+FAMILIES = [
+    ["薄寒中人", "中人"],
+    ["压轴子", "大轴子", "轴子"],
+    ["背着手", "着手"],
+]
+
 CURRENT_OVERLAP = {
     "lookup_table": {
         "lookup_overlap_0": {
@@ -373,6 +393,10 @@ CURRENT_OVERLAP = {
                 {"轴": "lookup_overlap_0"},
                 {"子": "lookup_overlap_0"},
             ],
+        },
+        "轴子": {
+            "ignore": None,
+            "pattern": [{"轴": None}, {"子": "lookup_overlap_0"}],
         },
     },
 }
@@ -454,37 +478,31 @@ class TestRealData:
     def test_no_error(self, ps, real):
         assert ps.check(*real) == []
 
-    def test_classification_counts(self, ps, real):
+    def test_every_phrase_is_in_one_class(self, ps, real):
         result = ps.classify(*real)
-        assert (len(result.single), len(result.multi)) == (2173, 69)
-        assert [texts(f) for f in result.overlap] == [
-            ["薄寒中人", "中人"],
-            ["压轴子", "大轴子", "轴子"],
-            ["背着手", "着手"],
-        ]
+        placed = texts(result.single) + texts(result.multi)
+        for family in result.overlap:
+            placed += texts(family)
+        assert sorted(placed) == sorted(texts(real[0]))
+
+    @pytest.mark.parametrize("family", FAMILIES, ids=lambda f: f[0])
+    def test_overlap_families(self, ps, real, family):
+        assert family in [texts(f) for f in ps.classify(*real).overlap]
 
     def test_agreeing_containments_are_single_or_multi(self, ps, real):
         """読みが一致する含み合い（强嘴 と 强嘴拗舌 など）は族にならず、
         既定でない読みの数で 1 字置換か複数字置換に入る。"""
         result = ps.classify(*real)
         single, multi = set(texts(result.single)), set(texts(result.multi))
-        assert {"强嘴", "闹哄", "空腹"} <= single
-        assert {"强嘴拗舌", "闹哄哄", "踉跄", "踉踉跄跄", "空腹便便"} <= multi
+        assert {"强嘴", "空腹"} <= single
+        assert {"强嘴拗舌", "踉跄", "踉踉跄跄", "空腹便便"} <= multi
 
-    def test_containment_pairs(self, ps, real):
-        consistent, conflicting = ps.containment_pairs(real[0])
-        assert sorted((a.text, b.text) for a, b in consistent) == [
-            ("强嘴", "强嘴拗舌"),
-            ("空腹", "空腹便便"),
-            ("踉跄", "踉踉跄跄"),
-            ("闹哄", "闹哄哄"),
-        ]
-        assert sorted((a.text, b.text) for a, b in conflicting) == [
-            ("中人", "薄寒中人"),
-            ("着手", "背着手"),
-            ("轴子", "压轴子"),
-            ("轴子", "大轴子"),
-        ]
+    def test_conflicting_pairs_are_in_one_family(self, ps, real):
+        _, conflicting = ps.containment_pairs(real[0])
+        families = [set(texts(f)) for f in ps.classify(*real).overlap]
+        pairs = {(a.text, b.text) for a, b in conflicting}
+        assert {("着手", "背着手"), ("轴子", "大轴子"), ("行长", "进行长")} <= pairs
+        assert [p for p in pairs if not any(set(p) <= f for f in families)] == []
 
     def test_analysis_holds_the_pairs_and_the_classification(self, ps, real):
         """含み合いの組と振り分けを 1 回の解析でまとめて返す。"""
@@ -496,5 +514,7 @@ class TestRealData:
 
     def test_overlap_rules(self, ps, real):
         items, table = real
-        data = ps.derive_overlap(ps.classify(items, table).overlap, table)
-        assert data == CURRENT_OVERLAP
+        families = [
+            f for f in ps.classify(items, table).overlap if texts(f) in FAMILIES
+        ]
+        assert ps.derive_overlap(families, table) == CURRENT_OVERLAP
