@@ -1,14 +1,432 @@
 {
     "lookup_table": {
         "lookup_overlap_0": {
+            "长": "长.ss02",
+            "丧": "丧.ss02",
+            "寸": "寸.ss02",
+            "搭": "搭.ss02",
+            "转": "转.ss02",
+            "悠": "悠.ss02",
+            "结": "结.ss02",
+            "强": "强.ss02",
+            "发": "发.ss02",
+            "晃": "晃.ss02",
             "薄": "薄.ss02",
             "中": "中.ss02",
+            "相": "相.ss02",
+            "恶": "恶.ss02",
+            "心": "心.ss02",
+            "供": "供.ss02",
+            "是": "是.ss02",
+            "行": "行.ss02",
+            "家": "家.ss03",
+            "和": "和.ss08",
             "轴": "轴.ss02",
             "子": "子.ss02",
-            "着": "着.ss05"
+            "作": "作.ss03",
+            "坊": "坊.ss03",
+            "巴": "巴.ss02",
+            "匠": "匠.ss02",
+            "片": "片.ss02",
+            "儿": "儿.ss06",
+            "着": "着.ss05",
+            "哄": "哄.ss02",
+            "处": "处.ss02"
+        },
+        "lookup_overlap_1": {
+            "哄": "哄.ss04",
+            "处": "处.ss03"
         }
     },
     "patterns": {
+        "一无所长": {
+            "ignore": "一 无 所 长'",
+            "pattern": [
+                {
+                    "一": null
+                },
+                {
+                    "无": null
+                },
+                {
+                    "所": null
+                },
+                {
+                    "长": null
+                }
+            ]
+        },
+        "其所长": {
+            "ignore": "其 所 长'",
+            "pattern": [
+                {
+                    "其": null
+                },
+                {
+                    "所": null
+                },
+                {
+                    "长": null
+                }
+            ]
+        },
+        "有所长": {
+            "ignore": "有 所 长'",
+            "pattern": [
+                {
+                    "有": null
+                },
+                {
+                    "所": null
+                },
+                {
+                    "长": null
+                }
+            ]
+        },
+        "所长": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "所": null
+                },
+                {
+                    "长": "lookup_overlap_0"
+                }
+            ]
+        },
+        "丧家之犬": {
+            "ignore": "丧' 家 之 犬",
+            "pattern": [
+                {
+                    "丧": null
+                },
+                {
+                    "家": null
+                },
+                {
+                    "之": null
+                },
+                {
+                    "犬": null
+                }
+            ]
+        },
+        "丧家之狗": {
+            "ignore": "丧' 家 之 狗",
+            "pattern": [
+                {
+                    "丧": null
+                },
+                {
+                    "家": null
+                },
+                {
+                    "之": null
+                },
+                {
+                    "狗": null
+                }
+            ]
+        },
+        "败国丧家": {
+            "ignore": "败 国 丧' 家",
+            "pattern": [
+                {
+                    "败": null
+                },
+                {
+                    "国": null
+                },
+                {
+                    "丧": null
+                },
+                {
+                    "家": null
+                }
+            ]
+        },
+        "丧家犬": {
+            "ignore": "丧' 家 犬",
+            "pattern": [
+                {
+                    "丧": null
+                },
+                {
+                    "家": null
+                },
+                {
+                    "犬": null
+                }
+            ]
+        },
+        "丧家": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "丧": "lookup_overlap_0"
+                },
+                {
+                    "家": null
+                }
+            ]
+        },
+        "人生长短": {
+            "ignore": "人 生 长' 短",
+            "pattern": [
+                {
+                    "人": null
+                },
+                {
+                    "生": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "短": null
+                }
+            ]
+        },
+        "生长": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "生": null
+                },
+                {
+                    "长": "lookup_overlap_0"
+                }
+            ]
+        },
+        "分寸之末": {
+            "ignore": "分 寸' 之 末",
+            "pattern": [
+                {
+                    "分": null
+                },
+                {
+                    "寸": null
+                },
+                {
+                    "之": null
+                },
+                {
+                    "末": null
+                }
+            ]
+        },
+        "铢两分寸": {
+            "ignore": "铢 两 分 寸'",
+            "pattern": [
+                {
+                    "铢": null
+                },
+                {
+                    "两": null
+                },
+                {
+                    "分": null
+                },
+                {
+                    "寸": null
+                }
+            ]
+        },
+        "分寸": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "分": null
+                },
+                {
+                    "寸": "lookup_overlap_0"
+                }
+            ]
+        },
+        "列车长度": {
+            "ignore": "列 车 长' 度",
+            "pattern": [
+                {
+                    "列": null
+                },
+                {
+                    "车": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "度": null
+                }
+            ]
+        },
+        "列车长": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "列": null
+                },
+                {
+                    "车": null
+                },
+                {
+                    "长": "lookup_overlap_0"
+                }
+            ]
+        },
+        "勾勾搭搭": {
+            "ignore": "勾 勾 搭' 搭",
+            "pattern": [
+                {
+                    "勾": null
+                },
+                {
+                    "勾": null
+                },
+                {
+                    "搭": null
+                },
+                {
+                    "搭": null
+                }
+            ]
+        },
+        "勾搭": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "勾": null
+                },
+                {
+                    "搭": "lookup_overlap_0"
+                }
+            ]
+        },
+        "宛转悠扬": {
+            "ignore": "宛 转' 悠' 扬",
+            "pattern": [
+                {
+                    "宛": null
+                },
+                {
+                    "转": null
+                },
+                {
+                    "悠": null
+                },
+                {
+                    "扬": null
+                }
+            ]
+        },
+        "转悠": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "转": "lookup_overlap_0"
+                },
+                {
+                    "悠": "lookup_overlap_0"
+                }
+            ]
+        },
+        "开花结果": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "开": null
+                },
+                {
+                    "花": null
+                },
+                {
+                    "结": "lookup_overlap_0"
+                },
+                {
+                    "果": null
+                }
+            ]
+        },
+        "强人所难": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "强": "lookup_overlap_0"
+                },
+                {
+                    "人": null
+                },
+                {
+                    "所": null
+                },
+                {
+                    "难": null
+                }
+            ]
+        },
+        "披头散发": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "披": null
+                },
+                {
+                    "头": null
+                },
+                {
+                    "散": null
+                },
+                {
+                    "发": "lookup_overlap_0"
+                }
+            ]
+        },
+        "蓬头散发": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "蓬": null
+                },
+                {
+                    "头": null
+                },
+                {
+                    "散": null
+                },
+                {
+                    "发": "lookup_overlap_0"
+                }
+            ]
+        },
+        "晃晃悠悠": {
+            "ignore": "晃 晃 悠' 悠",
+            "pattern": [
+                {
+                    "晃": "lookup_overlap_0"
+                },
+                {
+                    "晃": "lookup_overlap_0"
+                },
+                {
+                    "悠": null
+                },
+                {
+                    "悠": null
+                }
+            ]
+        },
+        "晃悠": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "晃": "lookup_overlap_0"
+                },
+                {
+                    "悠": "lookup_overlap_0"
+                }
+            ]
+        },
         "薄寒中人": {
             "ignore": null,
             "pattern": [
@@ -23,6 +441,389 @@
                 },
                 {
                     "人": null
+                }
+            ]
+        },
+        "长相厮守": {
+            "ignore": "长' 相' 厮 守",
+            "pattern": [
+                {
+                    "长": null
+                },
+                {
+                    "相": null
+                },
+                {
+                    "厮": null
+                },
+                {
+                    "守": null
+                }
+            ]
+        },
+        "长相思": {
+            "ignore": "长' 相' 思",
+            "pattern": [
+                {
+                    "长": null
+                },
+                {
+                    "相": null
+                },
+                {
+                    "思": null
+                }
+            ]
+        },
+        "长相": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "长": "lookup_overlap_0"
+                },
+                {
+                    "相": "lookup_overlap_0"
+                }
+            ]
+        },
+        "面恶心善": {
+            "ignore": "面 恶' 心' 善",
+            "pattern": [
+                {
+                    "面": null
+                },
+                {
+                    "恶": null
+                },
+                {
+                    "心": null
+                },
+                {
+                    "善": null
+                }
+            ]
+        },
+        "恶心": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "恶": "lookup_overlap_0"
+                },
+                {
+                    "心": "lookup_overlap_0"
+                }
+            ]
+        },
+        "香花供养": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "香": null
+                },
+                {
+                    "花": null
+                },
+                {
+                    "供": "lookup_overlap_0"
+                },
+                {
+                    "养": null
+                }
+            ]
+        },
+        "主要是": {
+            "ignore": "主 要 是'",
+            "pattern": [
+                {
+                    "主": null
+                },
+                {
+                    "要": null
+                },
+                {
+                    "是": null
+                }
+            ]
+        },
+        "只要是": {
+            "ignore": "只 要 是'",
+            "pattern": [
+                {
+                    "只": null
+                },
+                {
+                    "要": null
+                },
+                {
+                    "是": null
+                }
+            ]
+        },
+        "需要是": {
+            "ignore": "需 要 是'",
+            "pattern": [
+                {
+                    "需": null
+                },
+                {
+                    "要": null
+                },
+                {
+                    "是": null
+                }
+            ]
+        },
+        "要是": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "要": null
+                },
+                {
+                    "是": "lookup_overlap_0"
+                }
+            ]
+        },
+        "举行家": {
+            "ignore": "举 行' 家'",
+            "pattern": [
+                {
+                    "举": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "家": null
+                }
+            ]
+        },
+        "实行家": {
+            "ignore": "实 行' 家'",
+            "pattern": [
+                {
+                    "实": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "家": null
+                }
+            ]
+        },
+        "實行家": {
+            "ignore": "實 行' 家'",
+            "pattern": [
+                {
+                    "實": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "家": null
+                }
+            ]
+        },
+        "旅行家": {
+            "ignore": "旅 行' 家'",
+            "pattern": [
+                {
+                    "旅": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "家": null
+                }
+            ]
+        },
+        "銀行家": {
+            "ignore": "銀 行 家'",
+            "pattern": [
+                {
+                    "銀": null
+                },
+                {
+                    "行": "lookup_overlap_0"
+                },
+                {
+                    "家": null
+                }
+            ]
+        },
+        "银行家": {
+            "ignore": "银 行 家'",
+            "pattern": [
+                {
+                    "银": null
+                },
+                {
+                    "行": "lookup_overlap_0"
+                },
+                {
+                    "家": null
+                }
+            ]
+        },
+        "飛行家": {
+            "ignore": "飛 行' 家'",
+            "pattern": [
+                {
+                    "飛": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "家": null
+                }
+            ]
+        },
+        "飞行家": {
+            "ignore": "飞 行' 家'",
+            "pattern": [
+                {
+                    "飞": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "家": null
+                }
+            ]
+        },
+        "行家": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "行": "lookup_overlap_0"
+                },
+                {
+                    "家": "lookup_overlap_0"
+                }
+            ]
+        },
+        "举行长": {
+            "ignore": "举 行' 长'",
+            "pattern": [
+                {
+                    "举": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "长": null
+                }
+            ]
+        },
+        "执行长": {
+            "ignore": "执 行' 长",
+            "pattern": [
+                {
+                    "执": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "长": "lookup_overlap_0"
+                }
+            ]
+        },
+        "旅行长": {
+            "ignore": "旅 行' 长'",
+            "pattern": [
+                {
+                    "旅": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "长": null
+                }
+            ]
+        },
+        "进行长": {
+            "ignore": "进 行' 长'",
+            "pattern": [
+                {
+                    "进": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "长": null
+                }
+            ]
+        },
+        "行长": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "行": "lookup_overlap_0"
+                },
+                {
+                    "长": "lookup_overlap_0"
+                }
+            ]
+        },
+        "传说和": {
+            "ignore": "传 说 和'",
+            "pattern": [
+                {
+                    "传": null
+                },
+                {
+                    "说": null
+                },
+                {
+                    "和": null
+                }
+            ]
+        },
+        "学说和": {
+            "ignore": "学 说 和'",
+            "pattern": [
+                {
+                    "学": null
+                },
+                {
+                    "说": null
+                },
+                {
+                    "和": null
+                }
+            ]
+        },
+        "小说和": {
+            "ignore": "小 说 和'",
+            "pattern": [
+                {
+                    "小": null
+                },
+                {
+                    "说": null
+                },
+                {
+                    "和": null
+                }
+            ]
+        },
+        "说和": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "说": null
+                },
+                {
+                    "和": "lookup_overlap_0"
                 }
             ]
         },
@@ -54,6 +855,192 @@
                 }
             ]
         },
+        "轴子": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "轴": null
+                },
+                {
+                    "子": "lookup_overlap_0"
+                }
+            ]
+        },
+        "处长江": {
+            "ignore": "处 长' 江",
+            "pattern": [
+                {
+                    "处": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "江": null
+                }
+            ]
+        },
+        "处长": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "处": null
+                },
+                {
+                    "长": "lookup_overlap_0"
+                }
+            ]
+        },
+        "州长江": {
+            "ignore": "州 长' 江",
+            "pattern": [
+                {
+                    "州": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "江": null
+                }
+            ]
+        },
+        "州长": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "州": null
+                },
+                {
+                    "长": "lookup_overlap_0"
+                }
+            ]
+        },
+        "工作坊": {
+            "ignore": "工 作' 坊'",
+            "pattern": [
+                {
+                    "工": null
+                },
+                {
+                    "作": null
+                },
+                {
+                    "坊": null
+                }
+            ]
+        },
+        "作坊": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "作": "lookup_overlap_0"
+                },
+                {
+                    "坊": "lookup_overlap_0"
+                }
+            ]
+        },
+        "干巴巴": {
+            "ignore": "干 巴' 巴",
+            "pattern": [
+                {
+                    "干": null
+                },
+                {
+                    "巴": null
+                },
+                {
+                    "巴": null
+                }
+            ]
+        },
+        "干巴": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "干": null
+                },
+                {
+                    "巴": "lookup_overlap_0"
+                }
+            ]
+        },
+        "泥瓦匠": {
+            "ignore": "泥 瓦 匠'",
+            "pattern": [
+                {
+                    "泥": null
+                },
+                {
+                    "瓦": null
+                },
+                {
+                    "匠": null
+                }
+            ]
+        },
+        "瓦匠": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "瓦": null
+                },
+                {
+                    "匠": "lookup_overlap_0"
+                }
+            ]
+        },
+        "相片儿": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "相": "lookup_overlap_0"
+                },
+                {
+                    "片": "lookup_overlap_0"
+                },
+                {
+                    "儿": "lookup_overlap_0"
+                }
+            ]
+        },
+        "相片": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "相": "lookup_overlap_0"
+                },
+                {
+                    "片": null
+                }
+            ]
+        },
+        "组长度": {
+            "ignore": "组 长' 度",
+            "pattern": [
+                {
+                    "组": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "度": null
+                }
+            ]
+        },
+        "组长": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "组": null
+                },
+                {
+                    "长": "lookup_overlap_0"
+                }
+            ]
+        },
         "背着手": {
             "ignore": "背 着' 手",
             "pattern": [
@@ -76,6 +1063,156 @@
                 },
                 {
                     "手": null
+                }
+            ]
+        },
+        "道长度": {
+            "ignore": "道 长' 度",
+            "pattern": [
+                {
+                    "道": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "度": null
+                }
+            ]
+        },
+        "道长": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "道": null
+                },
+                {
+                    "长": "lookup_overlap_0"
+                }
+            ]
+        },
+        "部长江": {
+            "ignore": "部 长' 江",
+            "pattern": [
+                {
+                    "部": null
+                },
+                {
+                    "长": null
+                },
+                {
+                    "江": null
+                }
+            ]
+        },
+        "部长": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "部": null
+                },
+                {
+                    "长": "lookup_overlap_0"
+                }
+            ]
+        },
+        "长大衣": {
+            "ignore": "长' 大 衣",
+            "pattern": [
+                {
+                    "长": null
+                },
+                {
+                    "大": null
+                },
+                {
+                    "衣": null
+                }
+            ]
+        },
+        "长大": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "长": "lookup_overlap_0"
+                },
+                {
+                    "大": null
+                }
+            ]
+        },
+        "闹哄哄": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "闹": null
+                },
+                {
+                    "哄": "lookup_overlap_0"
+                },
+                {
+                    "哄": "lookup_overlap_0"
+                }
+            ]
+        },
+        "闹哄": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "闹": null
+                },
+                {
+                    "哄": "lookup_overlap_1"
+                }
+            ]
+        },
+        "难处理": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "难": null
+                },
+                {
+                    "处": "lookup_overlap_0"
+                },
+                {
+                    "理": null
+                }
+            ]
+        },
+        "难处": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "难": null
+                },
+                {
+                    "处": "lookup_overlap_1"
+                }
+            ]
+        },
+        "颤悠悠": {
+            "ignore": "颤 悠' 悠",
+            "pattern": [
+                {
+                    "颤": null
+                },
+                {
+                    "悠": null
+                },
+                {
+                    "悠": null
+                }
+            ]
+        },
+        "颤悠": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "颤": null
+                },
+                {
+                    "悠": "lookup_overlap_0"
                 }
             ]
         }

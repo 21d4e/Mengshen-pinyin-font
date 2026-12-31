@@ -6,7 +6,6 @@
 # test-pinned: a simplified character whose reading test_traditional_keeps_simplified_readings.py or test_restored_readings.py requires;
 # external-source: a reading that an external source lists although no pinyin-data file does (see the note of the row);
 # zdic-only-pinned: the same kind of pair, pinned by KEPT in test_zdic_only_non8105_readings.py (e.g. 诶 ēi, Issue #30).
-phrase-data	U+4E09	sā	三	岁寒三友
 phrase-data	U+4E8E	wū	于	于戏/于熙/于穆
 phrase-data	U+4ED3	chuàng	仓	仓兄
 phrase-data	U+4F57	tā	佗	佗乡/佗人/佗方
@@ -17,7 +16,6 @@ counterpart	U+50F1	hù	僱	雇
 counterpart	U+5167	nà	內	内
 phrase-data	U+538C	yā	厌	克厌/厌宜/厌当
 phrase-data	U+5398	xī	厘	安厘王
-phrase-data	U+53CC	huāng	双	双斑绿柳莺
 counterpart	U+5433	tūn	吳	吴
 counterpart	U+5606	yòu	嘆	叹
 counterpart	U+5630	jiào	嘰	叽
@@ -26,7 +24,6 @@ counterpart	U+56EA	chuāng	囪	囱
 counterpart	U+5712	wán	園	园
 counterpart	U+5718	qiú	團	团
 phrase-data	U+5792	lǜ	垒	郁垒/郁垒神荼/郁垒符
-phrase-data	U+5806	tuī	堆	堆高车
 counterpart	U+580A	shèng	堊	垩
 counterpart	U+58BE	yín	墾	垦
 counterpart	U+5BE7	zhù	寧	宁
@@ -37,7 +34,6 @@ counterpart	U+5EE3	ān	廣	广
 phrase-data	U+5F81	zhǐ	征	三征七辟/九征/五征
 phrase-data	U+6052	gèng	恒	日升月恒
 phrase-data	U+6063	cī	恣	狂恣/放恣
-phrase-data	U+60F3	xiǎn	想	臆想狂
 counterpart	U+616E	bì	慮	虑
 counterpart	U+617C	cù	慼	戚
 counterpart	U+6190	líng	憐	怜
@@ -74,9 +70,7 @@ counterpart	U+6EF7	xī	滷	卤
 phrase-data	U+6F31	sòu	漱	枕石漱流
 counterpart	U+6F54	jí	潔	洁
 counterpart	U+7051	cuǐ	灑	洒
-phrase-data	U+70B8	dàn	炸	简易爆炸装置
 counterpart	U+71ED	chóng	燭	烛
-phrase-data	U+7206	zhà	爆	简易爆炸装置
 counterpart	U+7375	què	獵	猎
 counterpart	U+773E	yín	眾	众
 phrase-data	U+7740	zhù	着	彰明较着/以微知着/威望素着
@@ -132,7 +126,6 @@ phrase-data	U+951C	yǐ	锜	兰锜/崎锜/汪锜卫国
 counterpart	U+95E2	bì	闢	辟
 phrase-data	U+960F	yù	阏	阏与
 counterpart	U+96B8	dài	隸	隶
-counterpart	U+96D9	huāng	雙	双
 phrase-data	U+9765	yǎn	靥	披毛索靥
 counterpart	U+98B1	yí	颱	台
 counterpart	U+9918	xú	餘	余

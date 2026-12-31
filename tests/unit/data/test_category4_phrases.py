@@ -1,8 +1,8 @@
-"""Taiwan place names where 崁 reads kǎn and 舺 reads jiǎ (both default elsewhere).
+"""Taiwan place names with 崁 and 舺.
 
-崁 now defaults to kàn and 舺 to xiá (pinyin.txt's first readings), so these
-words keep their place-name reading through phrases.txt entries. Both are
-attested in pinyin-data (cc_cedict.txt).
+舺 defaults to xiá (pinyin.txt's first reading), so 艋舺 keeps its place-name
+reading jiǎ through a phrases.txt entry, attested in pinyin-data (cc_cedict.txt).
+赤崁楼 reads kàn, the default of 崁 and the reading of the dictionaries (#240).
 """
 
 import unicodedata
@@ -16,8 +16,8 @@ PHRASES = ROOT / "res" / "phonics" / "duo_yin_zi" / "phrases.txt"
 # word -> reading
 # cspell:disable
 EXPECTED_PHRASES = {
-    "赤崁楼": "chì/kǎn/lóu",
-    "赤崁樓": "chì/kǎn/lóu",
+    "赤崁楼": "chì/kàn/lóu",
+    "赤崁樓": "chì/kàn/lóu",
     "艋舺": "měng/jiǎ",
 }
 # cspell:enable

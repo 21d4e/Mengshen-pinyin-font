@@ -6,7 +6,7 @@ of pinyin.txt (or, for 歛 紮 銻, by the reading the simplified character has 
 default; for 鸀 𬭸 𬳶 𬸣 𬜯, which pinyin.txt lacks, by the reading the 汉典 lists
 first). The old default is dropped from the list when nothing else attests it,
 and kept right after the new default otherwise (see test_unattested_readings.py
-and unattested_kept_readings.tsv). The other 61 defaults are listed in
+and unattested_kept_readings.tsv). The other 69 defaults are listed in
 kept_added_defaults.tsv with the reason they stay.
 
 aligned_defaults.tsv lists the 1,034 characters with their old and new default.
