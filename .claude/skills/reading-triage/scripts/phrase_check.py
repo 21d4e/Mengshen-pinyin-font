@@ -212,6 +212,25 @@ def prepare_templates(
             sys.exit(f"make_template_jsons --style {st} failed")
 
 
+def prepare_letters(tree: Path, py: str, env: dict, styles) -> None:
+    """Take the pinyin letters from the letter font where the tree has none.
+
+    Trees from before the letters became an untracked build file carry them in
+    git; a fresh worktree of a later one has to make them first.
+    """
+    for style in styles:
+        st = tree_style(tree, style)
+        if (tree / "tmp" / "json" / f"alphabet_for_pinyin_{st}.json").exists():
+            continue
+        rc = run(
+            [py, "-m", "mengshen.scripts.retrieve_latin_alphabet", "--style", st],
+            cwd=tree,
+            env=env,
+        )
+        if rc:
+            sys.exit(f"retrieve_latin_alphabet --style {st} failed")
+
+
 def prepare_split_templates(
     tree: Path, py: str, env: dict, styles, cache: Path, temp_tree: bool
 ) -> None:
@@ -298,6 +317,7 @@ def cmd_build(args) -> Path:  # noqa: C901
             ),
             worktree is not None,
         )
+        prepare_letters(tree, py, env, styles)
         for st in styles:  # sequential: builds share tmp/json intermediates
             t0 = time.time()
             ttf = out / f"{st}.ttf"
