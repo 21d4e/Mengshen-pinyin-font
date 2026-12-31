@@ -80,7 +80,7 @@ class TestParse:
         path = tmp_path / "m.txt"
         path.write_text("U+7740: zháo,zhe  #着\nU+624B: shǒu  #手\n", encoding="utf-8")
         hanzi = {"着": ["zháo", "zhe"], "手": ["shǒu"]}
-        digits = {digit: ["-"] for digit in "0123456789"}
+        digits = {digit: ["-"] for digit in "0123456789》·"}
         assert ps.load_reading_table(path) == hanzi | digits
 
 
@@ -468,8 +468,8 @@ class TestDeriveOverlap:
         }
 
 
-class TestDigits:
-    """算用数字は拼音の無い文脈の字として語句に書ける（0卷: -/juàn）。"""
+class TestCharactersWithoutPinyin:
+    """算用数字と 》 · は拼音の無い文脈の字として語句に書ける（0卷: -/juàn）。"""
 
     @pytest.fixture
     def table(self, ps, tmp_path):
@@ -482,6 +482,11 @@ class TestDigits:
         assert ps.check(items, table) == []
         assert texts(ps.classify(items, table).single) == ["3卷", "卷0"]
         assert ps.non_default_positions(items[0], table) == [1]
+
+    def test_a_punctuation_mark_is_context(self, ps, table):
+        items = phrases(ps, "》卷: -/juàn", "·卷: -/juàn", "卷》: juàn/-")
+        assert ps.check(items, table) == []
+        assert ps.non_default_positions(items[2], table) == [0]
 
     def test_a_digit_has_no_reading(self, ps, table):
         (error,) = ps.check(phrases(ps, "3卷: sān/juàn"), table)
