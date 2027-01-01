@@ -4,11 +4,13 @@
             "重": "重.ss02",
             "卷": "卷.ss02",
             "长": "长.ss02",
+            "長": "長.ss02",
             "丧": "丧.ss02",
             "寸": "寸.ss02",
             "搭": "搭.ss02",
             "转": "转.ss02",
             "悠": "悠.ss02",
+            "行": "行.ss02",
             "结": "结.ss02",
             "强": "强.ss02",
             "发": "发.ss02",
@@ -16,12 +18,12 @@
             "晃": "晃.ss02",
             "薄": "薄.ss02",
             "中": "中.ss02",
+            "不": "不.ss05",
             "相": "相.ss02",
             "恶": "恶.ss02",
             "心": "心.ss02",
             "供": "供.ss02",
             "是": "是.ss02",
-            "行": "行.ss02",
             "家": "家.ss03",
             "和": "和.ss08",
             "轴": "轴.ss02",
@@ -33,6 +35,8 @@
             "片": "片.ss02",
             "儿": "儿.ss06",
             "着": "着.ss05",
+            "處": "處.ss02",
+            "得": "得.ss02",
             "哄": "哄.ss02",
             "处": "处.ss02"
         },
@@ -188,6 +192,62 @@
                 }
             ]
         },
+        "一無所長": {
+            "ignore": "一 無 所 長'",
+            "pattern": [
+                {
+                    "一": null
+                },
+                {
+                    "無": null
+                },
+                {
+                    "所": null
+                },
+                {
+                    "長": null
+                }
+            ]
+        },
+        "其所長": {
+            "ignore": "其 所 長'",
+            "pattern": [
+                {
+                    "其": null
+                },
+                {
+                    "所": null
+                },
+                {
+                    "長": null
+                }
+            ]
+        },
+        "有所長": {
+            "ignore": "有 所 長'",
+            "pattern": [
+                {
+                    "有": null
+                },
+                {
+                    "所": null
+                },
+                {
+                    "長": null
+                }
+            ]
+        },
+        "所長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "所": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
         "丧家之犬": {
             "ignore": "丧' 家 之 犬",
             "pattern": [
@@ -264,6 +324,62 @@
                 }
             ]
         },
+        "京師長安": {
+            "ignore": "京 師 長' 安",
+            "pattern": [
+                {
+                    "京": null
+                },
+                {
+                    "師": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "安": null
+                }
+            ]
+        },
+        "師長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "師": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "人生長短": {
+            "ignore": "人 生 長' 短",
+            "pattern": [
+                {
+                    "人": null
+                },
+                {
+                    "生": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "短": null
+                }
+            ]
+        },
+        "生長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "生": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
         "人生长短": {
             "ignore": "人 生 长' 短",
             "pattern": [
@@ -337,6 +453,37 @@
                 }
             ]
         },
+        "列車長度": {
+            "ignore": "列 車 長' 度",
+            "pattern": [
+                {
+                    "列": null
+                },
+                {
+                    "車": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "度": null
+                }
+            ]
+        },
+        "列車長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "列": null
+                },
+                {
+                    "車": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
         "列车长度": {
             "ignore": "列 车 长' 度",
             "pattern": [
@@ -396,6 +543,121 @@
                 }
             ]
         },
+        "北市長安": {
+            "ignore": "北 市 長' 安",
+            "pattern": [
+                {
+                    "北": null
+                },
+                {
+                    "市": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "安": null
+                }
+            ]
+        },
+        "市長壽": {
+            "ignore": "市 長' 壽",
+            "pattern": [
+                {
+                    "市": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "壽": null
+                }
+            ]
+        },
+        "市長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "市": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "協議長期": {
+            "ignore": "協 議 長' 期",
+            "pattern": [
+                {
+                    "協": null
+                },
+                {
+                    "議": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "議長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "議": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "國家長期": {
+            "ignore": "國 家 長' 期",
+            "pattern": [
+                {
+                    "國": null
+                },
+                {
+                    "家": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "國家長遠": {
+            "ignore": "國 家 長' 遠",
+            "pattern": [
+                {
+                    "國": null
+                },
+                {
+                    "家": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "遠": null
+                }
+            ]
+        },
+        "家長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "家": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
         "宛转悠扬": {
             "ignore": "宛 转' 悠' 扬",
             "pattern": [
@@ -421,6 +683,177 @@
                 },
                 {
                     "悠": "lookup_overlap_0"
+                }
+            ]
+        },
+        "小西行長": {
+            "ignore": "小 西 行' 長'",
+            "pattern": [
+                {
+                    "小": null
+                },
+                {
+                    "西": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "長": null
+                }
+            ]
+        },
+        "行長時間": {
+            "ignore": "行' 長' 時 間",
+            "pattern": [
+                {
+                    "行": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "時": null
+                },
+                {
+                    "間": null
+                }
+            ]
+        },
+        "執行長": {
+            "ignore": "執 行' 長",
+            "pattern": [
+                {
+                    "執": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "旅行長": {
+            "ignore": "旅 行' 長'",
+            "pattern": [
+                {
+                    "旅": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "長": null
+                }
+            ]
+        },
+        "舉行長": {
+            "ignore": "舉 行' 長'",
+            "pattern": [
+                {
+                    "舉": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "長": null
+                }
+            ]
+        },
+        "行長度": {
+            "ignore": "行' 長' 度",
+            "pattern": [
+                {
+                    "行": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "度": null
+                }
+            ]
+        },
+        "行長期": {
+            "ignore": "行' 長' 期",
+            "pattern": [
+                {
+                    "行": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "行長谷": {
+            "ignore": "行' 長' 谷",
+            "pattern": [
+                {
+                    "行": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "谷": null
+                }
+            ]
+        },
+        "行長途": {
+            "ignore": "行' 長' 途",
+            "pattern": [
+                {
+                    "行": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "途": null
+                }
+            ]
+        },
+        "行長達": {
+            "ignore": "行' 長' 達",
+            "pattern": [
+                {
+                    "行": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "達": null
+                }
+            ]
+        },
+        "進行長": {
+            "ignore": "進 行' 長'",
+            "pattern": [
+                {
+                    "進": null
+                },
+                {
+                    "行": null
+                },
+                {
+                    "長": null
+                }
+            ]
+        },
+        "行長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "行": "lookup_overlap_0"
+                },
+                {
+                    "長": "lookup_overlap_0"
                 }
             ]
         },
@@ -455,6 +888,34 @@
                 },
                 {
                     "难": null
+                }
+            ]
+        },
+        "成長方形": {
+            "ignore": "成 長' 方 形",
+            "pattern": [
+                {
+                    "成": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "方": null
+                },
+                {
+                    "形": null
+                }
+            ]
+        },
+        "成長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "成": null
+                },
+                {
+                    "長": "lookup_overlap_0"
                 }
             ]
         },
@@ -633,6 +1094,79 @@
                 },
                 {
                     "人": null
+                }
+            ]
+        },
+        "長不大於": {
+            "ignore": "長' 不' 大 於",
+            "pattern": [
+                {
+                    "長": null
+                },
+                {
+                    "不": null
+                },
+                {
+                    "大": null
+                },
+                {
+                    "於": null
+                }
+            ]
+        },
+        "長不大": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "長": "lookup_overlap_0"
+                },
+                {
+                    "不": "lookup_overlap_0"
+                },
+                {
+                    "大": null
+                }
+            ]
+        },
+        "長相廝守": {
+            "ignore": "長' 相' 廝 守",
+            "pattern": [
+                {
+                    "長": null
+                },
+                {
+                    "相": null
+                },
+                {
+                    "廝": null
+                },
+                {
+                    "守": null
+                }
+            ]
+        },
+        "長相思": {
+            "ignore": "長' 相' 思",
+            "pattern": [
+                {
+                    "長": null
+                },
+                {
+                    "相": null
+                },
+                {
+                    "思": null
+                }
+            ]
+        },
+        "長相": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "長": "lookup_overlap_0"
+                },
+                {
+                    "相": "lookup_overlap_0"
                 }
             ]
         },
@@ -1117,6 +1651,59 @@
                 }
             ]
         },
+        "久保長": {
+            "ignore": "久 保 長'",
+            "pattern": [
+                {
+                    "久": null
+                },
+                {
+                    "保": null
+                },
+                {
+                    "長": null
+                }
+            ]
+        },
+        "保長期": {
+            "ignore": "保 長' 期",
+            "pattern": [
+                {
+                    "保": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "確保長": {
+            "ignore": "確 保 長'",
+            "pattern": [
+                {
+                    "確": null
+                },
+                {
+                    "保": null
+                },
+                {
+                    "長": null
+                }
+            ]
+        },
+        "保長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "保": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
         "传说和": {
             "ignore": "传 说 和'",
             "pattern": [
@@ -1209,6 +1796,260 @@
                 }
             ]
         },
+        "信長在": {
+            "ignore": "信 長' 在",
+            "pattern": [
+                {
+                    "信": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "全長在": {
+            "ignore": "全 長' 在",
+            "pattern": [
+                {
+                    "全": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "周長在": {
+            "ignore": "周 長' 在",
+            "pattern": [
+                {
+                    "周": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "專長在": {
+            "ignore": "專 長' 在",
+            "pattern": [
+                {
+                    "專": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "擅長在": {
+            "ignore": "擅 長' 在",
+            "pattern": [
+                {
+                    "擅": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "時長在": {
+            "ignore": "時 長' 在",
+            "pattern": [
+                {
+                    "時": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "波長在": {
+            "ignore": "波 長' 在",
+            "pattern": [
+                {
+                    "波": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "特長在": {
+            "ignore": "特 長' 在",
+            "pattern": [
+                {
+                    "特": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "身長在": {
+            "ignore": "身 長' 在",
+            "pattern": [
+                {
+                    "身": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "邊長在": {
+            "ignore": "邊 長' 在",
+            "pattern": [
+                {
+                    "邊": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "體長在": {
+            "ignore": "體 長' 在",
+            "pattern": [
+                {
+                    "體": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "長在": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "長": "lookup_overlap_0"
+                },
+                {
+                    "在": null
+                }
+            ]
+        },
+        "信長成": {
+            "ignore": "信 長' 成",
+            "pattern": [
+                {
+                    "信": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "成": null
+                }
+            ]
+        },
+        "長成": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "長": "lookup_overlap_0"
+                },
+                {
+                    "成": null
+                }
+            ]
+        },
+        "公司長": {
+            "ignore": "公 司 長'",
+            "pattern": [
+                {
+                    "公": null
+                },
+                {
+                    "司": null
+                },
+                {
+                    "長": null
+                }
+            ]
+        },
+        "司長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "司": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "區長安": {
+            "ignore": "區 長' 安",
+            "pattern": [
+                {
+                    "區": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "安": null
+                }
+            ]
+        },
+        "區長江": {
+            "ignore": "區 長' 江",
+            "pattern": [
+                {
+                    "區": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "江": null
+                }
+            ]
+        },
+        "區長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "區": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
         "压轴子": {
             "ignore": null,
             "pattern": [
@@ -1248,6 +2089,31 @@
                 }
             ]
         },
+        "台長度": {
+            "ignore": "台 長' 度",
+            "pattern": [
+                {
+                    "台": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "度": null
+                }
+            ]
+        },
+        "台長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "台": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
         "处长江": {
             "ignore": "处 长' 江",
             "pattern": [
@@ -1270,6 +2136,84 @@
                 },
                 {
                     "长": "lookup_overlap_0"
+                }
+            ]
+        },
+        "外長期": {
+            "ignore": "外 長' 期",
+            "pattern": [
+                {
+                    "外": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "外長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "外": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "州長島": {
+            "ignore": "州 長' 島",
+            "pattern": [
+                {
+                    "州": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "島": null
+                }
+            ]
+        },
+        "州長江": {
+            "ignore": "州 長' 江",
+            "pattern": [
+                {
+                    "州": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "江": null
+                }
+            ]
+        },
+        "州長洲": {
+            "ignore": "州 長' 洲",
+            "pattern": [
+                {
+                    "州": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "洲": null
+                }
+            ]
+        },
+        "州長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "州": null
+                },
+                {
+                    "長": "lookup_overlap_0"
                 }
             ]
         },
@@ -1426,6 +2370,290 @@
                 }
             ]
         },
+        "年長度": {
+            "ignore": "年 長' 度",
+            "pattern": [
+                {
+                    "年": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "度": null
+                }
+            ]
+        },
+        "年長期": {
+            "ignore": "年 長' 期",
+            "pattern": [
+                {
+                    "年": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "年長篇": {
+            "ignore": "年 長' 篇",
+            "pattern": [
+                {
+                    "年": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "篇": null
+                }
+            ]
+        },
+        "年長野": {
+            "ignore": "年 長' 野",
+            "pattern": [
+                {
+                    "年": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "野": null
+                }
+            ]
+        },
+        "年長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "年": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "排長龍": {
+            "ignore": "排 長' 龍",
+            "pattern": [
+                {
+                    "排": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "龍": null
+                }
+            ]
+        },
+        "排長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "排": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "擅長大": {
+            "ignore": "擅 長' 大",
+            "pattern": [
+                {
+                    "擅": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "大": null
+                }
+            ]
+        },
+        "長大約": {
+            "ignore": "長' 大 約",
+            "pattern": [
+                {
+                    "長": null
+                },
+                {
+                    "大": null
+                },
+                {
+                    "約": null
+                }
+            ]
+        },
+        "長大衣": {
+            "ignore": "長' 大 衣",
+            "pattern": [
+                {
+                    "長": null
+                },
+                {
+                    "大": null
+                },
+                {
+                    "衣": null
+                }
+            ]
+        },
+        "長大": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "長": "lookup_overlap_0"
+                },
+                {
+                    "大": null
+                }
+            ]
+        },
+        "擅長肉": {
+            "ignore": "擅 長' 肉",
+            "pattern": [
+                {
+                    "擅": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "肉": null
+                }
+            ]
+        },
+        "長肉": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "長": "lookup_overlap_0"
+                },
+                {
+                    "肉": null
+                }
+            ]
+        },
+        "教長達": {
+            "ignore": "教 長' 達",
+            "pattern": [
+                {
+                    "教": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "達": null
+                }
+            ]
+        },
+        "教長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "教": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "最長者": {
+            "ignore": "最 長' 者",
+            "pattern": [
+                {
+                    "最": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "者": null
+                }
+            ]
+        },
+        "長者": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "長": "lookup_overlap_0"
+                },
+                {
+                    "者": null
+                }
+            ]
+        },
+        "機長期": {
+            "ignore": "機 長' 期",
+            "pattern": [
+                {
+                    "機": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "機長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "機": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "次長期": {
+            "ignore": "次 長' 期",
+            "pattern": [
+                {
+                    "次": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "次長沙": {
+            "ignore": "次 長' 沙",
+            "pattern": [
+                {
+                    "次": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "沙": null
+                }
+            ]
+        },
+        "次長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "次": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
         "泥瓦匠": {
             "ignore": "泥 瓦 匠'",
             "pattern": [
@@ -1448,6 +2676,31 @@
                 },
                 {
                     "匠": "lookup_overlap_0"
+                }
+            ]
+        },
+        "盟長期": {
+            "ignore": "盟 長' 期",
+            "pattern": [
+                {
+                    "盟": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "盟長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "盟": null
+                },
+                {
+                    "長": "lookup_overlap_0"
                 }
             ]
         },
@@ -1501,6 +2754,109 @@
                 }
             ]
         },
+        "省長春": {
+            "ignore": "省 長' 春",
+            "pattern": [
+                {
+                    "省": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "春": null
+                }
+            ]
+        },
+        "省長沙": {
+            "ignore": "省 長' 沙",
+            "pattern": [
+                {
+                    "省": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "沙": null
+                }
+            ]
+        },
+        "省長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "省": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "組長度": {
+            "ignore": "組 長' 度",
+            "pattern": [
+                {
+                    "組": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "度": null
+                }
+            ]
+        },
+        "組長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "組": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "縣長崎": {
+            "ignore": "縣 長' 崎",
+            "pattern": [
+                {
+                    "縣": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "崎": null
+                }
+            ]
+        },
+        "縣長野": {
+            "ignore": "縣 長' 野",
+            "pattern": [
+                {
+                    "縣": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "野": null
+                }
+            ]
+        },
+        "縣長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "縣": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
         "组长度": {
             "ignore": "组 长' 度",
             "pattern": [
@@ -1551,6 +2907,145 @@
                 }
             ]
         },
+        "臺長度": {
+            "ignore": "臺 長' 度",
+            "pattern": [
+                {
+                    "臺": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "度": null
+                }
+            ]
+        },
+        "臺長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "臺": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "船長崎": {
+            "ignore": "船 長' 崎",
+            "pattern": [
+                {
+                    "船": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "崎": null
+                }
+            ]
+        },
+        "船長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "船": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "處長江": {
+            "ignore": "處 長' 江",
+            "pattern": [
+                {
+                    "處": "lookup_overlap_0"
+                },
+                {
+                    "長": null
+                },
+                {
+                    "江": null
+                }
+            ]
+        },
+        "處長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "處": "lookup_overlap_0"
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "軍長征": {
+            "ignore": "軍 長' 征",
+            "pattern": [
+                {
+                    "軍": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "征": null
+                }
+            ]
+        },
+        "軍長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "軍": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
+        "道長度": {
+            "ignore": "道 長' 度",
+            "pattern": [
+                {
+                    "道": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "度": null
+                }
+            ]
+        },
+        "道長期": {
+            "ignore": "道 長' 期",
+            "pattern": [
+                {
+                    "道": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "期": null
+                }
+            ]
+        },
+        "道長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "道": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
         "道长度": {
             "ignore": "道 长' 度",
             "pattern": [
@@ -1576,6 +3071,59 @@
                 }
             ]
         },
+        "部長江": {
+            "ignore": "部 長' 江",
+            "pattern": [
+                {
+                    "部": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "江": null
+                }
+            ]
+        },
+        "部長片": {
+            "ignore": "部 長' 片",
+            "pattern": [
+                {
+                    "部": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "片": null
+                }
+            ]
+        },
+        "部長篇": {
+            "ignore": "部 長' 篇",
+            "pattern": [
+                {
+                    "部": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "篇": null
+                }
+            ]
+        },
+        "部長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "部": null
+                },
+                {
+                    "長": "lookup_overlap_0"
+                }
+            ]
+        },
         "部长江": {
             "ignore": "部 长' 江",
             "pattern": [
@@ -1598,6 +3146,31 @@
                 },
                 {
                     "长": "lookup_overlap_0"
+                }
+            ]
+        },
+        "長得多": {
+            "ignore": "長' 得 多",
+            "pattern": [
+                {
+                    "長": null
+                },
+                {
+                    "得": "lookup_overlap_0"
+                },
+                {
+                    "多": null
+                }
+            ]
+        },
+        "長得": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "長": "lookup_overlap_0"
+                },
+                {
+                    "得": "lookup_overlap_0"
                 }
             ]
         },
@@ -1698,6 +3271,31 @@
                 },
                 {
                     "悠": "lookup_overlap_0"
+                }
+            ]
+        },
+        "首長達": {
+            "ignore": "首 長' 達",
+            "pattern": [
+                {
+                    "首": null
+                },
+                {
+                    "長": null
+                },
+                {
+                    "達": null
+                }
+            ]
+        },
+        "首長": {
+            "ignore": null,
+            "pattern": [
+                {
+                    "首": null
+                },
+                {
+                    "長": "lookup_overlap_0"
                 }
             ]
         }
