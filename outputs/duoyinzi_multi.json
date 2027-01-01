@@ -882,17 +882,6 @@
                 "性": "lookup_multi_0"
             }
         ],
-        "长不大": [
-            {
-                "长": "lookup_multi_0"
-            },
-            {
-                "不": "lookup_multi_3"
-            },
-            {
-                "大": null
-            }
-        ],
         "长不高": [
             {
                 "长": "lookup_multi_0"
@@ -1431,14 +1420,6 @@
             },
             {
                 "著": "lookup_multi_0"
-            }
-        ],
-        "长得": [
-            {
-                "长": "lookup_multi_0"
-            },
-            {
-                "得": "lookup_multi_0"
             }
         ]
     }

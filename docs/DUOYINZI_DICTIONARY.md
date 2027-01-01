@@ -8,9 +8,9 @@ There is one hanzi only that can be replaced by variational pronunciation in a p
 
 |Number|hanzi|pinyin|phrase|
 |---:|:---|:---|:---|
-|1|長|zhǎng|此風不可長, 停留長智, 傲不可長, 參謀總長, 土生土長, 女長當嫁, 女長須嫁, 教學相長, 根生土長, 檢察總長, 此消彼長, 水長船高, 漸不可長, 潛滋暗長, 草長鶯飛, 輔世長民, 長什麼樣, 長傲飾非, 長年三老, 長虺成蛇, 長點心眼, 鶯飛草長, 乘務長, 典獄長, 副段長, 千戶長, 參謀長, 司務長, 委員長, 審判長, 審計長, 教務長, 營運長, 理事長, 百夫長, 百戶長, 監獄長, 祕書長, 秘書長, 總務長, 萬戶長, 董事長, 行銷長, 裁判長, 護士長, 軍士長, 里長伯, 長公主, 長贅疣, 靈長目, 靈長類, 亭長, 兄長, 助長, 君長, 園長, 團長, 增長, 學長, 官長, 室長, 尊長, 局長, 店長, 庭長, 廠長, 廳長, 徒長, 探長, 旅長, 族長, 旗長, 會長, 村長, 校長, 消長, 滋長, 營長, 班長, 痴長, 瘋長, 癡長, 礦長, 社長, 科長, 站長, 級長, 署長, 股長, 艦長, 茁長, 課長, 警長, 財長, 連長, 鄉長, 酋長, 鎮長, 長兄, 長出, 長勢, 長史, 長吏, 長女, 長姊, 長子, 長孫, 長官, 長幼, 長房, 長殘, 長滿, 長男, 長眼, 長着, 長老, 長胖, 長膘, 長臉, 長親, 長輩, 長進, 長開, 長高, 防長, 院長, 隊長, 館長|
+|1|長|zhǎng|此風不可長, 停留長智, 傲不可長, 參謀總長, 土生土長, 女長當嫁, 女長須嫁, 教學相長, 根生土長, 檢察總長, 此消彼長, 水長船高, 漸不可長, 潛滋暗長, 草長鶯飛, 輔世長民, 長什麼樣, 長傲飾非, 長年三老, 長虺成蛇, 長點心眼, 鶯飛草長, 乘務長, 典獄長, 副段長, 千戶長, 參謀長, 司務長, 委員長, 審判長, 審計長, 教務長, 營運長, 理事長, 百夫長, 百戶長, 監獄長, 祕書長, 秘書長, 總務長, 萬戶長, 董事長, 行銷長, 裁判長, 護士長, 軍士長, 里長伯, 長公主, 長贅疣, 靈長目, 靈長類, 亭長, 兄長, 君長, 園長, 增長, 官長, 室長, 尊長, 店長, 庭長, 廠長, 廳長, 徒長, 探長, 旅長, 族長, 旗長, 村長, 校長, 消長, 滋長, 營長, 痴長, 瘋長, 癡長, 礦長, 社長, 科長, 站長, 級長, 署長, 股長, 艦長, 茁長, 課長, 警長, 財長, 連長, 鄉長, 酋長, 鎮長, 長兄, 長出, 長勢, 長史, 長吏, 長女, 長姊, 長子, 長孫, 長官, 長幼, 長房, 長殘, 長滿, 長男, 長眼, 長着, 長老, 長胖, 長膘, 長親, 長輩, 長進, 長開, 長高, 防長, 館長|
 |2|长|cháng|长处, 长度, 长江, 长短, 长话|
-||长|zhǎng|此风不可长, 停留长智, 傲不可长, 参谋总长, 土生土长, 女长当嫁, 女长须嫁, 教学相长, 根生土长, 检察总长, 此消彼长, 水长船高, 渐不可长, 潜滋暗长, 草长莺飞, 莺飞草长, 辅世长民, 长什么样, 长傲饰非, 长年三老, 长点心眼, 长虺成蛇, 万户长, 乘务长, 典狱长, 军士长, 副段长, 千户长, 参谋长, 司务长, 委员长, 审判长, 审计长, 总务长, 护士长, 教务长, 灵长目, 灵长类, 理事长, 百夫长, 百户长, 监狱长, 秘书长, 营运长, 董事长, 行销长, 裁判长, 里长伯, 长公主, 长赘疣, 乡长, 亭长, 会长, 兄长, 军长, 助长, 区长, 厂长, 厅长, 县长, 台长, 司长, 君长, 团长, 园长, 增长, 外长, 学长, 官长, 室长, 家长, 尊长, 局长, 工长, 市长, 师长, 年长, 店长, 庭长, 徒长, 成长, 排长, 探长, 教长, 旅长, 族长, 旗长, 机长, 村长, 校长, 次长, 消长, 滋长, 班长, 疯长, 痴长, 省长, 矿长, 社长, 科长, 站长, 级长, 署长, 股长, 舰长, 船长, 茁长, 营长, 警长, 议长, 课长, 财长, 连长, 酋长, 镇长, 长亲, 长兄, 长出, 长势, 长史, 长吏, 长女, 长姊, 长子, 长孙, 长官, 长幼, 长开, 长成, 长房, 长残, 长满, 长男, 长眼, 长着, 长老, 长者, 长肉, 长胖, 长脸, 长膘, 长辈, 长进, 长高, 队长, 防长, 院长, 馆长, 首长|
+||长|zhǎng|此风不可长, 停留长智, 傲不可长, 参谋总长, 土生土长, 女长当嫁, 女长须嫁, 教学相长, 根生土长, 检察总长, 此消彼长, 水长船高, 渐不可长, 潜滋暗长, 草长莺飞, 莺飞草长, 辅世长民, 长什么样, 长傲饰非, 长年三老, 长点心眼, 长虺成蛇, 万户长, 乘务长, 典狱长, 军士长, 副段长, 千户长, 参谋长, 司务长, 委员长, 审判长, 审计长, 总务长, 护士长, 教务长, 灵长目, 灵长类, 理事长, 百夫长, 百户长, 监狱长, 秘书长, 营运长, 董事长, 行销长, 裁判长, 里长伯, 长公主, 长赘疣, 乡长, 亭长, 兄长, 厂长, 厅长, 君长, 园长, 增长, 官长, 室长, 尊长, 工长, 店长, 庭长, 徒长, 探长, 旅长, 族长, 旗长, 村长, 校长, 消长, 滋长, 疯长, 痴长, 矿长, 社长, 科长, 站长, 级长, 署长, 股长, 舰长, 茁长, 营长, 警长, 课长, 财长, 连长, 酋长, 镇长, 长亲, 长兄, 长出, 长势, 长史, 长吏, 长女, 长姊, 长子, 长孙, 长官, 长幼, 长开, 长房, 长残, 长满, 长男, 长眼, 长着, 长老, 长胖, 长膘, 长辈, 长进, 长高, 防长, 馆长|
 |3|哄|hǒng|哄骗|
 ||哄|hōng|哄传, 哄动, 哄堂, 哄抢, 哄抬, 哄然, 哄笑, 哄闹|
 ||哄|hòng|一哄而散, 一哄而起, 趁哄打劫, 起哄|
@@ -486,74 +486,72 @@ There is more than one hanzi that can be replaced by variational pronunciation i
 |57|長知識|zhǎng/zhī/shi|
 |58|長見識|zhǎng/jiàn/shi|
 |59|長記性|zhǎng/jì/xing|
-|60|长不大|zhǎng/bu/dà|
-|61|长不高|zhǎng/bu/gāo|
-|62|长知识|zhǎng/zhī/shi|
-|63|长见识|zhǎng/jiàn/shi|
-|64|长记性|zhǎng/jì/xing|
-|65|乐曲|yuè/qǔ|
-|66|了得|liǎo/de|
-|67|便嬛|pián/xuān|
-|68|划子|huá/zi|
-|69|划拉|huá/la|
-|70|刨子|bào/zi|
-|71|别扭|biè/niu|
-|72|剝削|bō/xuē|
-|73|剥削|bō/xuē|
-|74|勾当|gòu/dàng|
-|75|参差|cēn/cī|
-|76|吐沫|tù/mo|
-|77|吐血|tù/xiě|
-|78|咖哩|gā/lí|
-|79|哗哗|huā/huā|
-|80|哗啦|huā/lā|
-|81|唠嗑|lào/kē|
-|82|嘩啦|huā/lā|
-|83|嘩嘩|huā/huā|
-|84|囊揣|nāng/chuài|
-|85|处分|chǔ/fèn|
-|86|少爷|shào/ye|
-|87|差事|chāi/shi|
-|88|帖子|tiě/zi|
-|89|干事|gàn/shi|
-|90|干将|gàn/jiàng|
-|91|应和|yìng/hè|
-|92|应酬|yìng/chou|
-|93|悄切|qiǎo/qiè|
-|94|扫帚|sào/zhou|
-|95|折腾|zhē/teng|
-|96|担子|dàn/zi|
-|97|挣揣|zhèng/chuài|
-|98|散曲|sǎn/qǔ|
-|99|晃荡|huàng/dang|
-|100|曲子|qǔ/zi|
-|101|模子|mú/zi|
-|102|漂亮|piào/liang|
-|103|潦倒|liáo/dǎo|
-|104|熏着|xùn/zháo|
-|105|爪子|zhuǎ/zi|
-|106|相公|xiàng/gong|
-|107|相声|xiàng/sheng|
-|108|空儿|kòng/r|
-|109|空子|kòng/zi|
-|110|答应|dā/ying|
-|111|答理|dā/li|
-|112|累累|lěi/lěi|
-|113|累赘|léi/zhui|
-|114|结实|jiē/shi|
-|115|翘棱|qiáo/leng|
-|116|耙子|pá/zi|
-|117|臊子|sào/zi|
-|118|菲薄|fěi/bó|
-|119|血晕|xiě/yùn|
-|120|行当|háng/dang|
-|121|調卷|diào/juàn|
-|122|调处|tiáo/chǔ|
-|123|跄踉|qiàng/liàng|
-|124|踉跄|liàng/qiàng|
-|125|踏实|tā/shi|
-|126|長著|zhǎng/zhe|
-|127|长得|zhǎng/de|
+|60|长不高|zhǎng/bu/gāo|
+|61|长知识|zhǎng/zhī/shi|
+|62|长见识|zhǎng/jiàn/shi|
+|63|长记性|zhǎng/jì/xing|
+|64|乐曲|yuè/qǔ|
+|65|了得|liǎo/de|
+|66|便嬛|pián/xuān|
+|67|划子|huá/zi|
+|68|划拉|huá/la|
+|69|刨子|bào/zi|
+|70|别扭|biè/niu|
+|71|剝削|bō/xuē|
+|72|剥削|bō/xuē|
+|73|勾当|gòu/dàng|
+|74|参差|cēn/cī|
+|75|吐沫|tù/mo|
+|76|吐血|tù/xiě|
+|77|咖哩|gā/lí|
+|78|哗哗|huā/huā|
+|79|哗啦|huā/lā|
+|80|唠嗑|lào/kē|
+|81|嘩啦|huā/lā|
+|82|嘩嘩|huā/huā|
+|83|囊揣|nāng/chuài|
+|84|处分|chǔ/fèn|
+|85|少爷|shào/ye|
+|86|差事|chāi/shi|
+|87|帖子|tiě/zi|
+|88|干事|gàn/shi|
+|89|干将|gàn/jiàng|
+|90|应和|yìng/hè|
+|91|应酬|yìng/chou|
+|92|悄切|qiǎo/qiè|
+|93|扫帚|sào/zhou|
+|94|折腾|zhē/teng|
+|95|担子|dàn/zi|
+|96|挣揣|zhèng/chuài|
+|97|散曲|sǎn/qǔ|
+|98|晃荡|huàng/dang|
+|99|曲子|qǔ/zi|
+|100|模子|mú/zi|
+|101|漂亮|piào/liang|
+|102|潦倒|liáo/dǎo|
+|103|熏着|xùn/zháo|
+|104|爪子|zhuǎ/zi|
+|105|相公|xiàng/gong|
+|106|相声|xiàng/sheng|
+|107|空儿|kòng/r|
+|108|空子|kòng/zi|
+|109|答应|dā/ying|
+|110|答理|dā/li|
+|111|累累|lěi/lěi|
+|112|累赘|léi/zhui|
+|113|结实|jiē/shi|
+|114|翘棱|qiáo/leng|
+|115|耙子|pá/zi|
+|116|臊子|sào/zi|
+|117|菲薄|fěi/bó|
+|118|血晕|xiě/yùn|
+|119|行当|háng/dang|
+|120|調卷|diào/juàn|
+|121|调处|tiáo/chǔ|
+|122|跄踉|qiàng/liàng|
+|123|踉跄|liàng/qiàng|
+|124|踏实|tā/shi|
+|125|長著|zhǎng/zhe|
 
 ## Overlapping phrases
 
@@ -561,87 +559,129 @@ There are phrases that contain one another and cannot be handled by separate rul
 
 |Number|be affected phrase|affect phrase|
 |---:|:---|:---|
-|1|》卷: -/juàn|》卷土重来: -/juǎn/tǔ/chóng/lái, 》卷入: -/juǎn/rù, 》卷起: -/juǎn/qǐ|
-|2|本卷: běn/juàn|本卷土重来: běn/juǎn/tǔ/chóng/lái|
-|3|所长: suǒ/zhǎng|一无所长: yī/wú/suǒ/cháng, 其所长: qí/suǒ/cháng, 有所长: yǒu/suǒ/cháng|
-|4|所長: suǒ/zhǎng|一無所長: yī/wú/suǒ/cháng, 其所長: qí/suǒ/cháng, 有所長: yǒu/suǒ/cháng|
-|5|丧家: sāng/jiā|丧家之犬: sàng/jiā/zhī/quǎn, 丧家之狗: sàng/jiā/zhī/gǒu, 败国丧家: bài/guó/sàng/jiā, 丧家犬: sàng/jiā/quǎn|
-|6|師長: shī/zhǎng|京師長安: jīng/shī/cháng/ān|
-|7|生長: shēng/zhǎng|人生長短: rén/shēng/cháng/duǎn|
-|8|生长: shēng/zhǎng|人生长短: rén/shēng/cháng/duǎn|
-|9|分寸: fēn/cun|分寸之末: fēn/cùn/zhī/mò, 铢两分寸: zhū/liǎng/fēn/cùn|
-|10|列車長: liè/chē/zhǎng|列車長度: liè/chē/cháng/dù|
-|11|列车长: liè/chē/zhǎng|列车长度: liè/chē/cháng/dù|
-|12|勾搭: gōu/da|勾勾搭搭: gōu/gōu/dā/dā|
-|13|市長: shì/zhǎng|北市長安: běi/shì/cháng/ān, 市長壽: shì/cháng/shòu|
-|14|議長: yì/zhǎng|協議長期: xié/yì/cháng/qī|
-|15|家長: jiā/zhǎng|國家長期: guó/jiā/cháng/qī, 國家長遠: guó/jiā/cháng/yuǎn|
-|16|转悠: zhuàn/you|宛转悠扬: wǎn/zhuǎn/yōu/yáng|
-|17|行長: háng/zhǎng|小西行長: xiǎo/xī/xíng/cháng, 行長時間: xíng/cháng/shí/jiān, 執行長: zhí/xíng/zhǎng, 旅行長: lǚ/xíng/cháng, 舉行長: jǔ/xíng/cháng, 行長度: xíng/cháng/dù, 行長期: xíng/cháng/qī, 行長谷: xíng/cháng/gǔ, 行長途: xíng/cháng/tú, 行長達: xíng/cháng/dá, 進行長: jìn/xíng/cháng|
-|18|结果: jié/guǒ|开花结果: kāi/huā/jiē/guǒ|
-|19|强人: qiáng/rén|强人所难: qiǎng/rén/suǒ/nán|
-|20|成長: chéng/zhǎng|成長方形: chéng/cháng/fāng/xíng|
-|21|散发: sàn/fā|披头散发: pī/tóu/sàn/fà, 蓬头散发: péng/tóu/sàn/fà|
-|22|教学生: jiāo/xué/shēng|教学生产: jiào/xué/shēng/chǎn, 教学生动: jiào/xué/shēng/dòng, 教学生态: jiào/xué/shēng/tài, 教学生活: jiào/xué/shēng/huó, 教学生涯: jiào/xué/shēng/yá|
-|23|晃悠: huàng/you|晃晃悠悠: huàng/huàng/yōu/yōu|
-|24|中人: zhōng/rén|薄寒中人: bó/hán/zhòng/rén|
-|25|長不大: zhǎng/bu/dà|長不大於: cháng/bù/dà/yú|
-|26|長相: zhǎng/xiàng|長相廝守: cháng/xiāng/sī/shǒu, 長相思: cháng/xiāng/sī|
-|27|长相: zhǎng/xiàng|长相厮守: cháng/xiāng/sī/shǒu, 长相思: cháng/xiāng/sī|
-|28|恶心: ě/xin|面恶心善: miàn/è/xīn/shàn|
-|29|供养: gōng/yǎng|香花供养: xiāng/huā/gòng/yǎng|
-|30|长在: zhǎng/zài|专长在: zhuān/cháng/zài, 体长在: tǐ/cháng/zài, 全长在: quán/cháng/zài, 周长在: zhōu/cháng/zài, 擅长在: shàn/cháng/zài, 时长在: shí/cháng/zài, 波长在: bō/cháng/zài, 特长在: tè/cháng/zài, 身长在: shēn/cháng/zài, 边长在: biān/cháng/zài|
-|31|要是: yào/shi|主要是: zhǔ/yào/shì, 只要是: zhǐ/yào/shì, 需要是: xū/yào/shì|
-|32|行家: háng/jia|举行家: jǔ/xíng/jiā, 实行家: shí/xíng/jiā, 實行家: shí/xíng/jiā, 旅行家: lǚ/xíng/jiā, 銀行家: yín/háng/jiā, 银行家: yín/háng/jiā, 飛行家: fēi/xíng/jiā, 飞行家: fēi/xíng/jiā|
-|33|行长: háng/zhǎng|举行长: jǔ/xíng/cháng, 执行长: zhí/xíng/zhǎng, 旅行长: lǚ/xíng/cháng, 进行长: jìn/xíng/cháng|
-|34|保長: bǎo/zhǎng|久保長: jiǔ/bǎo/cháng, 保長期: bǎo/cháng/qī, 確保長: què/bǎo/cháng|
-|35|说和: shuō/he|传说和: chuán/shuō/hé, 学说和: xué/shuō/hé, 小说和: xiǎo/shuō/hé|
-|36|保长: bǎo/zhǎng|保长期: bǎo/cháng/qī, 确保长: què/bǎo/cháng|
-|37|長在: zhǎng/zài|信長在: xìn/cháng/zài, 全長在: quán/cháng/zài, 周長在: zhōu/cháng/zài, 專長在: zhuān/cháng/zài, 擅長在: shàn/cháng/zài, 時長在: shí/cháng/zài, 波長在: bō/cháng/zài, 特長在: tè/cháng/zài, 身長在: shēn/cháng/zài, 邊長在: biān/cháng/zài, 體長在: tǐ/cháng/zài|
-|38|長成: zhǎng/chéng|信長成: xìn/cháng/chéng|
-|39|司長: sī/zhǎng|公司長: gōng/sī/cháng|
-|40|區長: qū/zhǎng|區長安: qū/cháng/ān, 區長江: qū/cháng/jiāng|
-|41|轴子: zhóu/zi|压轴子: yā/zhòu/zi, 大轴子: dà/zhòu/zi|
-|42|台長: tái/zhǎng|台長度: tái/cháng/dù|
-|43|处长: chù/zhǎng|处长江: chù/cháng/jiāng|
-|44|外長: wài/zhǎng|外長期: wài/cháng/qī|
-|45|州長: zhōu/zhǎng|州長島: zhōu/cháng/dǎo, 州長江: zhōu/cháng/jiāng, 州長洲: zhōu/cháng/zhōu|
-|46|州长: zhōu/zhǎng|州长江: zhōu/cháng/jiāng|
-|47|作坊: zuō/fang|工作坊: gōng/zuò/fāng|
-|48|卷》: juàn/-|席卷》: xí/juǎn/-, 春卷》: chūn/juǎn/-, 胶卷》: jiāo/juǎn/-|
-|49|卷之: juàn/zhī|席卷之: xí/juǎn/zhī|
-|50|干巴: gān/ba|干巴巴: gān/bā/bā|
-|51|年長: nián/zhǎng|年長度: nián/cháng/dù, 年長期: nián/cháng/qī, 年長篇: nián/cháng/piān, 年長野: nián/cháng/yě|
-|52|排長: pái/zhǎng|排長龍: pái/cháng/lóng|
-|53|長大: zhǎng/dà|擅長大: shàn/cháng/dà, 長大約: cháng/dà/yuē, 長大衣: cháng/dà/yī|
-|54|長肉: zhǎng/ròu|擅長肉: shàn/cháng/ròu|
-|55|教長: jiào/zhǎng|教長達: jiào/cháng/dá|
-|56|長者: zhǎng/zhě|最長者: zuì/cháng/zhě|
-|57|機長: jī/zhǎng|機長期: jī/cháng/qī|
-|58|次長: cì/zhǎng|次長期: cì/cháng/qī, 次長沙: cì/cháng/shā|
-|59|瓦匠: wǎ/jiang|泥瓦匠: ní/wǎ/jiàng|
-|60|盟長: méng/zhǎng|盟長期: méng/cháng/qī|
-|61|盟长: méng/zhǎng|盟长期: méng/cháng/qī|
-|62|相片: xiàng/piàn|相片儿: xiàng/piān/r|
-|63|省長: shěng/zhǎng|省長春: shěng/cháng/chūn, 省長沙: shěng/cháng/shā|
-|64|組長: zǔ/zhǎng|組長度: zǔ/cháng/dù|
-|65|縣長: xiàn/zhǎng|縣長崎: xiàn/cháng/qí, 縣長野: xiàn/cháng/yě|
-|66|组长: zǔ/zhǎng|组长度: zǔ/cháng/dù|
-|67|着手: zhuó/shǒu|背着手: bèi/zhe/shǒu|
-|68|臺長: tái/zhǎng|臺長度: tái/cháng/dù|
-|69|船長: chuán/zhǎng|船長崎: chuán/cháng/qí|
-|70|處長: chù/zhǎng|處長江: chù/cháng/jiāng|
-|71|軍長: jūn/zhǎng|軍長征: jūn/cháng/zhēng|
-|72|道長: dào/zhǎng|道長度: dào/cháng/dù, 道長期: dào/cháng/qī|
-|73|道长: dào/zhǎng|道长度: dào/cháng/dù|
-|74|部長: bù/zhǎng|部長江: bù/cháng/jiāng, 部長片: bù/cháng/piàn, 部長篇: bù/cháng/piān|
-|75|部长: bù/zhǎng|部长江: bù/cháng/jiāng|
-|76|長得: zhǎng/de|長得多: cháng/de/duō|
-|77|长大: zhǎng/dà|长大衣: cháng/dà/yī|
-|78|闹哄: nào/hong|闹哄哄: nào/hōng/hōng|
-|79|难处: nán/chu|难处理: nán/chǔ/lǐ|
-|80|颤悠: chàn/you|颤悠悠: chàn/yōu/yōu|
-|81|首長: shǒu/zhǎng|首長達: shǒu/cháng/dá|
+|1|家长: jiā/zhǎng|东家长西家短: dōng/jiā/cháng/xī/jiā/duǎn, 国家长期: guó/jiā/cháng/qī, 国家长远: guó/jiā/cháng/yuǎn, 家长家短: jiā/cháng/jiā/duǎn, 家长礼短: jiā/cháng/lǐ/duǎn, 家长里短: jiā/cháng/lǐ/duǎn, 家长达: jiā/cháng/dá|
+|2|家長: jiā/zhǎng|東家長西家短: dōng/jiā/cháng/xī/jiā/duǎn, 國家長期: guó/jiā/cháng/qī, 國家長遠: guó/jiā/cháng/yuǎn, 家長家短: jiā/cháng/jiā/duǎn, 家長禮短: jiā/cháng/lǐ/duǎn, 家長裏短: jiā/cháng/lǐ/duǎn, 家長裡短: jiā/cháng/lǐ/duǎn, 家長里短: jiā/cháng/lǐ/duǎn, 家長達: jiā/cháng/dá|
+|3|》卷: -/juàn|》卷土重来: -/juǎn/tǔ/chóng/lái, 》卷入: -/juǎn/rù, 》卷起: -/juǎn/qǐ|
+|4|本卷: běn/juàn|本卷土重来: běn/juǎn/tǔ/chóng/lái|
+|5|所长: suǒ/zhǎng|一无所长: yī/wú/suǒ/cháng, 其所长: qí/suǒ/cháng, 取所长: qǔ/suǒ/cháng, 显所长: xiǎn/suǒ/cháng, 有所长: yǒu/suǒ/cháng|
+|6|所長: suǒ/zhǎng|一無所長: yī/wú/suǒ/cháng, 其所長: qí/suǒ/cháng, 取所長: qǔ/suǒ/cháng, 有所長: yǒu/suǒ/cháng, 顯所長: xiǎn/suǒ/cháng|
+|7|丧家: sāng/jiā|丧家之犬: sàng/jiā/zhī/quǎn, 丧家之狗: sàng/jiā/zhī/gǒu, 败国丧家: bài/guó/sàng/jiā, 丧家犬: sàng/jiā/quǎn|
+|8|师长: shī/zhǎng|京师长安: jīng/shī/cháng/ān|
+|9|師長: shī/zhǎng|京師長安: jīng/shī/cháng/ān|
+|10|生長: shēng/zhǎng|人生長短: rén/shēng/cháng/duǎn|
+|11|生长: shēng/zhǎng|人生长短: rén/shēng/cháng/duǎn|
+|12|会长期: huì/cháng/qī|会长: huì/zhǎng, 会长期间: huì/zhǎng/qī/jiān, 会长春: huì/cháng/chūn|
+|13|成长: chéng/zhǎng|写成长篇: xiě/chéng/cháng/piān, 完成长篇: wán/chéng/cháng/piān, 成长方形: chéng/cháng/fāng/xíng, 成长条: chéng/cháng/tiáo|
+|14|军长期: jūn/cháng/qī|军长: jūn/zhǎng, 军长期间: jūn/zhǎng/qī/jiān, 军长征: jūn/cháng/zhēng|
+|15|分寸: fēn/cun|分寸之末: fēn/cùn/zhī/mò, 铢两分寸: zhū/liǎng/fēn/cùn|
+|16|列車長: liè/chē/zhǎng|列車長度: liè/chē/cháng/dù|
+|17|列车长: liè/chē/zhǎng|列车长度: liè/chē/cháng/dù|
+|18|勾搭: gōu/da|勾勾搭搭: gōu/gōu/dā/dā|
+|19|市長: shì/zhǎng|北市長安: běi/shì/cháng/ān, 市長安區: shì/cháng/ān/qū, 市長安縣: shì/cháng/ān/xiàn, 市長寧區: shì/cháng/níng/qū, 市長清區: shì/cháng/qīng/qū, 市長興縣: shì/cháng/xīng/xiàn, 市長青園: shì/cháng/qīng/yuán, 市長壽: shì/cháng/shòu, 市長樂: shì/cháng/lè, 市長汀: shì/cháng/tīng|
+|20|市长: shì/zhǎng|北市长安: běi/shì/cháng/ān, 市长兴县: shì/cháng/xīng/xiàn, 市长宁区: shì/cháng/níng/qū, 市长安区: shì/cháng/ān/qū, 市长安县: shì/cháng/ān/xiàn, 市长清区: shì/cháng/qīng/qū, 市长青园: shì/cháng/qīng/yuán, 市长乐: shì/cháng/lè, 市长寿: shì/cháng/shòu, 市长汀: shì/cháng/tīng|
+|21|议长: yì/zhǎng|协议长期: xié/yì/cháng/qī|
+|22|議長: yì/zhǎng|協議長期: xié/yì/cháng/qī|
+|23|团长期: tuán/cháng/qī|团长: tuán/zhǎng, 团长期间: tuán/zhǎng/qī/jiān, 集团长沙: jí/tuán/cháng/shā|
+|24|團長期: tuán/cháng/qī|團長: tuán/zhǎng, 團長期間: tuán/zhǎng/qī/jiān, 集團長沙: jí/tuán/cháng/shā|
+|25|成長: chéng/zhǎng|完成長篇: wán/chéng/cháng/piān, 寫成長篇: xiě/chéng/cháng/piān, 成長方形: chéng/cháng/fāng/xíng, 成長條: chéng/cháng/tiáo|
+|26|转悠: zhuàn/you|宛转悠扬: wǎn/zhuǎn/yōu/yáng|
+|27|行長: háng/zhǎng|小西行長: xiǎo/xī/xíng/cháng, 行長時間: xíng/cháng/shí/jiān, 執行長: zhí/xíng/zhǎng, 旅行長: lǚ/xíng/cháng, 舉行長: jǔ/xíng/cháng, 行長度: xíng/cháng/dù, 行長期: xíng/cháng/qī, 行長谷: xíng/cháng/gǔ, 行長途: xíng/cháng/tú, 行長達: xíng/cháng/dá, 進行長: jìn/xíng/cháng|
+|28|行长: háng/zhǎng|小西行长: xiǎo/xī/xíng/cháng, 行长时间: xíng/cháng/shí/jiān, 举行长: jǔ/xíng/cháng, 执行长: zhí/xíng/zhǎng, 旅行长: lǚ/xíng/cháng, 行长度: xíng/cháng/dù, 行长期: xíng/cháng/qī, 行长谷: xíng/cháng/gǔ, 行长达: xíng/cháng/dá, 行长途: xíng/cháng/tú, 进行长: jìn/xíng/cháng|
+|29|结果: jié/guǒ|开花结果: kāi/huā/jiē/guǒ|
+|30|强人: qiáng/rén|强人所难: qiǎng/rén/suǒ/nán|
+|31|散发: sàn/fā|披头散发: pī/tóu/sàn/fà, 蓬头散发: péng/tóu/sàn/fà|
+|32|教学生: jiāo/xué/shēng|教学生产: jiào/xué/shēng/chǎn, 教学生动: jiào/xué/shēng/dòng, 教学生态: jiào/xué/shēng/tài, 教学生活: jiào/xué/shēng/huó, 教学生涯: jiào/xué/shēng/yá|
+|33|晃悠: huàng/you|晃晃悠悠: huàng/huàng/yōu/yōu|
+|34|會長期: huì/cháng/qī|會長: huì/zhǎng, 會長期間: huì/zhǎng/qī/jiān, 會長春: huì/cháng/chūn|
+|35|次長: cì/zhǎng|次長時間: cì/cháng/shí/jiān, 次長期: cì/cháng/qī, 次長沙: cì/cháng/shā, 次長談: cì/cháng/tán, 次長途: cì/cháng/tú|
+|36|次长: cì/zhǎng|次长时间: cì/cháng/shí/jiān, 次长期: cì/cháng/qī, 次长沙: cì/cháng/shā, 次长谈: cì/cháng/tán, 次长途: cì/cháng/tú|
+|37|省長: shěng/zhǎng|省長治市: shěng/cháng/zhì/shì, 省長治縣: shěng/cháng/zhì/xiàn, 省長春: shěng/cháng/chūn, 省長沙: shěng/cháng/shā, 省長葛: shěng/cháng/gě|
+|38|省长: shěng/zhǎng|省长治县: shěng/cháng/zhì/xiàn, 省长治市: shěng/cháng/zhì/shì, 省长春: shěng/cháng/chūn, 省长沙: shěng/cháng/shā, 省长葛: shěng/cháng/gě|
+|39|中人: zhōng/rén|薄寒中人: bó/hán/zhòng/rén|
+|40|局長: jú/zhǎng|路局長春: lù/jú/cháng/chūn, 局長途: jú/cháng/tú|
+|41|局长: jú/zhǎng|路局长春: lù/jú/cháng/chūn, 局长途: jú/cháng/tú|
+|42|軍長期: jūn/cháng/qī|軍長: jūn/zhǎng, 軍長期間: jūn/zhǎng/qī/jiān, 軍長征: jūn/cháng/zhēng|
+|43|道長: dào/zhǎng|道長爭短: dào/cháng/zhēng/duǎn, 道長論短: dào/cháng/lùn/duǎn, 短道長: duǎn/dào/cháng, 道長城: dào/cháng/chéng, 道長度: dào/cháng/dù, 道長期: dào/cháng/qī, 道長約: dào/cháng/yuē|
+|44|道长: dào/zhǎng|道长争短: dào/cháng/zhēng/duǎn, 道长论短: dào/cháng/lùn/duǎn, 短道长: duǎn/dào/cháng, 道长城: dào/cháng/chéng, 道长度: dào/cháng/dù, 道长期: dào/cháng/qī, 道长约: dào/cháng/yuē|
+|45|部長期: bù/cháng/qī|部長: bù/zhǎng, 部長期間: bù/zhǎng/qī/jiān, 部長江: bù/cháng/jiāng, 部長片: bù/cháng/piàn, 部長篇: bù/cháng/piān|
+|46|部长期: bù/cháng/qī|部长: bù/zhǎng, 部长期间: bù/zhǎng/qī/jiān, 部长江: bù/cháng/jiāng, 部长片: bù/cháng/piàn, 部长篇: bù/cháng/piān|
+|47|長不大: zhǎng/bu/dà|長不大於: cháng/bù/dà/yú|
+|48|長相: zhǎng/xiàng|長相廝守: cháng/xiāng/sī/shǒu, 長相思: cháng/xiāng/sī|
+|49|长不大: zhǎng/bu/dà|长不大于: cháng/bù/dà/yú|
+|50|长相: zhǎng/xiàng|长相厮守: cháng/xiāng/sī/shǒu, 长相思: cháng/xiāng/sī|
+|51|恶心: ě/xin|面恶心善: miàn/è/xīn/shàn|
+|52|供养: gōng/yǎng|香花供养: xiāng/huā/gòng/yǎng|
+|53|长在: zhǎng/zài|专长在: zhuān/cháng/zài, 体长在: tǐ/cháng/zài, 信长在: xìn/cháng/zài, 全长在: quán/cháng/zài, 周长在: zhōu/cháng/zài, 擅长在: shàn/cháng/zài, 时长在: shí/cháng/zài, 波长在: bō/cháng/zài, 特长在: tè/cháng/zài, 身长在: shēn/cháng/zài, 边长在: biān/cháng/zài|
+|54|要是: yào/shi|主要是: zhǔ/yào/shì, 只要是: zhǐ/yào/shì, 需要是: xū/yào/shì|
+|55|行家: háng/jia|举行家: jǔ/xíng/jiā, 实行家: shí/xíng/jiā, 實行家: shí/xíng/jiā, 旅行家: lǚ/xíng/jiā, 銀行家: yín/háng/jiā, 银行家: yín/háng/jiā, 飛行家: fēi/xíng/jiā, 飞行家: fēi/xíng/jiā|
+|56|保長: bǎo/zhǎng|久保長: jiǔ/bǎo/cháng, 保長期: bǎo/cháng/qī, 確保長: què/bǎo/cháng|
+|57|保长: bǎo/zhǎng|久保长: jiǔ/bǎo/cháng, 保长期: bǎo/cháng/qī, 确保长: què/bǎo/cháng|
+|58|说和: shuō/he|传说和: chuán/shuō/hé, 学说和: xué/shuō/hé, 小说和: xiǎo/shuō/hé|
+|59|長在: zhǎng/zài|信長在: xìn/cháng/zài, 全長在: quán/cháng/zài, 周長在: zhōu/cháng/zài, 專長在: zhuān/cháng/zài, 擅長在: shàn/cháng/zài, 時長在: shí/cháng/zài, 波長在: bō/cháng/zài, 特長在: tè/cháng/zài, 身長在: shēn/cháng/zài, 邊長在: biān/cháng/zài, 體長在: tǐ/cháng/zài|
+|60|長成: zhǎng/chéng|信長成: xìn/cháng/chéng|
+|61|长成: zhǎng/chéng|信长成: xìn/cháng/chéng|
+|62|司長: sī/zhǎng|公司長: gōng/sī/cháng|
+|63|司长: sī/zhǎng|公司长: gōng/sī/cháng|
+|64|助長: zhù/zhǎng|助長春: zhù/cháng/chūn|
+|65|助长: zhù/zhǎng|助长春: zhù/cháng/chūn|
+|66|区长: qū/zhǎng|区长安: qū/cháng/ān, 区长江: qū/cháng/jiāng, 区长洲: qū/cháng/zhōu, 区长达: qū/cháng/dá|
+|67|區長: qū/zhǎng|區長安: qū/cháng/ān, 區長江: qū/cháng/jiāng, 區長洲: qū/cháng/zhōu, 區長達: qū/cháng/dá|
+|68|轴子: zhóu/zi|压轴子: yā/zhòu/zi, 大轴子: dà/zhòu/zi|
+|69|县长: xiàn/zhǎng|县长崎: xiàn/cháng/qí, 县长野: xiàn/cháng/yě|
+|70|台長: tái/zhǎng|台長度: tái/cháng/dù|
+|71|台长: tái/zhǎng|台长度: tái/cháng/dù|
+|72|处长: chù/zhǎng|处长江: chù/cháng/jiāng|
+|73|外長: wài/zhǎng|外長城: wài/cháng/chéng, 外長期: wài/cháng/qī|
+|74|外长: wài/zhǎng|外长城: wài/cháng/chéng, 外长期: wài/cháng/qī|
+|75|学长: xué/zhǎng|学长崎: xué/cháng/qí, 学长征: xué/cháng/zhēng|
+|76|學長: xué/zhǎng|學長崎: xué/cháng/qí, 學長征: xué/cháng/zhēng|
+|77|州長: zhōu/zhǎng|州長島: zhōu/cháng/dǎo, 州長樂: zhōu/cháng/lè, 州長江: zhōu/cháng/jiāng, 州長洲: zhōu/cháng/zhōu|
+|78|州长: zhōu/zhǎng|州长乐: zhōu/cháng/lè, 州长岛: zhōu/cháng/dǎo, 州长江: zhōu/cháng/jiāng, 州长洲: zhōu/cháng/zhōu|
+|79|作坊: zuō/fang|工作坊: gōng/zuò/fāng|
+|80|卷》: juàn/-|席卷》: xí/juǎn/-, 春卷》: chūn/juǎn/-, 胶卷》: jiāo/juǎn/-|
+|81|卷之: juàn/zhī|席卷之: xí/juǎn/zhī|
+|82|干巴: gān/ba|干巴巴: gān/bā/bā|
+|83|年長: nián/zhǎng|年長城: nián/cháng/chéng, 年長度: nián/cháng/dù, 年長征: nián/cháng/zhēng, 年長春: nián/cháng/chūn, 年長期: nián/cháng/qī, 年長篇: nián/cháng/piān, 年長野: nián/cháng/yě|
+|84|年长: nián/zhǎng|年长城: nián/cháng/chéng, 年长度: nián/cháng/dù, 年长征: nián/cháng/zhēng, 年长春: nián/cháng/chūn, 年长期: nián/cháng/qī, 年长篇: nián/cháng/piān, 年长野: nián/cháng/yě|
+|85|長臉: zhǎng/liǎn|拉長臉: lā/cháng/liǎn|
+|86|长脸: zhǎng/liǎn|拉长脸: lā/cháng/liǎn|
+|87|排長: pái/zhǎng|排長龍: pái/cháng/lóng|
+|88|排长: pái/zhǎng|排长龙: pái/cháng/lóng|
+|89|長大: zhǎng/dà|擅長大: shàn/cháng/dà, 長大約: cháng/dà/yuē, 長大衣: cháng/dà/yī|
+|90|長肉: zhǎng/ròu|擅長肉: shàn/cháng/ròu|
+|91|长大: zhǎng/dà|擅长大: shàn/cháng/dà, 长大约: cháng/dà/yuē, 长大衣: cháng/dà/yī|
+|92|长肉: zhǎng/ròu|擅长肉: shàn/cháng/ròu|
+|93|教長: jiào/zhǎng|教長期: jiào/cháng/qī, 教長達: jiào/cháng/dá|
+|94|教长: jiào/zhǎng|教长期: jiào/cháng/qī, 教长达: jiào/cháng/dá|
+|95|長者: zhǎng/zhě|最長者: zuì/cháng/zhě|
+|96|长者: zhǎng/zhě|最长者: zuì/cháng/zhě|
+|97|机长: jī/zhǎng|机长期: jī/cháng/qī|
+|98|機長: jī/zhǎng|機長期: jī/cháng/qī|
+|99|瓦匠: wǎ/jiang|泥瓦匠: ní/wǎ/jiàng|
+|100|班長: bān/zhǎng|班長途: bān/cháng/tú|
+|101|班长: bān/zhǎng|班长途: bān/cháng/tú|
+|102|盟長: méng/zhǎng|盟長期: méng/cháng/qī|
+|103|盟长: méng/zhǎng|盟长期: méng/cháng/qī|
+|104|相片: xiàng/piàn|相片儿: xiàng/piān/r|
+|105|組長: zǔ/zhǎng|組長度: zǔ/cháng/dù|
+|106|縣長: xiàn/zhǎng|縣長崎: xiàn/cháng/qí, 縣長野: xiàn/cháng/yě|
+|107|组长: zǔ/zhǎng|组长度: zǔ/cháng/dù|
+|108|着手: zhuó/shǒu|背着手: bèi/zhe/shǒu|
+|109|臺長: tái/zhǎng|臺長度: tái/cháng/dù|
+|110|船長: chuán/zhǎng|船長崎: chuán/cháng/qí|
+|111|船长: chuán/zhǎng|船长崎: chuán/cháng/qí|
+|112|處長: chù/zhǎng|處長江: chù/cháng/jiāng|
+|113|長得: zhǎng/de|長得多: cháng/de/duō|
+|114|长得: zhǎng/de|长得多: cháng/de/duō|
+|115|闹哄: nào/hong|闹哄哄: nào/hōng/hōng|
+|116|队长: duì/zhǎng|队长春: duì/cháng/chūn|
+|117|院長: yuàn/zhǎng|院長春: yuàn/cháng/chūn, 院長達: yuàn/cháng/dá|
+|118|院长: yuàn/zhǎng|院长春: yuàn/cháng/chūn, 院长达: yuàn/cháng/dá|
+|119|隊長: duì/zhǎng|隊長春: duì/cháng/chūn|
+|120|难处: nán/chu|难处理: nán/chǔ/lǐ|
+|121|颤悠: chàn/you|颤悠悠: chàn/yōu/yōu|
+|122|首長: shǒu/zhǎng|首長達: shǒu/cháng/dá|
+|123|首长: shǒu/zhǎng|首长达: shǒu/cháng/dá|
 
 ## References
 

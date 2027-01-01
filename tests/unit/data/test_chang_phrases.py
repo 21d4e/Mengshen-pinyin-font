@@ -1,8 +1,9 @@
-"""Traditional 長 reads zhǎng in titles and in words for growth and age.
+"""长 and 長 read zhǎng in titles and in words for growth and age.
 
-The default reading of 長 is cháng (長城), so 市長, 校長 and 長大 need a phrase
-each. traditional_chang_phrases.tsv lists them, together with the longer strings
-that keep cháng where such a word appears by chance (湖南省長沙市).
+The default reading is cháng (长城), so 市長, 校長 and 長大 need a phrase each.
+chang_phrases.tsv lists them for the traditional script, together with the longer
+strings of both scripts that keep cháng where such a word appears by chance
+(湖南省长沙市 has 省长, 1947年長篇小說 has 年長).
 """
 
 import unicodedata
@@ -13,7 +14,7 @@ import pytest
 
 from mengshen.phonics.phrase_source import load_phrases, load_reading_table
 
-FIXTURE = Path(__file__).resolve().parent / "traditional_chang_phrases.tsv"
+FIXTURE = Path(__file__).resolve().parent / "chang_phrases.tsv"
 ROWS = [
     unicodedata.normalize("NFC", line).split("\t")
     for line in FIXTURE.read_text(encoding="utf-8").splitlines()
@@ -26,8 +27,9 @@ def _phrases() -> dict[str, str]:
     return {p.text: "/".join(p.readings) for p in load_phrases()}
 
 
-def test_the_default_reading_stays():
-    assert load_reading_table()["長"][0] == "cháng"
+@pytest.mark.parametrize("char", ["长", "長"])
+def test_the_default_reading_stays(char):
+    assert load_reading_table()[char][0] == "cháng"
 
 
 @pytest.mark.parametrize(("phrase", "reading"), ROWS, ids=[row[0] for row in ROWS])
