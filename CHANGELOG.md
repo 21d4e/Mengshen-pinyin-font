@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.0](https://github.com/21d4e/Mengshen-pinyin-font/compare/v3.1.0...v3.2.0) (2027-01-02)
+
+
+### Features
+
+* **fonts:** set the OS/2 vendor ID of the built fonts to TAMA ([#261](https://github.com/21d4e/Mengshen-pinyin-font/issues/261)) ([21bae3d](https://github.com/21d4e/Mengshen-pinyin-font/commit/21bae3dd48ef2ff5dd5065710e2c430e9dfceb43))
+
 ## [3.1.0](https://github.com/u21d4e/Mengshen-pinyin-font/compare/v3.0.0...v3.1.0) (2026-12-14)
 
 
