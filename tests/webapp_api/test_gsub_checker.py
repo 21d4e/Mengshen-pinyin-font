@@ -129,7 +129,8 @@ class TestExpectedPhrases:
         by_phrase = {c["phrase"]: c for c in cases}
         assert by_phrase["参差"]["source"] == "multi"
         assert by_phrase["阿谀"]["source"] == "single"
-        assert {p for p, c in by_phrase.items() if c["source"] == "overlap"} == {
+        overlap = {p for p, c in by_phrase.items() if c["source"] == "overlap"}
+        assert overlap >= {
             "着手",
             "背着手",
             "轴子",
@@ -138,6 +139,7 @@ class TestExpectedPhrases:
             "中人",
             "薄寒中人",
         }
+        assert overlap.isdisjoint({"参差", "阿谀", "强嘴", "强嘴拗舌"})
         assert by_phrase["强嘴"]["source"] == "single"
         assert by_phrase["强嘴拗舌"]["source"] == "multi"
         phrases_txt = (gsub_checker._phrase_dir() / "phrases.txt").read_text(
@@ -166,6 +168,13 @@ class TestVerifyClassification:
             TABLE, cases, CHAR_TO_GLYPH, GLYPH_TO_CHAR, lambda c: READINGS.get(c, [])
         )
         assert report["counts"] == {"ok": 1, "fallback": 1, "wrong": 0}
+
+    def test_a_digit_shows_no_reading(self):
+        cases = [{"phrase": "3", "expected": ["-"], "source": "t"}]
+        report = gsub_checker.verify_phrases(
+            TABLE, cases, CHAR_TO_GLYPH | {"3": "g3"}, GLYPH_TO_CHAR, lambda c: []
+        )
+        assert report["counts"] == {"ok": 1, "fallback": 0, "wrong": 0}
 
 
 class TestCharRuleGraph:

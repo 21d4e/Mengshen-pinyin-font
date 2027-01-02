@@ -14,6 +14,7 @@ from ..font_types import (
 )
 from ..phonics.phrase_source import (
     LookupTable,
+    OverlapPattern,
     OverlapRules,
     PatternCell,
     PhraseRules,
@@ -178,9 +179,7 @@ def _overlap_substitutions(
     by_lookup = _phrase_lookups(overlap["lookup_table"], mapping)
     rules: list[ChainingRule] = []
     for setting in overlap["patterns"].values():
-        ignore_rule = _ignore_rule(setting["ignore"], mapping)
-        if ignore_rule:
-            rules.append(ignore_rule)
+        rules.extend(_ignore_rules(setting, by_lookup, mapping))
         rules.extend(_phrase_rules(setting["pattern"], by_lookup, mapping))
     return _as_lookups(by_lookup), rules
 
@@ -207,26 +206,38 @@ def _as_lookups(by_lookup: LookupTable) -> dict[str, GsubSingleLookup]:
     return {name: _single(by_cid) for name, by_cid in by_lookup.items()}
 
 
-def _ignore_rule(
-    ignore_pattern: str | None, mapping: MappingDataManager
-) -> ChainingRule | None:
-    """The rule that leaves a phrase alone: `特' 别` marks 特 as the input.
+def _ignore_rules(
+    setting: OverlapPattern, by_lookup: LookupTable, mapping: MappingDataManager
+) -> list[ChainingRule]:
+    """The rules that leave characters of a phrase alone: `特' 别` marks 特.
 
-    It applies no lookup, so the rules after it in the lookup do not see
-    the marked character of this phrase.
+    One rule per marked character. It applies no lookup, so the rules after
+    it do not see that character of this phrase. A context position also
+    matches the glyph of the reading the phrase gives it, because the
+    phrase's own rule may already have changed that character.
     """
-    if not ignore_pattern:
-        return None
-    parts = ignore_pattern.split(" ")
-    at = next((i for i, part in enumerate(parts) if part.endswith("'")), -1)
-    if at < 0 or not parts[at][:-1]:
-        return None
-    phrase = ignore_pattern.replace(" ", "").replace("'", "")
-    cids = [mapping.convert_hanzi_to_cid(char) for char in phrase]
+    if not setting["ignore"]:
+        return []
+    parts = setting["ignore"].split(" ")
+    cids = [mapping.convert_hanzi_to_cid(part.rstrip("'")) for part in parts]
     match = [[cid] for cid in cids if cid]
-    if not match:
-        return None
-    return {"match": match, "apply": [], "inputBegins": at, "inputEnds": at + 1}
+    if len(match) != len(parts):
+        # A character the font does not have: the phrase cannot occur
+        return []
+    for at, entry in enumerate(setting["pattern"]):
+        ((_, lookup_name),) = entry.items()
+        if lookup_name:
+            match[at].append(by_lookup[lookup_name][match[at][0]])
+    return [
+        {
+            "match": [*match[:at], match[at][:1], *match[at + 1 :]],
+            "apply": [],
+            "inputBegins": at,
+            "inputEnds": at + 1,
+        }
+        for at, part in enumerate(parts)
+        if part.endswith("'")
+    ]
 
 
 def _phrase_rules(

@@ -52,7 +52,10 @@ class PhraseRules(TypedDict):
 
 
 class OverlapPattern(TypedDict):
-    """重なり語句の 1 語句の規則。ignore は中の語句の規則を止める `背 着' 手`。"""
+    """重なり語句の 1 語句の規則。ignore は中の語句の規則を止める `背 着' 手`。
+
+    `'` の付いた字（複数でもよい）は、この語句の中では替えない。
+    """
 
     ignore: str | None
     pattern: list[PatternCell]
@@ -63,6 +66,12 @@ class OverlapRules(TypedDict):
 
     lookup_table: LookupTable
     patterns: dict[str, OverlapPattern]
+
+
+# 拼音の無い字の読みの書き方と、語句に書ける拼音の無い字（算用数字、書名の
+# 終わりの 》、書名と巻の間の ·）
+NO_READING = "-"
+WITHOUT_PINYIN = "0123456789》·"
 
 
 class Phrase(NamedTuple):
@@ -127,8 +136,13 @@ def load_phrases(path: PathLike = SOURCE_FILE) -> list[Phrase]:
 
 
 def load_reading_table(path: PathLike = MAPPING_TABLE_FILE) -> Table:
-    """`U+7740: zháo,zhù,...  #着` の行を {字: [読み, ...]} にする。"""
-    return dict(iter_reading_lines(Path(path)))
+    """`U+7740: zháo,zhù,...  #着` の行を {字: [読み, ...]} にする。
+
+    算用数字と 》 · は表に無いが、語句の文脈に書けるように足す（`3卷: -/juàn`）。
+    読みは NO_READING だけなので、置き換わることも節の字になることもない。
+    """
+    bare = {char: [NO_READING] for char in WITHOUT_PINYIN}
+    return bare | dict(iter_reading_lines(Path(path)))
 
 
 def non_default_positions(phrase: Phrase, table: Table) -> list[int]:
@@ -294,19 +308,25 @@ def check_containments(analysis: PhraseAnalysis, table: Table) -> list[str]:
     """同じ読みで含み合うのに含む語句が何も足さないのは書きすぎ。短い方だけ残す。
 
     1 字置換どうしは、含まれる語句が置き換えをしない場合も同じ扱い。
+    読みが食い違う別の語句も含む語句は、その規則を止めるために要るので対象外
+    （银行 と 行家 を含む 银行家）。
     """
+    blocks = {outer.text for _, outer in analysis.conflicting}
     one = {p.text for p in analysis.classification.single}
     return [
         f"line {outer.line}: {outer.text} contains {inner.text} "
         f"(line {inner.line}) with the same readings; remove one of them"
         for inner, outer in analysis.consistent
-        if (inner.text in one and outer.text in one)
-        or _adds_nothing(inner, outer, table)
+        if outer.text not in blocks
+        and (
+            (inner.text in one and outer.text in one)
+            or _adds_nothing(inner, outer, table)
+        )
     ]
 
 
-def _ignore_string(outer: Phrase, mark: int) -> str:
-    return " ".join(c + ("'" if i == mark else "") for i, c in enumerate(outer.text))
+def _ignore_string(outer: Phrase, marks: list[int]) -> str:
+    return " ".join(c + ("'" if i in marks else "") for i, c in enumerate(outer.text))
 
 
 Targets = dict[str, list[int]]
@@ -330,37 +350,16 @@ def _rule_for(
 ) -> tuple[bool, str | None]:
     """(規則を作るか, ignore の文字列) を返す。
 
-    順序だけで正しくできない形は PhraseSourceError にする（誤った規則は出さない）。
-
     GSUB の生成（gsub_table_generator.py）は、語句が置き換える字ごとに 1 つの
     規則を作り、その 1 字だけを入力にする（ほかの字は前後の文脈）。lookup は
     左から右へ 1 字ずつ進み、各位置で最初に一致した規則だけを適用する。長い語句の
     規則を先に並べると、含まれる語句が置き換える位置（mark）で outer も置き換えるなら
     outer の規則が先に働き、含まれる語句の規則は働かない。outer がその位置を
-    置き換えない（既定の読みのまま残す）なら、outer の規則はそこに無いので
-    止められない。
-
-    読みが一致する含み合いでは、mark（含まれる語句の既定でない読みの位置）は
-    outer の既定でない読みの位置でもあるので、いつも outer が置き換える。
-    止められないのは読みが食い違う組だけ。
+    置き換えない（既定の読みのまま残す）なら、そこには ignore の規則を置いて止める。
     """
-    marks = _inner_marks(outer, family, targets)
     own = targets[outer.text]
-    if own:
-        if any(mark not in own for mark in marks):
-            raise PhraseSourceError(
-                f"{outer.text}: a phrase it contains changes a character "
-                "it keeps at the default reading, so it cannot block that rule"
-            )
-        return True, None
-    if not marks:
-        return False, None
-    if len(marks) > 1:
-        raise PhraseSourceError(
-            f"{outer.text}: needs to block rules at several positions "
-            f"{marks}; one ignore rule per phrase is supported"
-        )
-    return True, _ignore_string(outer, marks[0])
+    kept = [m for m in _inner_marks(outer, family, targets) if m not in own]
+    return bool(own or kept), _ignore_string(outer, kept) if kept else None
 
 
 def _readings_by_char(
@@ -383,8 +382,9 @@ def derive_overlap(families: list[list[Phrase]], table: Table) -> OverlapRules:
 
     - 規則は族の順、族の中は長い語句が先（lookup は最初に一致した規則だけが働く）
     - 既定でない読みの字がある語句: その字を置き換える規則
-    - 既定の読みだけの語句: 中の語句の規則を止める ignore の規則。中に規則を
-      持つ語句が無ければ規則を作らない（轴子 など）
+    - 中の語句が替える字を既定の読みのまま残す語句: その字の置き換えを止める
+      ignore の規則
+    - どちらも無い語句は規則を作らない（轴子 など）
     - lookup_overlap_K: 字ごとに使う読みを位置の小さい順に並べた K 番目の読みのグリフ
     """
     targets = {p.text: non_default_positions(p, table) for f in families for p in f}

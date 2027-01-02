@@ -55,6 +55,15 @@ def test_an_exception_that_reads_wrong(project):
     assert built.findings() == ["context/phrase"]
 
 
+def test_a_phrase_may_hold_a_character_without_annotation(project):
+    # `-` stands for no annotation (a digit in 3卷)
+    plan = FontPlan(shown={("一", 1): ""})
+    assert "context/phrase" not in (
+        project(plan=plan, phrases=["一手: -/shǒu"]).findings()
+    )
+    assert "context/phrase" in project(phrases=["一手: -/shǒu"]).findings()
+
+
 def test_a_phrase_longer_than_its_readings(project):
     built = project(phrases=["着手: zhuó"])
     assert built.findings() == ["context/phrase"]

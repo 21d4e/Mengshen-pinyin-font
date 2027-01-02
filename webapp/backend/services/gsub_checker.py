@@ -253,7 +253,7 @@ def _classify(expected: str, actual: str | None, default: str | None) -> str:
     """ok = matches expectation; fallback = default reading shown instead
     (no rule fired / intentionally ignored); wrong = a rule produced a
     different reading than expected."""
-    if actual == expected:
+    if actual == expected or (actual is None and expected == phrase_source.NO_READING):
         return "ok"
     if actual == default:
         return "fallback"

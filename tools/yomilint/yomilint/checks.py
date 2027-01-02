@@ -247,7 +247,7 @@ def all_readings_reachable(context: Context):
 )
 def phrase(context: Context):
     for item in context.phrases:
-        expected = [context.profile.normalize(r) for r in item.readings]
+        expected = context.profile.normalize_all(item.readings)
         if len(expected) != len(item.text):
             yield (
                 item.text,
@@ -269,7 +269,7 @@ def phrase(context: Context):
                 item.text,
                 (
                     f"reads {'/'.join(shown(r) for r in got)}, "
-                    f"expected {'/'.join(expected)}"
+                    f"expected {'/'.join(shown(r) for r in expected)}"
                 ),
             )
 
@@ -311,7 +311,7 @@ def phrase_in_sentence(context: Context):
     if filler is None:
         return
     for item in context.phrases:
-        expected = [context.profile.normalize(r) for r in item.readings]
+        expected = context.profile.normalize_all(item.readings)
         if len(expected) != len(item.text):
             continue
         if any(context.font.glyph_for(c) is None for c in item.text):
@@ -326,7 +326,8 @@ def phrase_in_sentence(context: Context):
                 item.text,
                 (
                     f"between two {filler} it reads "
-                    f"{'/'.join(shown(r) for r in got)}, expected {'/'.join(expected)}"
+                    f"{'/'.join(shown(r) for r in got)}, "
+                    f"expected {'/'.join(shown(r) for r in expected)}"
                 ),
             )
 

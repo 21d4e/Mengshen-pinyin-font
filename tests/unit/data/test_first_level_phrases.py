@@ -54,7 +54,7 @@ EXPECTED_PHRASES = {
     "强横": "qiáng/hèng",
     # 撩 liāo default
     "撩拨": "liáo/bō",
-    "撩开": "liáo/kāi",
+    "撩开": "liāo/kāi",
     # 扒 bā default
     "扒手": "pá/shǒu",
     # 豁 huō default

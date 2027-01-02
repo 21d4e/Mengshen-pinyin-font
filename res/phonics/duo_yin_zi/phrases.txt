@@ -20,6 +20,7 @@
 
 # ==== 阿（既定 ā）
 # 阿 ā
+阿门: ā/mén
 阿托品: ā/tuō/pǐn
 # 阿 ē
 阿谀: ē/yú
@@ -28,12 +29,20 @@
 # 挨 āi
 挨着: āi/zhe
 
+# ==== 敖（既定 áo）
+# 敖 ào
+敖不可长: ào/bù/kě/zhǎng
+
 # ==== 拗（既定 ǎo）
 # 拗 niù
 执拗: zhí/niù
-拗不过: niù/bù/guò
+拗不过: niù/bu/guò
 三不拗六: sān/bù/niù/liù
 四不拗六: sì/bù/niù/liù
+
+# ==== 巴（既定 bā）
+# 巴 ba
+干巴: gān/ba
 
 # ==== 扒（既定 bā）
 # 扒 pá
@@ -74,6 +83,60 @@
 # 柏 bó
 柏林: bó/lín
 柏拉图: bó/lā/tú
+
+# ==== 剝（既定 bāo）
+# 剝 bō
+刻剝: kè/bō
+剝削: bō/xuē
+剝啄: bō/zhuó
+剝奪: bō/duó
+剝落: bō/luò
+剝蝕: bō/shí
+剝離: bō/lí
+吞剝: tūn/bō
+斑剝: bān/bō
+盤剝: pán/bō
+剝採比: bō/cǎi/bǐ
+互剝痛瘡: hù/bō/tòng/chuāng
+剝極則復: bō/jí/zé/fù
+剝極將復: bō/jí/jiāng/fù
+剝極必復: bō/jí/bì/fù
+剝繭抽絲: bō/jiǎn/chōu/sī
+剝膚之痛: bō/fū/zhī/tòng
+剝膚及髓: bō/fū/jí/suǐ
+剝膚椎髓: bō/fū/chuí/suǐ
+抽絲剝繭: chōu/sī/bō/jiǎn
+擢筋剝膚: zhuó/jīn/bō/fū
+活剝生吞: huó/bō/shēng/tūn
+生吞活剝: shēng/tūn/huó/bō
+畢畢剝剝: bì/bì/bō/bō
+
+# ==== 剥（既定 bāo）
+# 剥 bō
+刻剥: kè/bō
+剥削: bō/xuē
+剥啄: bō/zhuó
+剥夺: bō/duó
+剥离: bō/lí
+剥落: bō/luò
+剥蚀: bō/shí
+吞剥: tūn/bō
+斑剥: bān/bō
+盘剥: pán/bō
+剥采比: bō/cǎi/bǐ
+互剥痛疮: hù/bō/tòng/chuāng
+剥极则复: bō/jí/zé/fù
+剥极将复: bō/jí/jiāng/fù
+剥极必复: bō/jí/bì/fù
+剥肤之痛: bō/fū/zhī/tòng
+剥肤及髓: bō/fū/jí/suǐ
+剥肤椎髓: bō/fū/chuí/suǐ
+剥茧抽丝: bō/jiǎn/chōu/sī
+抽丝剥茧: chōu/sī/bō/jiǎn
+擢筋剥肤: zhuó/jīn/bō/fū
+毕毕剥剥: bì/bì/bō/bō
+活剥生吞: huó/bō/shēng/tūn
+生吞活剥: shēng/tūn/huó/bō
 
 # ==== 包（既定 bāo）
 # 包 bāo
@@ -120,11 +183,10 @@
 厚积薄发: hòu/jī/bó/fā
 口轻舌薄: kǒu/qīng/shé/bó
 如履薄冰: rú/lǚ/bó/bīng
-小眼薄皮: xiǎo/yǎn/bó/pí
 尖嘴薄舌: jiān/zuǐ/bó/shé
 履薄临深: lǚ/bó/lín/shēn
 帷薄不修: wéi/bó/bù/xiū
-得薄能鲜: dé/bó/néng/xiān
+得薄能鲜: dé/bó/néng/xiǎn
 德薄才疏: dé/bó/cái/shū
 德薄能鲜: dé/bó/néng/xiǎn
 悉索薄赋: xī/suǒ/bó/fù
@@ -164,18 +226,17 @@
 背书: bèi/shū
 背叛: bèi/pàn
 背后: bèi/hòu
+背弃: bèi/qì
 背心: bèi/xīn
 背景: bèi/jǐng
 背离: bèi/lí
 背诵: bèi/sòng
 背运: bèi/yùn
-背地里: bèi/dì/lǐ
 背着手: bèi/zhe/shǒu
 # 背 bēi
 背债: bēi/zhài
 背包: bēi/bāo
 背带: bēi/dài
-背弃: bēi/qì
 背负: bēi/fù
 
 # ==== 奔（既定 bēn）
@@ -198,6 +259,10 @@
 # ==== 比（既定 bǐ）
 # 比 bǐ
 比率: bǐ/lǜ
+
+# ==== 边（既定 biān）
+# 边 biān
+边长在: biān/cháng/zài
 
 # ==== 便（既定 biàn）
 # 便 pián
@@ -223,7 +288,7 @@
 永别: yǒng/bié
 辞别: cí/bié
 # 别 biè
-别扭: biè/niǔ
+别扭: biè/niu
 
 # ==== 病（既定 bìng）
 # 病 bìng
@@ -245,6 +310,11 @@
 # 不 bù
 不揣: bù/chuǎi
 不曾: bù/céng
+# 不 bu
+受不了: shòu/bu/liǎo
+犯不着: fàn/bu/zháo
+舍不得: shě/bu/de
+说不着: shuō/bu/zháo
 
 # ==== 参（既定 cān）
 # 参 cān
@@ -261,7 +331,6 @@
 参考: cān/kǎo
 参见: cān/jiàn
 参观: cān/guān
-参谋: cān/móu
 参谒: cān/yè
 参赞: cān/zàn
 参量: cān/liàng
@@ -325,6 +394,7 @@
 差劲: chà/jìn
 # 差 chā
 偏差: piān/chā
+公差: gōng/chā
 差价: chā/jià
 差别: chā/bié
 差异: chā/yì
@@ -336,21 +406,226 @@
 逆差: nì/chā
 # 差 chāi
 交差: jiāo/chāi
-公差: gōng/chāi
 出差: chū/chāi
-差事: chāi/shì
+差事: chāi/shi
 差使: chāi/shǐ
 差遣: chāi/qiǎn
 当差: dāng/chāi
 钦差: qīn/chāi
 
+# ==== 拆（既定 chāi）
+# 拆 chāi
+拆散: chāi/sàn
+
+# ==== 顫（既定 chàn）
+# 顫 zhàn
+冷顫: lěng/zhàn
+寒顫: hán/zhàn
+打顫: dǎ/zhàn
+顫慄: zhàn/lì
+
 # ==== 颤（既定 chàn）
 # 颤 chàn
-颤悠: chàn/yōu
 颤音: chàn/yīn
+颤悠悠: chàn/yōu/yōu
 # 颤 zhàn
+冷颤: lěng/zhàn
+寒颤: hán/zhàn
 打颤: dǎ/zhàn
 颤栗: zhàn/lì
+
+# ==== 长（既定 cháng）
+# 长 cháng
+长处: cháng/chù
+长度: cháng/dù
+长江: cháng/jiāng
+长短: cháng/duǎn
+长话: cháng/huà
+专长在: zhuān/cháng/zài
+保长期: bǎo/cháng/qī
+全长在: quán/cháng/zài
+周长在: zhōu/cháng/zài
+州长江: zhōu/cháng/jiāng
+擅长在: shàn/cháng/zài
+时长在: shí/cháng/zài
+波长在: bō/cháng/zài
+特长在: tè/cháng/zài
+确保长: què/bǎo/cháng
+组长度: zǔ/cháng/dù
+部长江: bù/cháng/jiāng
+长大衣: cháng/dà/yī
+长相思: cháng/xiāng/sī
+长相厮守: cháng/xiāng/sī/shǒu
+# 长 zhǎng
+乡长: xiāng/zhǎng
+亭长: tíng/zhǎng
+会长: huì/zhǎng
+保长: bǎo/zhǎng
+兄长: xiōng/zhǎng
+军长: jūn/zhǎng
+助长: zhù/zhǎng
+区长: qū/zhǎng
+厂长: chǎng/zhǎng
+厅长: tīng/zhǎng
+县长: xiàn/zhǎng
+台长: tái/zhǎng
+司长: sī/zhǎng
+君长: jūn/zhǎng
+团长: tuán/zhǎng
+园长: yuán/zhǎng
+增长: zēng/zhǎng
+处长: chù/zhǎng
+外长: wài/zhǎng
+学长: xué/zhǎng
+官长: guān/zhǎng
+室长: shì/zhǎng
+家长: jiā/zhǎng
+尊长: zūn/zhǎng
+局长: jú/zhǎng
+州长: zhōu/zhǎng
+工长: gōng/zhǎng
+市长: shì/zhǎng
+师长: shī/zhǎng
+年长: nián/zhǎng
+店长: diàn/zhǎng
+庭长: tíng/zhǎng
+徒长: tú/zhǎng
+成长: chéng/zhǎng
+所长: suǒ/zhǎng
+排长: pái/zhǎng
+探长: tàn/zhǎng
+教长: jiào/zhǎng
+旅长: lǚ/zhǎng
+族长: zú/zhǎng
+旗长: qí/zhǎng
+机长: jī/zhǎng
+村长: cūn/zhǎng
+校长: xiào/zhǎng
+次长: cì/zhǎng
+消长: xiāo/zhǎng
+滋长: zī/zhǎng
+班长: bān/zhǎng
+生长: shēng/zhǎng
+疯长: fēng/zhǎng
+痴长: chī/zhǎng
+盟长: méng/zhǎng
+省长: shěng/zhǎng
+矿长: kuàng/zhǎng
+社长: shè/zhǎng
+科长: kē/zhǎng
+站长: zhàn/zhǎng
+级长: jí/zhǎng
+组长: zǔ/zhǎng
+署长: shǔ/zhǎng
+股长: gǔ/zhǎng
+舰长: jiàn/zhǎng
+船长: chuán/zhǎng
+茁长: zhuó/zhǎng
+营长: yíng/zhǎng
+警长: jǐng/zhǎng
+议长: yì/zhǎng
+课长: kè/zhǎng
+财长: cái/zhǎng
+连长: lián/zhǎng
+道长: dào/zhǎng
+部长: bù/zhǎng
+酋长: qiú/zhǎng
+镇长: zhèn/zhǎng
+长亲: zhǎng/qīn
+长兄: zhǎng/xiōng
+长出: zhǎng/chū
+长势: zhǎng/shì
+长史: zhǎng/shǐ
+长吏: zhǎng/lì
+长在: zhǎng/zài
+长大: zhǎng/dà
+长女: zhǎng/nǚ
+长姊: zhǎng/zǐ
+长子: zhǎng/zǐ
+长孙: zhǎng/sūn
+长官: zhǎng/guān
+长幼: zhǎng/yòu
+长开: zhǎng/kāi
+长得: zhǎng/de
+长成: zhǎng/chéng
+长房: zhǎng/fáng
+长残: zhǎng/cán
+长满: zhǎng/mǎn
+长男: zhǎng/nán
+长相: zhǎng/xiàng
+长眼: zhǎng/yǎn
+长着: zhǎng/zhe
+长老: zhǎng/lǎo
+长者: zhǎng/zhě
+长肉: zhǎng/ròu
+长胖: zhǎng/pàng
+长脸: zhǎng/liǎn
+长膘: zhǎng/biāo
+长辈: zhǎng/bèi
+长进: zhǎng/jìn
+长高: zhǎng/gāo
+队长: duì/zhǎng
+防长: fáng/zhǎng
+院长: yuàn/zhǎng
+馆长: guǎn/zhǎng
+首长: shǒu/zhǎng
+万户长: wàn/hù/zhǎng
+乘务长: chéng/wù/zhǎng
+典狱长: diǎn/yù/zhǎng
+军士长: jūn/shì/zhǎng
+列车长: liè/chē/zhǎng
+副段长: fù/duàn/zhǎng
+千户长: qiān/hù/zhǎng
+参谋长: cān/móu/zhǎng
+司务长: sī/wù/zhǎng
+委员长: wěi/yuán/zhǎng
+审判长: shěn/pàn/zhǎng
+审计长: shěn/jì/zhǎng
+总务长: zǒng/wù/zhǎng
+执行长: zhí/xíng/zhǎng
+护士长: hù/shì/zhǎng
+教务长: jiào/wù/zhǎng
+灵长目: líng/zhǎng/mù
+灵长类: líng/zhǎng/lèi
+理事长: lǐ/shì/zhǎng
+百夫长: bǎi/fū/zhǎng
+百户长: bǎi/hù/zhǎng
+监狱长: jiān/yù/zhǎng
+秘书长: mì/shū/zhǎng
+营运长: yíng/yùn/zhǎng
+董事长: dǒng/shì/zhǎng
+行销长: xíng/xiāo/zhǎng
+裁判长: cái/pàn/zhǎng
+里长伯: lǐ/zhǎng/bó
+长不大: zhǎng/bu/dà
+长不高: zhǎng/bu/gāo
+长公主: zhǎng/gōng/zhǔ
+长知识: zhǎng/zhī/shi
+长见识: zhǎng/jiàn/shi
+长记性: zhǎng/jì/xing
+长赘疣: zhǎng/zhuì/yóu
+停留长智: tíng/liú/zhǎng/zhì
+傲不可长: ào/bù/kě/zhǎng
+参谋总长: cān/móu/zǒng/zhǎng
+土生土长: tǔ/shēng/tǔ/zhǎng
+女长当嫁: nǚ/zhǎng/dāng/jià
+女长须嫁: nǚ/zhǎng/xū/jià
+教学相长: jiào/xué/xiāng/zhǎng
+根生土长: gēn/shēng/tǔ/zhǎng
+检察总长: jiǎn/chá/zǒng/zhǎng
+此消彼长: cǐ/xiāo/bǐ/zhǎng
+水长船高: shuǐ/zhǎng/chuán/gāo
+渐不可长: jiàn/bù/kě/zhǎng
+潜滋暗长: qián/zī/àn/zhǎng
+草长莺飞: cǎo/zhǎng/yīng/fēi
+莺飞草长: yīng/fēi/cǎo/zhǎng
+辅世长民: fǔ/shì/zhǎng/mín
+长什么样: zhǎng/shén/me/yàng
+长傲饰非: zhǎng/ào/shì/fēi
+长年三老: zhǎng/nián/sān/lǎo
+长点心眼: zhǎng/diǎn/xīn/yǎn
+长虺成蛇: zhǎng/huǐ/chéng/shé
+此风不可长: cǐ/fēng/bù/kě/zhǎng
 
 # ==== 场（既定 chǎng）
 # 场 chǎng
@@ -362,11 +637,11 @@
 怯场: qiè/chǎng
 牧场: mù/chǎng
 现场: xiàn/chǎng
+登场: dēng/chǎng
 # 场 cháng
 场院: cháng/yuàn
 打场: dǎ/cháng
 扬场: yáng/cháng
-登场: dēng/cháng
 一场雨: yī/cháng/yǔ
 
 # ==== 嘲（既定 cháo）
@@ -398,7 +673,6 @@
 名称: míng/chēng
 尊称: zūn/chēng
 称号: chēng/hào
-称呼: chēng/hū
 称强: chēng/qiáng
 称誉: chēng/yù
 称谢: chēng/xiè
@@ -412,13 +686,14 @@
 称愿: chèn/yuàn
 称职: chèn/zhí
 
-# ==== 成（既定 chéng）
-# 成 chéng
-成长: chéng/zhǎng
-
 # ==== 承（既定 chéng）
 # 承 chéng
 承载: chéng/zài
+
+# ==== 赤（既定 chì）
+# 赤 chì
+赤崁楼: chì/kàn/lóu
+赤崁樓: chì/kàn/lóu
 
 # ==== 抽（既定 chōu）
 # 抽 chōu
@@ -432,15 +707,19 @@
 臭氧: chòu/yǎng
 臭虫: chòu/chóng
 臭骂: chòu/mà
-臭豆腐: chòu/dòu/fǔ
 # 臭 xiù
 铜臭: tóng/xiù
 乳臭未干: rǔ/xiù/wèi/gān
 无色无臭: wú/sè/wú/xiù
 
+# ==== 出（既定 chū）
+# 出 chu
+豁出去: huō/chu/qu
+
 # ==== 处（既定 chù）
 # 处 chù
 处所: chù/suǒ
+处长江: chù/cháng/jiāng
 # 处 chǔ
 处世: chǔ/shì
 处事: chǔ/shì
@@ -457,12 +736,13 @@
 处罚: chǔ/fá
 处置: chǔ/zhì
 相处: xiāng/chǔ
-难处: nán/chǔ
 处理品: chǔ/lǐ/pǐn
+难处理: nán/chǔ/lǐ
+# 处 chu
+难处: nán/chu
 
 # ==== 畜（既定 chù）
 # 畜 chù
-畜生: chù/shēng
 畜肥: chù/féi
 # 畜 xù
 畜牧: xù/mù
@@ -511,6 +791,7 @@
 祖传: zǔ/chuán
 谣传: yáo/chuán
 传染病: chuán/rǎn/bìng
+传说和: chuán/shuō/hé
 # 传 zhuàn
 传略: zhuàn/lüè
 传记: zhuàn/jì
@@ -538,8 +819,9 @@
 重创: zhòng/chuāng
 
 # ==== 伺（既定 cì）
+# 伺 cì
+伺弄: cì/nòng
 # 伺 sì
-伺弄: sì/nòng
 伺机: sì/jī
 伺隙: sì/xì
 环伺: huán/sì
@@ -549,8 +831,15 @@
 伺瑕抵蠙: sì/xiá/dǐ/pín
 伺瑕抵隙: sì/xiá/dǐ/xì
 掎挈伺诈: jǐ/qiè/sì/zhà
-无间可伺: wú/jiān/kě/sì
 黄雀伺蝉: huáng/què/sì/chán
+
+# ==== 寸（既定 cùn）
+# 寸 cun
+分寸: fēn/cun
+
+# ==== 搭（既定 dā）
+# 搭 da
+勾搭: gōu/da
 
 # ==== 答（既定 dá）
 # 答 dá
@@ -558,19 +847,23 @@
 答案: dá/àn
 答辩: dá/biàn
 # 答 dā
-答应: dā/yìng
-答理: dā/lǐ
+答应: dā/ying
+答理: dā/li
 答腔: dā/qiāng
 
 # ==== 打（既定 dǎ）
 # 打 dǎ
 打扫: dǎ/sǎo
 
+# ==== 大（既定 dà）
+# 大 dà
+大曲: dà/qū
+
 # ==== 待（既定 dài）
 # 待 dài
 等待: děng/dài
 # 待 dāi
-待不住: dāi/bù/zhù
+待不住: dāi/bu/zhù
 
 # ==== 儋（既定 dān）
 # 儋 dàn
@@ -621,6 +914,7 @@
 当场: dāng/chǎng
 当家: dāng/jiā
 当局: dāng/jú
+当年: dāng/nián
 当归: dāng/guī
 当日: dāng/rì
 当时: dāng/shí
@@ -633,7 +927,6 @@
 失当: shī/dàng
 当做: dàng/zuò
 当天: dàng/tiān
-当年: dàng/nián
 当真: dàng/zhēn
 当票: dàng/piào
 当铺: dàng/pù
@@ -664,20 +957,23 @@
 打倒: dǎ/dǎo
 颠倒: diān/dǎo
 
+# ==== 道（既定 dào）
+# 道 dào
+道长度: dào/cháng/dù
+
 # ==== 得（既定 dé）
 # 得 dé
+值得: zhí/dé
 得失: dé/shī
 得手: dé/shǒu
 得胜: dé/shèng
 得逞: dé/chěng
+赢得: yíng/dé
 # 得 de
-值得: zhí/de
 懂得: dǒng/de
 晓得: xiǎo/de
 舍得: shě/de
 认得: rèn/de
-赢得: yíng/de
-难得: nán/de
 犯得着: fàn/de/zháo
 靠得住: kào/de/zhù
 
@@ -867,18 +1163,22 @@
 险恶: xiǎn/è
 恶作剧: è/zuò/jù
 # 恶 ě
-恶心: ě/xīn
+恶心: ě/xin
 # 恶 wù
 可恶: kě/wù
 
 # ==== 儿（既定 ér）
 # 儿 r
 差点儿: chà/diǎn/r
+应名儿: yīng/míng/r
 
 # ==== 发（既定 fā）
+# 发 fā
+发行: fā/xíng
 # 发 fà
-散发: sàn/fà
-发秃齿豁: fà/tū/chǐ/huò
+发秃齿豁: fà/tū/chǐ/huō
+披头散发: pī/tóu/sàn/fà
+蓬头散发: péng/tóu/sàn/fà
 
 # ==== 蕃（既定 fān）
 # 蕃 bō
@@ -905,7 +1205,6 @@
 分句: fēn/jù
 分头: fēn/tóu
 分娩: fēn/miǎn
-分寸: fēn/cùn
 分居: fēn/jū
 分工: fēn/gōng
 分布: fēn/bù
@@ -941,6 +1240,8 @@
 分队: fēn/duì
 春分: chūn/fēn
 瓜分: guā/fēn
+分寸之末: fēn/cùn/zhī/mò
+铢两分寸: zhū/liǎng/fēn/cùn
 # 分 fèn
 分外: fèn/wài
 分子: fèn/zǐ
@@ -966,7 +1267,8 @@
 缝纫: féng/rèn
 缝缀: féng/zhuì
 缝补: féng/bǔ
-裁缝: cái/féng
+# 缝 feng
+裁缝: cái/feng
 
 # ==== 伏（既定 fú）
 # 伏 fú
@@ -975,6 +1277,10 @@
 # ==== 服（既定 fú）
 # 服 fu
 舒服地: shū/fu/de
+
+# ==== 腐（既定 fǔ）
+# 腐 fu
+臭豆腐: chòu/dòu/fu
 
 # ==== 伽（既定 gā）
 # 伽 gā
@@ -985,7 +1291,6 @@
 
 # ==== 干（既定 gān）
 # 干 gān
-干巴: gān/bā
 干戈: gān/gē
 干扰: gān/rǎo
 干支: gān/zhī
@@ -995,9 +1300,10 @@
 干瘪: gān/biě
 干系: gān/xì
 香干: xiāng/gān
+干巴巴: gān/bā/bā
 # 干 gàn
 主干: zhǔ/gàn
-干事: gàn/shì
+干事: gàn/shi
 干劲: gàn/jìn
 干将: gàn/jiàng
 干流: gàn/liú
@@ -1008,6 +1314,11 @@
 能干: néng/gàn
 蛮干: mán/gàn
 骨干: gǔ/gàn
+干事长: gàn/shi/zhǎng
+
+# ==== 杆（既定 gān）
+# 杆 gǎn
+杠杆: gàng/gǎn
 
 # ==== 葛（既定 gé）
 # 葛 gé
@@ -1058,9 +1369,11 @@
 起更: qǐ/gēng
 
 # ==== 供（既定 gōng）
+# 供 gōng
+供养: gōng/yǎng
 # 供 gòng
-供养: gòng/yǎng
 自供: zì/gòng
+香花供养: xiāng/huā/gòng/yǎng
 
 # ==== 佝（既定 gōu）
 # 佝 kòu
@@ -1069,10 +1382,10 @@
 # ==== 勾（既定 gōu）
 # 勾 gōu
 勾引: gōu/yǐn
-勾搭: gōu/dā
 勾画: gōu/huà
 勾结: gōu/jié
 勾销: gōu/xiāo
+勾勾搭搭: gōu/gōu/dā/dā
 # 勾 gòu
 勾当: gòu/dàng
 
@@ -1106,7 +1419,6 @@
 
 # ==== 还（既定 hái）
 # 还 hái
-还是: hái/shì
 还有: hái/yǒu
 # 还 huán
 偿还: cháng/huán
@@ -1157,6 +1469,7 @@
 好歹: hǎo/dǎi
 好比: hǎo/bǐ
 好汉: hǎo/hàn
+好看: hǎo/kàn
 好笑: hǎo/xiào
 好说: hǎo/shuō
 好赖: hǎo/lài
@@ -1166,7 +1479,6 @@
 好奇: hào/qí
 好客: hào/kè
 好强: hào/qiáng
-好看: hào/kàn
 好胜: hào/shèng
 爱好: ài/hào
 
@@ -1195,7 +1507,6 @@
 和善: hé/shàn
 和声: hé/shēng
 和好: hé/hǎo
-和尚: hé/shàng
 和局: hé/jú
 和平: hé/píng
 和数: hé/shù
@@ -1223,6 +1534,8 @@
 # 和 huó
 和泥: huó/ní
 和面: huó/miàn
+# 和 he
+说和: shuō/he
 
 # ==== 横（既定 héng）
 # 横 héng
@@ -1234,6 +1547,9 @@
 横竖: héng/shù
 横行: héng/xíng
 横贯: héng/guàn
+横征暴赋: héng/zhēng/bào/fù
+横征苛役: héng/zhēng/kē/yì
+横征苛敛: héng/zhēng/kē/liǎn
 # 横 hèng
 专横: zhuān/hèng
 凶横: xiōng/hèng
@@ -1252,9 +1568,6 @@
 蛮横: mán/hèng
 豪横: háo/hèng
 骄横: jiāo/hèng
-横征暴赋: hèng/zhēng/bào/fù
-横征苛役: hèng/zhēng/kē/yì
-横征苛敛: hèng/zhēng/kē/liǎn
 横恩滥赏: hèng/ēn/làn/shǎng
 横抢武夺: hèng/qiǎng/wǔ/duó
 横抢硬夺: hèng/qiǎng/yìng/duó
@@ -1275,23 +1588,42 @@
 哄然: hōng/rán
 哄笑: hōng/xiào
 哄闹: hōng/nào
-闹哄: nào/hōng
 乱哄哄: luàn/hōng/hōng
 闹哄哄: nào/hōng/hōng
-趁哄打劫: chèn/hōng/dǎ/jié
 # 哄 hòng
 起哄: qǐ/hòng
 一哄而散: yī/hòng/ér/sàn
 一哄而起: yī/hòng/ér/qǐ
+趁哄打劫: chèn/hòng/dǎ/jié
+# 哄 hong
+闹哄: nào/hong
+
+# ==== 候（既定 hòu）
+# 候 hou
+少时候: shǎo/shí/hou
+
+# ==== 后（既定 hòu）
+# 后 hòu
+后门: hòu/mén
+
+# ==== 呼（既定 hū）
+# 呼 hu
+称呼: chēng/hu
 
 # ==== 糊（既定 hú）
 # 糊 hu
 模糊: mó/hu
 含糊地: hán/hu/de
 
-# ==== 华（既定 huá）
-# 华 huá
-华为: huá/wèi
+# ==== 哗（既定 huá）
+# 哗 huā
+哗哗: huā/huā
+哗啦: huā/lā
+
+# ==== 嘩（既定 huá）
+# 嘩 huā
+嘩啦: huā/lā
+嘩嘩: huā/huā
 
 # ==== 划（既定 huà）
 # 划 huà
@@ -1301,8 +1633,8 @@
 划策: huà/cè
 划时代: huà/shí/dài
 # 划 huá
-划子: huá/zǐ
-划拉: huá/lā
+划子: huá/zi
+划拉: huá/la
 划拳: huá/quán
 划算: huá/suàn
 # 划 huai
@@ -1320,10 +1652,11 @@
 # 晃 huàng
 摇晃: yáo/huàng
 晃动: huàng/dòng
-晃悠: huàng/yōu
+晃悠: huàng/you
 晃摇: huàng/yáo
-晃荡: huàng/dàng
+晃荡: huàng/dang
 摇头晃脑: yáo/tóu/huàng/nǎo
+晃晃悠悠: huàng/huàng/yōu/yōu
 
 # ==== 回（既定 huí）
 # 回 huí
@@ -1333,7 +1666,6 @@
 # ==== 豁（既定 huō）
 # 豁 huō
 豁口: huō/kǒu
-豁出去: huō/chū/qù
 # 豁 huò
 开豁: kāi/huò
 显豁: xiǎn/huò
@@ -1343,7 +1675,6 @@
 豁然: huò/rán
 豁达: huò/dá
 醒豁: xǐng/huò
-头童齿豁: tóu/tóng/chǐ/huò
 豁人耳目: huò/rén/ěr/mù
 # 豁 huá
 豁拳: huá/quán
@@ -1358,10 +1689,23 @@
 茶几: chá/jī
 窗明几净: chuāng/míng/jī/jìng
 
+# ==== 夹（既定 jiā）
+# 夹 jiá
+夹衣: jiá/yī
+夹袄: jiá/ǎo
+夹被: jiá/bèi
+夹裤: jiá/kù
+
+# ==== 夾（既定 jiā）
+# 夾 jiá
+夾衣: jiá/yī
+夾被: jiá/bèi
+夾褲: jiá/kù
+夾襖: jiá/ǎo
+
 # ==== 家（既定 jiā）
 # 家 jiā
 家畜: jiā/chù
-家长: jiā/zhǎng
 
 # ==== 假（既定 jiǎ）
 # 假 jiǎ
@@ -1409,6 +1753,7 @@
 间谍: jiàn/dié
 间隔: jiàn/gé
 间隙: jiàn/xì
+无间可伺: wú/jiàn/kě/sì
 间作离间: jiàn/zuò/lí/jiàn
 
 # ==== 践（既定 jiàn）
@@ -1430,6 +1775,10 @@
 # 疆 jiāng
 疆场: jiāng/chǎng
 
+# ==== 匠（既定 jiàng）
+# 匠 jiang
+瓦匠: wǎ/jiang
+
 # ==== 降（既定 jiàng）
 # 降 jiàng
 降价: jiàng/jià
@@ -1448,6 +1797,10 @@
 降伏: xiáng/fú
 降服: xiáng/fú
 降顺: xiáng/shùn
+
+# ==== 胶（既定 jiāo）
+# 胶 jiāo
+胶卷》: jiāo/juǎn/-
 
 # ==== 角（既定 jiǎo）
 # 角 jiǎo
@@ -1472,17 +1825,18 @@
 教练: jiào/liàn
 教育: jiào/yù
 教训: jiào/xùn
+教学生产: jiào/xué/shēng/chǎn
+教学生动: jiào/xué/shēng/dòng
+教学生态: jiào/xué/shēng/tài
+教学生活: jiào/xué/shēng/huó
+教学生涯: jiào/xué/shēng/yá
 # 教 jiāo
 教书: jiāo/shū
-教学: jiāo/xué
+教学生: jiāo/xué/shēng
 
 # ==== 接（既定 jiē）
 # 接 jiē
 接着: jiē/zhe
-
-# ==== 洁（既定 jié）
-# 洁 jié
-洁悄: jié/qiāo
 
 # ==== 结（既定 jié）
 # 结 jié
@@ -1501,6 +1855,7 @@
 结晶: jié/jīng
 结束: jié/shù
 结构: jié/gòu
+结果: jié/guǒ
 结核: jié/hé
 结案: jié/àn
 结盟: jié/méng
@@ -1512,7 +1867,7 @@
 结识: jié/shí
 # 结 jiē
 结实: jiē/shi
-结果: jiē/guǒ
+开花结果: kāi/huā/jiē/guǒ
 # 结 jie
 巴结: bā/jie
 
@@ -1553,12 +1908,17 @@
 违禁: wéi/jìn
 # 禁 jīn
 禁受: jīn/shòu
-禁不住: jīn/bú/zhù
+禁不住: jīn/bu/zhù
 禁得起: jīn/de/qǐ
 
 # ==== 拘（既定 jū）
 # 拘 jū
 拘禁: jū/jìn
+
+# ==== 举（既定 jǔ）
+# 举 jǔ
+举行家: jǔ/xíng/jiā
+举行长: jǔ/xíng/cháng
 
 # ==== 沮（既定 jǔ）
 # 沮 jǔ
@@ -1569,6 +1929,137 @@
 根据: gēn/jù
 # 据 jū
 拮据: jié/jū
+
+# ==== 卷（既定 juǎn）
+# 卷 juǎn
+》卷入: -/juǎn/rù
+》卷起: -/juǎn/qǐ
+席卷》: xí/juǎn/-
+席卷之: xí/juǎn/zhī
+春卷》: chūn/juǎn/-
+# 卷 juàn
+0卷: -/juàn
+1卷: -/juàn
+2卷: -/juàn
+3卷: -/juàn
+4卷: -/juàn
+5卷: -/juàn
+6卷: -/juàn
+7卷: -/juàn
+8卷: -/juàn
+9卷: -/juàn
+·卷: -/juàn
+》卷: -/juàn
+一卷: yī/juàn
+七卷: qī/juàn
+万卷: wàn/juàn
+三卷: sān/juàn
+上卷: shàng/juàn
+下卷: xià/juàn
+两卷: liǎng/juàn
+九卷: jiǔ/juàn
+书卷: shū/juàn
+二卷: èr/juàn
+五卷: wǔ/juàn
+交卷: jiāo/juàn
+余卷: yú/juàn
+兩卷: liǎng/juàn
+八卷: bā/juàn
+六卷: liù/juàn
+十卷: shí/juàn
+千卷: qiān/juàn
+卷0: juàn/-
+卷1: juàn/-
+卷2: juàn/-
+卷3: juàn/-
+卷4: juàn/-
+卷5: juàn/-
+卷6: juàn/-
+卷7: juàn/-
+卷8: juàn/-
+卷9: juàn/-
+卷》: juàn/-
+卷一: juàn/yī
+卷七: juàn/qī
+卷三: juàn/sān
+卷之: juàn/zhī
+卷九: juàn/jiǔ
+卷二: juàn/èr
+卷五: juàn/wǔ
+卷八: juàn/bā
+卷六: juàn/liù
+卷十: juàn/shí
+卷四: juàn/sì
+卷宗: juàn/zōng
+卷帙: juàn/zhì
+卷数: juàn/shù
+卷數: juàn/shù
+卷末: juàn/mò
+卷第: juàn/dì
+卷軸: juàn/zhóu
+卷轴: juàn/zhóu
+卷面: juàn/miàn
+卷首: juàn/shǒu
+压卷: yā/juàn
+各卷: gè/juàn
+吊卷: diào/juàn
+問卷: wèn/juàn
+四卷: sì/juàn
+图卷: tú/juàn
+圖卷: tú/juàn
+壓卷: yā/juàn
+宝卷: bǎo/juàn
+寶卷: bǎo/juàn
+开卷: kāi/juàn
+批卷: pī/juàn
+披卷: pī/juàn
+掩卷: yǎn/juàn
+文卷: wén/juàn
+書卷: shū/juàn
+本卷: běn/juàn
+案卷: àn/juàn
+残卷: cán/juàn
+殘卷: cán/juàn
+画卷: huà/juàn
+畫卷: huà/juàn
+白卷: bái/juàn
+百卷: bǎi/juàn
+答卷: dá/juàn
+經卷: jīng/juàn
+繪卷: huì/juàn
+经卷: jīng/juàn
+绘卷: huì/juàn
+考卷: kǎo/juàn
+萬卷: wàn/juàn
+評卷: píng/juàn
+試卷: shì/juàn
+該卷: gāi/juàn
+課卷: kè/juàn
+评卷: píng/juàn
+试卷: shì/juàn
+该卷: gāi/juàn
+课卷: kè/juàn
+调卷: diào/juàn
+释卷: shì/juàn
+釋卷: shì/juàn
+長卷: cháng/juàn
+长卷: cháng/juàn
+閉卷: bì/juàn
+開卷: kāi/juàn
+閱卷: yuè/juàn
+闭卷: bì/juàn
+问卷: wèn/juàn
+阅卷: yuè/juàn
+餘卷: yú/juàn
+最終卷: zuì/zhōng/juàn
+最终卷: zuì/zhōng/juàn
+死海古卷: sǐ/hǎi/gǔ/juàn
+青灯黄卷: qīng/dēng/huáng/juàn
+青燈黃卷: qīng/dēng/huáng/juàn
+黃卷幼婦: huáng/juàn/yòu/fù
+黃卷青燈: huáng/juàn/qīng/dēng
+黄卷幼妇: huáng/juàn/yòu/fù
+黄卷青灯: huáng/juàn/qīng/dēng
 
 # ==== 咖（既定 kā）
 # 咖 gā
@@ -1582,11 +2073,6 @@
 # ==== 楷（既定 kǎi）
 # 楷 kǎi
 楷模: kǎi/mó
-
-# ==== 崁（既定 kàn）
-# 崁 kǎn
-赤崁楼: chì/kǎn/lóu
-赤崁樓: chì/kǎn/lóu
 
 # ==== 看（既定 kàn）
 # 看 kàn
@@ -1633,7 +2119,6 @@
 空勤: kōng/qín
 空喊: kōng/hǎn
 空头: kōng/tóu
-空悄: kōng/qiāo
 空想: kōng/xiǎng
 空战: kōng/zhàn
 空投: kōng/tóu
@@ -1656,7 +2141,7 @@
 # 空 kòng
 偷空: tōu/kòng
 填空: tián/kòng
-空儿: kòng/ér
+空儿: kòng/r
 空子: kòng/zi
 空暇: kòng/xiá
 空白: kòng/bái
@@ -1668,6 +2153,7 @@
 # ==== 口（既定 kǒu）
 # 口 kǒu
 口臭: kǒu/chòu
+门口: mén/kǒu
 
 # ==== 快（既定 kuài）
 # 快 kuài
@@ -1702,7 +2188,6 @@
 乐池: yuè/chí
 乐章: yuè/zhāng
 乐谱: yuè/pǔ
-作乐: zuò/yuè
 哀乐: āi/yuè
 声乐: shēng/yuè
 奏乐: zòu/yuè
@@ -1717,9 +2202,8 @@
 了结: liǎo/jié
 了解: liǎo/jiě
 私了: sī/liǎo
-了不得: liǎo/bù/dé
-了不起: liǎo/bù/qǐ
-受不了: shòu/bù/liǎo
+了不得: liǎo/bu/dé
+了不起: liǎo/bu/qǐ
 
 # ==== 累（既定 lèi）
 # 累 lèi
@@ -1728,21 +2212,27 @@
 累及: lěi/jí
 累次: lěi/cì
 累积: lěi/jī
-累累: lěi/lèi
+累累: lěi/lěi
 累进: lěi/jìn
 连累: lián/lěi
 # 累 léi
-累赘: léi/zhuì
+累赘: léi/zhui
+
+# ==== 李（既定 lǐ）
+# 李 li
+行李: xíng/li
+
+# ==== 里（既定 lǐ）
+# 里 lǐ
+千里一曲: qiān/lǐ/yī/qū
+# 里 li
+背地里: bèi/dì/li
 
 # ==== 俩（既定 liǎ）
 # 俩 liǎ
 俩人: liǎ/rén
 # 俩 liǎng
 伎俩: jì/liǎng
-
-# ==== 连（既定 lián）
-# 连 lián
-连长: lián/zhǎng
 
 # ==== 踉（既定 liáng）
 # 踉 liàng
@@ -1764,11 +2254,12 @@
 量筒: liáng/tǒng
 
 # ==== 撩（既定 liāo）
+# 撩 liāo
+撩开: liāo/kāi
 # 撩 liáo
 撩乱: liáo/luàn
 撩人: liáo/rén
 撩动: liáo/dòng
-撩开: liáo/kāi
 撩拨: liáo/bō
 撩逗: liáo/dòu
 剔蝎撩蜂: tī/xiē/liáo/fēng
@@ -1781,6 +2272,14 @@
 梦撒撩丁: mèng/sā/liáo/dīng
 课嘴撩牙: kè/zuǐ/liáo/yá
 鼻孔撩天: bí/kǒng/liáo/tiān
+
+# ==== 料（既定 liào）
+# 料 liao
+作料: zuò/liao
+
+# ==== 列（既定 liè）
+# 列 liè
+列车长度: liè/chē/cháng/dù
 
 # ==== 笼（既定 lóng）
 # 笼 lǒng
@@ -1800,6 +2299,16 @@
 露面: lòu/miàn
 露马脚: lòu/mǎ/jiǎo
 
+# ==== 抡（既定 lūn）
+# 抡 lún
+抡元: lún/yuán
+浑抡吞枣: hún/lún/tūn/zǎo
+
+# ==== 掄（既定 lūn）
+# 掄 lún
+掄元: lún/yuán
+渾掄吞棗: hún/lún/tūn/zǎo
+
 # ==== 率（既定 lǜ）
 # 率 lǜ
 效率: xiào/lǜ
@@ -1814,10 +2323,6 @@
 埋藏: mái/cáng
 # 埋 mán
 埋怨: mán/yuàn
-
-# ==== 卖（既定 mài）
-# 卖 mài
-卖弄: mài/nòng
 
 # ==== 么（既定 me）
 # 么 yāo
@@ -1834,39 +2339,37 @@
 
 # ==== 门（既定 mén）
 # 门 mén
-名门: míng/mén
-后门: hòu/mén
-液门: yè/mén
-球门: qiú/mén
-门口: mén/kǒu
 门牙: mén/yá
-门票: mén/piào
-# 门 mēn
-阿门: ā/mēn
+
+# ==== 盟（既定 méng）
+# 盟 méng
+盟长期: méng/cháng/qī
 
 # ==== 蒙（既定 méng）
 # 蒙 méng
 蒙受: méng/shòu
 蒙昧: méng/mèi
 蒙混: méng/hùn
+蒙着: méng/zhe
 蒙蔽: méng/bì
 # 蒙 mēng
-蒙着: mēng/zháo
 蒙骗: mēng/piàn
 # 蒙 měng
 蒙古族: měng/gǔ/zú
 
 # ==== 眯（既定 mī）
-# 眯 mǐ
-播糠眯目: bō/kāng/mǐ/mù
+# 眯 mí
+播糠眯目: bō/kāng/mí/mù
 
 # ==== 靡（既定 mí）
 # 靡 mǐ
 委靡: wěi/mǐ
 披靡: pī/mǐ
+萎靡: wěi/mǐ
 靡丽: mǐ/lì
 风靡: fēng/mǐ
 凤靡鸾吪: fèng/mǐ/luán/é
+长恶靡悛: cháng/è/mǐ/quān
 随风而靡: suí/fēng/ér/mǐ
 靡有孑遗: mǐ/yǒu/jié/yí
 靡然从风: mǐ/rán/cóng/fēng
@@ -1874,6 +2377,14 @@
 靡靡之乐: mǐ/mǐ/zhī/yuè
 靡靡之音: mǐ/mǐ/zhī/yīn
 风驰草靡: fēng/chí/cǎo/mǐ
+
+# ==== 面（既定 miàn）
+# 面 miàn
+面恶心善: miàn/è/xīn/shàn
+
+# ==== 名（既定 míng）
+# 名 míng
+名门: míng/mén
 
 # ==== 模（既定 mó）
 # 模 mó
@@ -1883,7 +2394,7 @@
 模拟: mó/nǐ
 模范: mó/fàn
 # 模 mú
-模子: mú/zǐ
+模子: mú/zi
 模样: mú/yàng
 
 # ==== 繆（既定 móu）
@@ -1917,6 +2428,7 @@
 难受: nán/shòu
 难堪: nán/kān
 难度: nán/dù
+难得: nán/dé
 难怪: nán/guài
 难无: nán/wú
 难点: nán/diǎn
@@ -1939,6 +2451,10 @@
 # 囊 nāng
 囊揣: nāng/chuài
 
+# ==== 泥（既定 ní）
+# 泥 ní
+泥瓦匠: ní/wǎ/jiàng
+
 # ==== 宁（既定 níng）
 # 宁 níng
 宁帖: níng/tiē
@@ -1955,23 +2471,26 @@
 弄鬼: nòng/guǐ
 # 弄 lòng
 里弄: lǐ/lòng
+# 弄 nong
+卖弄: mài/nong
 
 # ==== 刨（既定 páo）
 # 刨 páo
 刨梢: páo/shāo
 刨治: páo/zhì
 刨除: páo/chú
-镑刨: bàng/páo
 # 刨 bào
 刨光: bào/guāng
 刨冰: bào/bīng
 刨刀: bào/dāo
+刨削: bào/xiāo
 刨头: bào/tóu
-刨子: bào/zǐ
+刨子: bào/zi
 刨工: bào/gōng
 刨床: bào/chuáng
 刨花: bào/huā
 刨身: bào/shēn
+镑刨: bàng/bào
 
 # ==== 漂（既定 piāo）
 # 漂 piāo
@@ -1980,10 +2499,14 @@
 漂浮: piāo/fú
 漂移: piāo/yí
 # 漂 piào
-漂亮: piào/liàng
+漂亮: piào/liang
 # 漂 piǎo
 漂染: piǎo/rǎn
 漂白: piǎo/bái
+
+# ==== 票（既定 piào）
+# 票 piào
+门票: mén/piào
 
 # ==== 撇（既定 piē）
 # 撇 piě
@@ -2003,10 +2526,21 @@
 # 平 píng
 平分: píng/fēn
 
+# ==== 仆（既定 pú）
+# 仆 pū
+前仆后继: qián/pū/hòu/jì
+前仆後繼: qián/pū/hòu/jì
+顛仆流離: diān/pū/liú/lí
+颠仆流离: diān/pū/liú/lí
+
 # ==== 期（既定 qī）
 # 期 qī
 期待: qī/dài
 期间: qī/jiān
+
+# ==== 其（既定 qí）
+# 其 qí
+其所长: qí/suǒ/cháng
 
 # ==== 奇（既定 qí）
 # 奇 qí
@@ -2022,6 +2556,22 @@
 # 前 qián
 前门: qián/mén
 
+# ==== 呛（既定 qiāng）
+# 呛 qiàng
+呛人: qiàng/rén
+呛眼: qiàng/yǎn
+呛鼻: qiàng/bí
+咳呛: ké/qiàng
+够呛: gòu/qiàng
+
+# ==== 嗆（既定 qiāng）
+# 嗆 qiàng
+咳嗆: ké/qiàng
+嗆人: qiàng/rén
+嗆眼: qiàng/yǎn
+嗆鼻: qiàng/bí
+夠嗆: gòu/qiàng
+
 # ==== 跄（既定 qiāng）
 # 跄 qiàng
 跄踉: qiàng/liàng
@@ -2029,6 +2579,7 @@
 # ==== 强（既定 qiáng）
 # 强 qiáng
 加强: jiā/qiáng
+强人: qiáng/rén
 强健: qiáng/jiàn
 强制: qiáng/zhì
 强化: qiáng/huà
@@ -2048,11 +2599,11 @@
 强调: qiáng/diào
 强项: qiáng/xiàng
 # 强 qiǎng
-强人: qiǎng/rén
 强求: qiǎng/qiú
 强辩: qiǎng/biàn
 强迫: qiǎng/pò
 勉强地: miǎn/qiǎng/de
+强人所难: qiǎng/rén/suǒ/nán
 强词夺理: qiǎng/cí/duó/lǐ
 强颜欢笑: qiǎng/yán/huān/xiào
 # 强 jiàng
@@ -2061,18 +2612,20 @@
 强嘴拗舌: jiàng/zuǐ/niù/shé
 
 # ==== 悄（既定 qiāo）
-# 悄 qiāo
-凄悄: qī/qiāo
-悄孤: qiāo/gū
-悄密: qiāo/mì
-悄语: qiāo/yǔ
-悄静: qiāo/jìng
-清悄: qīng/qiāo
 # 悄 qiǎo
+凄悄: qī/qiǎo
+悄切: qiǎo/qiè
 悄声: qiǎo/shēng
+悄孤: qiǎo/gū
 悄寂: qiǎo/jì
+悄密: qiǎo/mì
 悄怆: qiǎo/chuàng
 悄然: qiǎo/rán
+悄语: qiǎo/yǔ
+悄静: qiǎo/jìng
+洁悄: jié/qiǎo
+清悄: qīng/qiǎo
+空悄: kōng/qiǎo
 
 # ==== 翘（既定 qiào）
 # 翘 qiào
@@ -2085,7 +2638,7 @@
 # 翘 qiáo
 翘企: qiáo/qǐ
 翘望: qiáo/wàng
-翘棱: qiáo/lēng
+翘棱: qiáo/leng
 翘楚: qiáo/chǔ
 翘首: qiáo/shǒu
 连翘: lián/qiáo
@@ -2112,7 +2665,6 @@
 反切: fǎn/qiè
 密切: mì/qiè
 恳切: kěn/qiè
-悄切: qiāo/qiè
 殷切: yīn/qiè
 确切: què/qiè
 
@@ -2125,6 +2677,10 @@
 # ==== 青（既定 qīng）
 # 青 qīng
 青苔: qīng/tái
+
+# ==== 球（既定 qiú）
+# 球 qiú
+球门: qiú/mén
 
 # ==== 区（既定 qū）
 # 区 qū
@@ -2147,7 +2703,6 @@
 剧曲: jù/qǔ
 北曲: běi/qǔ
 夜曲: yè/qǔ
-大曲: dà/qǔ
 套曲: tào/qǔ
 小曲: xiǎo/qǔ
 序曲: xù/qǔ
@@ -2189,7 +2744,6 @@
 船夫曲: chuán/fū/qǔ
 间奏曲: jiān/zòu/qǔ
 一曲阳关: yī/qǔ/yáng/guān
-千里一曲: qiān/lǐ/yī/qǔ
 同工异曲: tóng/gōng/yì/qǔ
 周郎顾曲: zhōu/láng/gù/qǔ
 异曲同工: yì/qǔ/tóng/gōng
@@ -2206,6 +2760,7 @@
 # 人 rén
 人和: rén/hé
 人称: rén/chēng
+人生长短: rén/shēng/cháng/duǎn
 
 # ==== 若（既定 ruò）
 # 若 ruò
@@ -2228,23 +2783,23 @@
 
 # ==== 散（既定 sàn）
 # 散 sàn
+散发: sàn/fā
 散场: sàn/chǎng
 散失: sàn/shī
 散心: sàn/xīn
 散播: sàn/bō
 散步: sàn/bù
 散落: sàn/luò
+疏散: shū/sàn
 散热器: sàn/rè/qì
 # 散 sǎn
 懒散: lǎn/sǎn
-拆散: chāi/sǎn
 散光: sǎn/guāng
 散文: sǎn/wén
 散曲: sǎn/qǔ
 散漫: sǎn/màn
 散装: sǎn/zhuāng
 松散: sōng/sǎn
-疏散: shū/sǎn
 闲散: xián/sǎn
 
 # ==== 丧（既定 sàng）
@@ -2252,13 +2807,17 @@
 丧偶: sàng/ǒu
 丧命: sàng/mìng
 丧失: sàng/shī
-丧家: sàng/jiā
 丧气: sàng/qì
 丧胆: sàng/dǎn
 沦丧: lún/sàng
 颓丧: tuí/sàng
+丧家犬: sàng/jiā/quǎn
+丧家之犬: sàng/jiā/zhī/quǎn
+丧家之狗: sàng/jiā/zhī/gǒu
+败国丧家: bài/guó/sàng/jiā
 # 丧 sāng
 丧乱: sāng/luàn
+丧家: sāng/jiā
 丧服: sāng/fú
 丧礼: sāng/lǐ
 丧葬: sāng/zàng
@@ -2286,7 +2845,7 @@
 扫荡: sǎo/dàng
 扫雷: sǎo/léi
 # 扫 sào
-扫帚: sào/zhǒu
+扫帚: sào/zhou
 
 # ==== 刹（既定 shā）
 # 刹 chà
@@ -2315,13 +2874,15 @@
 # 上 shàng
 上场: shàng/chǎng
 
+# ==== 尚（既定 shàng）
+# 尚 shang
+和尚: hé/shang
+
 # ==== 少（既定 shǎo）
-# 少 shǎo
-少时候: shǎo/shí/hòu
 # 少 shào
 少女: shào/nǚ
 少尉: shào/wèi
-少爷: shào/yé
+少爷: shào/ye
 少不更事: shào/bù/gēng/shì
 
 # ==== 舍（既定 shě）
@@ -2329,7 +2890,6 @@
 舍命: shě/mìng
 舍弃: shě/qì
 舍身: shě/shēn
-舍不得: shě/bù/dé
 # 舍 shè
 农舍: nóng/shè
 宿舍: sù/shè
@@ -2356,13 +2916,17 @@
 退避三舍: tuì/bì/sān/shè
 魂不守舍: hún/bù/shǒu/shè
 
+# ==== 身（既定 shēn）
+# 身 shēn
+身长在: shēn/cháng/zài
+
 # ==== 牲（既定 shēng）
 # 牲 shēng
 牲畜: shēng/chù
 
 # ==== 生（既定 shēng）
-# 生 shēng
-生长: shēng/zhǎng
+# 生 sheng
+畜生: chù/sheng
 
 # ==== 省（既定 shěng）
 # 省 shěng
@@ -2395,9 +2959,20 @@
 # 施 shī
 施舍: shī/shě
 
+# ==== 实（既定 shí）
+# 实 shí
+实行家: shí/xíng/jiā
+
+# ==== 實（既定 shí）
+# 實 shí
+實行家: shí/xíng/jiā
+
 # ==== 是（既定 shì）
 # 是 shì
 是的: shì/de
+# 是 shi
+要是: yào/shi
+还是: hái/shi
 
 # ==== 适（既定 shì）
 # 适 shì
@@ -2416,7 +2991,7 @@
 数见不鲜: shuò/jiàn/bù/xiān
 # 数 shǔ
 细数: xì/shǔ
-数不着: shǔ/bù/zháo
+数不着: shǔ/bu/zháo
 数得着: shǔ/de/zháo
 
 # ==== 术（既定 shù）
@@ -2426,7 +3001,8 @@
 
 # ==== 说（既定 shuō）
 # 说 shuō
-说和: shuō/hé
+学说和: xué/shuō/hé
+小说和: xiǎo/shuō/hé
 
 # ==== 私（既定 sī）
 # 私 sī
@@ -2454,6 +3030,10 @@
 # 太 tài
 太累了: tài/lèi/le
 
+# ==== 剔（既定 tī）
+# 剔 ti
+挑剔: tiāo/ti
+
 # ==== 提（既定 tí）
 # 提 tí
 提审: tí/shěn
@@ -2465,13 +3045,16 @@
 # 提 dī
 提防: dī/fáng
 
+# ==== 体（既定 tǐ）
+# 体 tǐ
+体长在: tǐ/cháng/zài
+
 # ==== 天（既定 tiān）
 # 天 tiān
 天空: tiān/kōng
 
 # ==== 挑（既定 tiāo）
 # 挑 tiāo
-挑剔: tiāo/tī
 挑拣: tiāo/jiǎn
 挑眼: tiāo/yǎn
 挑选: tiāo/xuǎn
@@ -2485,12 +3068,16 @@
 挑衅: tiǎo/xìn
 挑逗: tiǎo/dòu
 
+# ==== 調（既定 tiáo）
+# 調 diào
+調卷: diào/juàn
+
 # ==== 帖（既定 tiē）
 # 帖 tiē
 妥帖: tuǒ/tiē
 # 帖 tiě
 名帖: míng/tiě
-帖子: tiě/zǐ
+帖子: tiě/zi
 庚帖: gēng/tiě
 换帖: huàn/tiě
 禀帖: bǐng/tiě
@@ -2512,6 +3099,10 @@
 沟通: gōu/tōng
 通称: tōng/chēng
 
+# ==== 头（既定 tóu）
+# 头 tóu
+头童齿豁: tóu/tóng/chǐ/huō
+
 # ==== 吐（既定 tǔ）
 # 吐 tǔ
 吐穗: tǔ/suì
@@ -2519,7 +3110,7 @@
 吞吐: tūn/tǔ
 谈吐: tán/tǔ
 # 吐 tù
-吐沫: tù/mò
+吐沫: tù/mo
 吐泻: tù/xiè
 吐血: tù/xiě
 呕吐: ǒu/tù
@@ -2547,7 +3138,6 @@
 
 # ==== 瓦（既定 wǎ）
 # 瓦 wǎ
-瓦匠: wǎ/jiàng
 瓦工: wǎ/gōng
 瓦斯: wǎ/sī
 瓦特: wǎ/tè
@@ -2556,13 +3146,13 @@
 # 瓦 wà
 瓦刀: wà/dāo
 
+# ==== 宛（既定 wǎn）
+# 宛 wǎn
+宛转悠扬: wǎn/zhuǎn/yōu/yáng
+
 # ==== 王（既定 wáng）
 # 王 wáng
 王朝: wáng/cháo
-
-# ==== 萎（既定 wēi）
-# 萎 wěi
-萎靡: wěi/mǐ
 
 # ==== 为（既定 wèi）
 # 为 wèi
@@ -2578,6 +3168,7 @@
 为首: wéi/shǒu
 以为: yǐ/wéi
 作为: zuò/wéi
+华为: huá/wéi
 成为: chéng/wéi
 行为: xíng/wéi
 难为: nán/wéi
@@ -2593,6 +3184,14 @@
 # ==== 斡（既定 wò）
 # 斡 wò
 斡旋: wò/xuán
+
+# ==== 銑（既定 xǐ）
+# 銑 xiǎn
+銑鐵: xiǎn/tiě
+
+# ==== 铣（既定 xǐ）
+# 铣 xiǎn
+铣铁: xiǎn/tiě
 
 # ==== 舺（既定 xiá）
 # 舺 jiǎ
@@ -2634,19 +3233,16 @@
 亮相: liàng/xiàng
 扮相: bàn/xiàng
 照相: zhào/xiàng
-相公: xiàng/gōng
-相声: xiàng/shēng
+相公: xiàng/gong
+相声: xiàng/sheng
 相机: xiàng/jī
-相片: xiàng/piān
+相片: xiàng/piàn
 相貌: xiàng/mào
 相面: xiàng/miàn
 看相: kàn/xiàng
 真相: zhēn/xiàng
 识相: shí/xiàng
-
-# ==== 削（既定 xiāo）
-# 削 xuē
-刨削: páo/xuē
+相片儿: xiàng/piān/r
 
 # ==== 校（既定 xiào）
 # 校 xiào
@@ -2655,7 +3251,6 @@
 校官: xiào/guān
 校徽: xiào/huī
 校规: xiào/guī
-校长: xiào/zhǎng
 校风: xiào/fēng
 # 校 jiào
 参校: cān/jiào
@@ -2698,7 +3293,7 @@
 游兴: yóu/xìng
 雅兴: yǎ/xìng
 高兴: gāo/xìng
-兴兴头头: xīng/xìng/tou/tóu
+兴兴头头: xìng/xìng/tóu/tóu
 
 # ==== 行（既定 xíng）
 # 行 xíng
@@ -2719,7 +3314,6 @@
 行政: xíng/zhèng
 行文: xíng/wén
 行期: xíng/qī
-行李: xíng/lǐ
 行程: xíng/chéng
 行署: xíng/shǔ
 行装: xíng/zhuāng
@@ -2727,20 +3321,27 @@
 行走: xíng/zǒu
 行踪: xíng/zōng
 行车: xíng/chē
+旅行家: lǚ/xíng/jiā
+旅行长: lǚ/xíng/cháng
+进行长: jìn/xíng/cháng
+飛行家: fēi/xíng/jiā
+飞行家: fēi/xíng/jiā
 # 行 háng
-发行: fā/háng
 同行: tóng/háng
 外行: wài/háng
 行业: háng/yè
 行会: háng/huì
 行列: háng/liè
-行家: háng/jiā
-行当: háng/dāng
+行家: háng/jia
+行当: háng/dang
 行情: háng/qíng
 行话: háng/huà
 行距: háng/jù
+行长: háng/zhǎng
 行间: háng/jiān
 银行: yín/háng
+銀行家: yín/háng/jiā
+银行家: yín/háng/jiā
 # 行 héng
 道行: dào/héng
 # 行 hàng
@@ -2749,6 +3350,7 @@
 # ==== 需（既定 xū）
 # 需 xū
 需要: xū/yào
+需要是: xū/yào/shì
 
 # ==== 旋（既定 xuán）
 # 旋 xuán
@@ -2810,6 +3412,20 @@
 # 雅 yǎ
 雅量: yǎ/liàng
 
+# ==== 軋（既定 yà）
+# 軋 gá
+軋空: gá/kōng
+軋賬: gá/zhàng
+人軋人: rén/gá/rén
+牛軋糖: niú/gá/táng
+
+# ==== 轧（既定 yà）
+# 轧 gá
+轧空: gá/kōng
+轧账: gá/zhàng
+人轧人: rén/gá/rén
+牛轧糖: niú/gá/táng
+
 # ==== 咽（既定 yān）
 # 咽 yān
 咽喉: yān/hóu
@@ -2827,6 +3443,10 @@
 # 沿 yán
 沿着: yán/zhe
 
+# ==== 眼（既定 yǎn）
+# 眼 yǎn
+小眼薄皮: xiǎo/yǎn/báo/pí
+
 # ==== 要（既定 yào）
 # 要 yào
 扼要: è/yào
@@ -2842,7 +3462,6 @@
 要地: yào/dì
 要害: yào/hài
 要强: yào/qiáng
-要是: yào/shì
 要点: yào/diǎn
 要犯: yào/fàn
 要略: yào/lüè
@@ -2860,7 +3479,13 @@
 # 叶 xié
 叶韵: xié/yùn
 
+# ==== 液（既定 yè）
+# 液 yè
+液门: yè/mén
+
 # ==== 一（既定 yī）
+# 一 yī
+一无所长: yī/wú/suǒ/cháng
 # 一 yì
 一哄而上: yì/hōng/ér/shàng
 
@@ -2888,7 +3513,6 @@
 # ==== 应（既定 yīng）
 # 应 yīng
 应允: yīng/yǔn
-应声: yīng/shēng
 应届: yīng/jiè
 应当: yīng/dāng
 应许: yīng/xǔ
@@ -2901,6 +3525,7 @@
 应募: yìng/mù
 应变: yìng/biàn
 应和: yìng/hè
+应声: yìng/shēng
 应对: yìng/duì
 应征: yìng/zhēng
 应急: yìng/jí
@@ -2913,19 +3538,23 @@
 应试: yìng/shì
 应诺: yìng/nuò
 应运: yìng/yùn
-应酬: yìng/chóu
+应酬: yìng/chou
 应验: yìng/yàn
 报应: bào/yìng
 接应: jiē/yìng
 照应: zhào/yìng
-应名儿: yìng/míng/ér
 
 # ==== 佣（既定 yōng）
+# 佣 yōng
+佣中佼佼: yōng/zhōng/jiǎo/jiǎo
 # 佣 yòng
 佣金: yòng/jīn
 佣钱: yòng/qián
 回佣: huí/yòng
-佣中佼佼: yòng/zhōng/jiǎo/jiǎo
+
+# ==== 悠（既定 yōu）
+# 悠 you
+颤悠: chàn/you
 
 # ==== 友（既定 yǒu）
 # 友 yǒu
@@ -2933,6 +3562,7 @@
 
 # ==== 有（既定 yǒu）
 # 有 yǒu
+有所长: yǒu/suǒ/cháng
 有的是: yǒu/de/shì
 
 # ==== 于（既定 yú）
@@ -2987,6 +3617,21 @@
 转载: zhuǎn/zǎi
 连载: lián/zǎi
 
+# ==== 脏（既定 zāng）
+# 脏 zàng
+五脏: wǔ/zàng
+内脏: nèi/zàng
+心脏: xīn/zàng
+肝脏: gān/zàng
+肺脏: fèi/zàng
+肾脏: shèn/zàng
+胰脏: yí/zàng
+脏器: zàng/qì
+脏腑: zàng/fǔ
+脏躁: zàng/zào
+脾脏: pí/zàng
+雀小脏全: què/xiǎo/zàng/quán
+
 # ==== 扎（既定 zhā）
 # 扎 zhā
 扎手: zhā/shǒu
@@ -2999,27 +3644,35 @@
 # 扎 zhá
 挣扎: zhēng/zhá
 
+# ==== 柵（既定 zhà）
+# 柵 shān
+光柵: guāng/shān
+柵格: shān/gé
+柵極: shān/jí
+格柵: gé/shān
+水柵: shuǐ/shān
+浮柵: fú/shān
+
+# ==== 栅（既定 zhà）
+# 栅 shān
+光栅: guāng/shān
+栅极: shān/jí
+栅格: shān/gé
+格栅: gé/shān
+水栅: shuǐ/shān
+浮栅: fú/shān
+
 # ==== 摘（既定 zhāi）
 # 摘 zhāi
 摘要: zhāi/yào
 
+# ==== 辗（既定 zhǎn）
+# 辗 niǎn
+辗轧: niǎn/yà
+
 # ==== 占（既定 zhàn）
 # 占 zhān
 占卜: zhān/bǔ
-
-# ==== 长（既定 zhǎng）
-# 长 zhǎng
-军长: jūn/zhǎng
-班长: bān/zhǎng
-长老: zhǎng/lǎo
-队长: duì/zhǎng
-# 长 cháng
-长处: cháng/chù
-长度: cháng/dù
-长江: cháng/jiāng
-长短: cháng/duǎn
-长话: cháng/huà
-长恶靡悛: cháng/è/mǐ/quān
 
 # ==== 爪（既定 zhǎo）
 # 爪 zhuǎ
@@ -3037,7 +3690,7 @@
 折算: zhé/suàn
 波折: bō/zhé
 # 折 zhē
-折腾: zhē/téng
+折腾: zhē/teng
 # 折 shé
 折本: shé/běn
 折耗: shé/hào
@@ -3062,9 +3715,7 @@
 该着: gāi/zháo
 不犯着: bù/fàn/zháo
 摸不着: mō/bù/zháo
-犯不着: fàn/bù/zháo
 睡不着: shuì/bù/zháo
-说不着: shuō/bù/zháo
 摸头不着: mō/tóu/bù/zháo
 摸门不着: mō/mén/bù/zháo
 歪打正着: wāi/dǎ/zhèng/zháo
@@ -3089,6 +3740,10 @@
 # 挣 zhèng
 挣命: zhèng/mìng
 挣揣: zhèng/chuài
+
+# ==== 只（既定 zhǐ）
+# 只 zhǐ
+只要是: zhǐ/yào/shì
 
 # ==== 中（既定 zhōng）
 # 中 zhōng
@@ -3192,12 +3847,14 @@
 重申: chóng/shēn
 重阳: chóng/yáng
 重霄: chóng/xiāo
+卷土重来: juǎn/tǔ/chóng/lái
 重紕貤繆: chóng/pī/yí/miù
 重纰貤缪: chóng/pī/yí/miù
+》卷土重来: -/juǎn/tǔ/chóng/lái
+本卷土重来: běn/juǎn/tǔ/chóng/lái
 
 # ==== 轴（既定 zhóu）
 # 轴 zhóu
-轴子: zhóu/zǐ
 轴心: zhóu/xīn
 轴承: zhóu/chéng
 # 轴 zhòu
@@ -3207,6 +3864,10 @@
 # ==== 朱（既定 zhū）
 # 朱 zhū
 朱翘: zhū/qiào
+
+# ==== 主（既定 zhǔ）
+# 主 zhǔ
+主要是: zhǔ/yào/shì
 
 # ==== 转（既定 zhuǎn）
 # 转 zhuǎn
@@ -3221,7 +3882,7 @@
 空转: kōng/zhuàn
 自转: zì/zhuàn
 转动: zhuàn/dòng
-转悠: zhuàn/yōu
+转悠: zhuàn/you
 转椅: zhuàn/yǐ
 转盘: zhuàn/pán
 转轴: zhuàn/zhóu
@@ -3229,6 +3890,13 @@
 # ==== 装（既定 zhuāng）
 # 装 zhuāng
 装载: zhuāng/zài
+
+# ==== 椎（既定 zhuī）
+# 椎 chuí
+椎肤剥体: chuí/fū/bō/tǐ
+椎肤剥髓: chuí/fū/bō/suǐ
+椎膚剝髓: chuí/fū/bō/suǐ
+椎膚剝體: chuí/fū/bō/tǐ
 
 # ==== 子（既定 zǐ）
 # 子 zǐ
@@ -3241,6 +3909,7 @@
 缝子: fèng/zi
 茄子: qié/zi
 调子: diào/zi
+轴子: zhóu/zi
 空架子: kōng/jià/zi
 要面子: yào/miàn/zi
 
@@ -3270,6 +3939,7 @@
 # 作 zuò
 作业: zuò/yè
 作主: zuò/zhǔ
+作乐: zuò/lè
 作保: zuò/bǎo
 作假: zuò/jiǎ
 作古: zuò/gǔ
@@ -3297,10 +3967,9 @@
 作陪: zuò/péi
 作难: zuò/nán
 作风: zuò/fēng
-# 作 zuó
-作料: zuó/liào
+工作坊: gōng/zuò/fāng
 # 作 zuō
-作坊: zuō/fāng
+作坊: zuō/fang
 作弄: zuō/nòng
 作揖: zuō/yī
 # 作 zuo

@@ -33,7 +33,7 @@ class PhraseChange:
     phrase met its expected readings before and after."""
 
     text: str
-    expected: list[str]
+    expected: list[str | None]
     old: Readings | None
     new: Readings | None
     kind: str
@@ -107,7 +107,9 @@ class _Reader:
         return self._shown(text)
 
 
-def _kind(expected: list[str], old: Readings | None, new: Readings | None) -> str:
+def _kind(
+    expected: list[str | None], old: Readings | None, new: Readings | None
+) -> str:
     before = old is not None and list(old) == expected
     after = new is not None and list(new) == expected
     return f"{'pass' if before else 'fail'}->{'pass' if after else 'fail'}"
@@ -127,7 +129,7 @@ def _readings(old: _Reader, new: _Reader) -> list[ReadingChange]:
 def _phrases(old: _Reader, new: _Reader) -> list[PhraseChange]:
     changed = []
     for item in new.context.phrases:
-        expected = [new.context.profile.normalize(r) for r in item.readings]
+        expected = new.context.profile.normalize_all(item.readings)
         before, after = old.phrase(item.text), new.phrase(item.text)
         if before != after:
             changed.append(

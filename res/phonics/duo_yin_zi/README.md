@@ -90,6 +90,7 @@ happened before; see the commit
 
 - One phrase per line, `PHRASE: syl/syl/...` (one syllable per character, with tone marks)
 - Blank lines and lines starting with `#` (headings, notes) are skipped
+- An ASCII digit, `》` or `·` can stand in a phrase as context (`phrase_source.WITHOUT_PINYIN`). It has no pinyin, so its reading is `-` (`3卷: -/juàn`, `》卷: -/juàn`). Rules match glyph by glyph, so `3卷` also covers 第13卷 and `卷1` covers 卷12
 - A phrase can be added anywhere. After adding, run `format_phrases.py`. The file is arranged by character (sections ordered by the pinyin of the section character's default reading, readings inside a section, shorter phrases first inside a reading) and the tool writes the headings. Do not arrange it by hand (`--check` reports whether it is formatted)
 - The arrangement does not affect the outputs (`make_pattern_table.py` re-sorts by phrase length and code point)
 - The writer does not choose the group. Phrases do not need to move when a default reading changes
@@ -188,17 +189,17 @@ A phrase linked to an overlapping family through another phrase joins that famil
 Overlapping phrases go to `lookup_rclt_2`. Rules are tried in order, and only the first rule that matches at a position applies.
 
 - Families are ordered by their longest phrase (longer first, equal lengths by code point); inside a family longer phrases come first (equal lengths by code point). The order does not depend on the line order in `phrases.txt`. 背着手 precedes 着手
-- A phrase with non-default characters: one rule per character it substitutes (the GSUB builder writes each with a one-glyph input). If a phrase it contains substitutes a character that this phrase keeps at the default reading, no rule of this phrase sits at that position to block it, and generation stops with an error
-- A phrase with default readings only:
-  - if it contains a phrase that has a rule, a do-nothing rule that blocks that substitution (`ignore`, e.g. `背 着' 手`; the character marked `'` is the target; used for 背着手)
-  - otherwise no rule (轴子)
+- A phrase with non-default characters: one rule per character it substitutes (the GSUB builder writes each with a one-glyph input).
+- A phrase that keeps, at the default reading, a character that a phrase it contains substitutes: a do-nothing rule that blocks that substitution, one per character (`ignore`, e.g. `背 着' 手`; every character marked `'` is a target, e.g. `进 行' 长'`). A phrase can have both kinds of rules
+- A phrase with neither: no rule
+- A longer phrase that conflicts with one phrase may contain another one with the same readings: 银行家 contains 银行 and is needed to block 行家 (háng/jia)
 - `lookup_overlap_K`: for each character, the K-th of the `.ssNN` numbers its rules use (reading index in `merged-mapping-table.txt` + 1), in ascending order. For 着, only zhuó (ss05) is used, so it is `lookup_overlap_0` (zhe is the default reading and uses no ss)
 
 ```text
 着: [zhe, zháo, zhù, zhāo, zhuó, zhuo]
 着手: zhuó/shǒu      -> 着 to 着.ss05 (lookup_overlap_0)
 背着手: bèi/zhe/shǒu -> zhe is the default reading of 着, so nothing is substituted (ignore blocks the 着手 rule), before 着手
-轴子: zhóu/zǐ        -> default readings only and contains no phrase with a rule: no rule
+轴子: zhóu/zi        -> 子 to 子.ss02 (lookup_overlap_0), after 大轴子
 大轴子: dà/zhòu/zi   -> 轴 to 轴.ss02, 子 to 子.ss02 (lookup_overlap_0)
 ```
 

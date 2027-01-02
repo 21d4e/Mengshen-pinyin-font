@@ -89,6 +89,10 @@ def _code(char: str) -> str:
     return f"U+{ord(char):04X}"
 
 
+# The default since #238: these follow their simplified character (剥 bāo, 迹 jì).
+DEFAULT_TOO = set("剝勣幀績跡蹟鐐馴")
+
+
 def test_table_has_48_pairs_on_47_characters():
     assert len(PAIRS) == 48
     assert len({trad for trad, _, _ in PAIRS}) == 47
@@ -100,10 +104,10 @@ def test_simplified_counterpart_has_the_reading(trad, simp, reading):
 
 
 @pytest.mark.parametrize(("trad", "simp", "reading"), PAIRS)
-def test_traditional_character_has_the_reading_as_non_default(trad, simp, reading):
+def test_traditional_character_has_the_reading(trad, simp, reading):
     merged = _table(MERGED)[_code(trad)]
     assert reading in merged
-    assert merged[0] != reading
+    assert (merged[0] == reading) == (trad in DEFAULT_TOO)
 
 
 @pytest.mark.parametrize(("trad", "simp", "reading"), PAIRS)
