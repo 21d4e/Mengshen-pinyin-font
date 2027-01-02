@@ -82,3 +82,9 @@ def test_alternate_subst_covers_homographs(font):
 
     hang = cmap[ord("行")]
     assert alternates[hang] == [f"{hang}.ss{i:02d}" for i in range(6)]
+
+
+@pytest.mark.integration
+def test_built_font_carries_the_registered_vendor_id(font):
+    # Microsoft に登録したベンダー ID（OS/2 の achVendID）
+    assert font["OS/2"].achVendID == "TAMA"

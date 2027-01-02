@@ -101,6 +101,7 @@ class HheaTable(TypedDict, total=False):
 
 class OS2Table(TypedDict, total=False):
     usWinAscent: float
+    achVendID: str
 
 
 class FontJson(TypedDict, total=False):
