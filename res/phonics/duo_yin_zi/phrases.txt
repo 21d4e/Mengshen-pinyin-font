@@ -31,6 +31,7 @@
 
 # ==== 敖（既定 áo）
 # 敖 ào
+敖不可長: ào/bù/kě/zhǎng
 敖不可长: ào/bù/kě/zhǎng
 
 # ==== 拗（既定 ǎo）
@@ -221,6 +222,11 @@
 # 陂 pí
 黄陂: huáng/pí
 
+# ==== 北（既定 běi）
+# 北 běi
+北市長安: běi/shì/cháng/ān
+北市长安: běi/shì/cháng/ān
+
 # ==== 背（既定 bèi）
 # 背 bèi
 背书: bèi/shū
@@ -263,6 +269,10 @@
 # ==== 边（既定 biān）
 # 边 biān
 边长在: biān/cháng/zài
+
+# ==== 邊（既定 biān）
+# 邊 biān
+邊長在: biān/cháng/zài
 
 # ==== 便（既定 biàn）
 # 便 pián
@@ -434,6 +444,230 @@
 打颤: dǎ/zhàn
 颤栗: zhàn/lì
 
+# ==== 長（既定 cháng）
+# 長 cháng
+久保長: jiǔ/bǎo/cháng
+保長期: bǎo/cháng/qī
+全長在: quán/cháng/zài
+取所長: qǔ/suǒ/cháng
+周長在: zhōu/cháng/zài
+專長在: zhuān/cháng/zài
+局長途: jú/cháng/tú
+州長島: zhōu/cháng/dǎo
+州長樂: zhōu/cháng/lè
+州長江: zhōu/cháng/jiāng
+州長洲: zhōu/cháng/zhōu
+年長城: nián/cháng/chéng
+年長度: nián/cháng/dù
+年長征: nián/cháng/zhēng
+年長春: nián/cháng/chūn
+年長期: nián/cháng/qī
+年長篇: nián/cháng/piān
+年長野: nián/cháng/yě
+擅長在: shàn/cháng/zài
+擅長大: shàn/cháng/dà
+擅長肉: shàn/cháng/ròu
+時長在: shí/cháng/zài
+最長者: zuì/cháng/zhě
+機長期: jī/cháng/qī
+波長在: bō/cháng/zài
+特長在: tè/cháng/zài
+班長途: bān/cháng/tú
+確保長: què/bǎo/cháng
+船長崎: chuán/cháng/qí
+軍長征: jūn/cháng/zhēng
+軍長期: jūn/cháng/qī
+部長期: bù/cháng/qī
+部長江: bù/cháng/jiāng
+部長片: bù/cháng/piàn
+部長篇: bù/cháng/piān
+長大約: cháng/dà/yuē
+長大衣: cháng/dà/yī
+長相思: cháng/xiāng/sī
+院長春: yuàn/cháng/chūn
+院長達: yuàn/cháng/dá
+顯所長: xiǎn/suǒ/cháng
+京師長安: jīng/shī/cháng/ān
+協議長期: xié/yì/cháng/qī
+長不大於: cháng/bù/dà/yú
+長相廝守: cháng/xiāng/sī/shǒu
+# 長 zhǎng
+亭長: tíng/zhǎng
+保長: bǎo/zhǎng
+兄長: xiōng/zhǎng
+助長: zhù/zhǎng
+區長: qū/zhǎng
+台長: tái/zhǎng
+司長: sī/zhǎng
+君長: jūn/zhǎng
+園長: yuán/zhǎng
+團長: tuán/zhǎng
+增長: zēng/zhǎng
+外長: wài/zhǎng
+學長: xué/zhǎng
+官長: guān/zhǎng
+室長: shì/zhǎng
+家長: jiā/zhǎng
+尊長: zūn/zhǎng
+局長: jú/zhǎng
+州長: zhōu/zhǎng
+市長: shì/zhǎng
+師長: shī/zhǎng
+年長: nián/zhǎng
+店長: diàn/zhǎng
+庭長: tíng/zhǎng
+廠長: chǎng/zhǎng
+廳長: tīng/zhǎng
+徒長: tú/zhǎng
+成長: chéng/zhǎng
+所長: suǒ/zhǎng
+排長: pái/zhǎng
+探長: tàn/zhǎng
+教長: jiào/zhǎng
+旅長: lǚ/zhǎng
+族長: zú/zhǎng
+旗長: qí/zhǎng
+會長: huì/zhǎng
+村長: cūn/zhǎng
+校長: xiào/zhǎng
+機長: jī/zhǎng
+次長: cì/zhǎng
+消長: xiāo/zhǎng
+滋長: zī/zhǎng
+營長: yíng/zhǎng
+班長: bān/zhǎng
+生長: shēng/zhǎng
+痴長: chī/zhǎng
+瘋長: fēng/zhǎng
+癡長: chī/zhǎng
+盟長: méng/zhǎng
+省長: shěng/zhǎng
+礦長: kuàng/zhǎng
+社長: shè/zhǎng
+科長: kē/zhǎng
+站長: zhàn/zhǎng
+級長: jí/zhǎng
+組長: zǔ/zhǎng
+縣長: xiàn/zhǎng
+署長: shǔ/zhǎng
+股長: gǔ/zhǎng
+臺長: tái/zhǎng
+船長: chuán/zhǎng
+艦長: jiàn/zhǎng
+茁長: zhuó/zhǎng
+課長: kè/zhǎng
+警長: jǐng/zhǎng
+議長: yì/zhǎng
+財長: cái/zhǎng
+軍長: jūn/zhǎng
+連長: lián/zhǎng
+道長: dào/zhǎng
+部長: bù/zhǎng
+鄉長: xiāng/zhǎng
+酋長: qiú/zhǎng
+鎮長: zhèn/zhǎng
+長兄: zhǎng/xiōng
+長出: zhǎng/chū
+長勢: zhǎng/shì
+長史: zhǎng/shǐ
+長吏: zhǎng/lì
+長在: zhǎng/zài
+長大: zhǎng/dà
+長女: zhǎng/nǚ
+長姊: zhǎng/zǐ
+長子: zhǎng/zǐ
+長孫: zhǎng/sūn
+長官: zhǎng/guān
+長幼: zhǎng/yòu
+長得: zhǎng/de
+長成: zhǎng/chéng
+長房: zhǎng/fáng
+長殘: zhǎng/cán
+長滿: zhǎng/mǎn
+長男: zhǎng/nán
+長相: zhǎng/xiàng
+長眼: zhǎng/yǎn
+長着: zhǎng/zhe
+長老: zhǎng/lǎo
+長者: zhǎng/zhě
+長肉: zhǎng/ròu
+長胖: zhǎng/pàng
+長膘: zhǎng/biāo
+長臉: zhǎng/liǎn
+長著: zhǎng/zhe
+長親: zhǎng/qīn
+長輩: zhǎng/bèi
+長進: zhǎng/jìn
+長開: zhǎng/kāi
+長高: zhǎng/gāo
+防長: fáng/zhǎng
+院長: yuàn/zhǎng
+隊長: duì/zhǎng
+館長: guǎn/zhǎng
+首長: shǒu/zhǎng
+乘務長: chéng/wù/zhǎng
+典獄長: diǎn/yù/zhǎng
+列車長: liè/chē/zhǎng
+副段長: fù/duàn/zhǎng
+千戶長: qiān/hù/zhǎng
+參謀長: cān/móu/zhǎng
+司務長: sī/wù/zhǎng
+執行長: zhí/xíng/zhǎng
+委員長: wěi/yuán/zhǎng
+審判長: shěn/pàn/zhǎng
+審計長: shěn/jì/zhǎng
+教務長: jiào/wù/zhǎng
+營運長: yíng/yùn/zhǎng
+理事長: lǐ/shì/zhǎng
+百夫長: bǎi/fū/zhǎng
+百戶長: bǎi/hù/zhǎng
+監獄長: jiān/yù/zhǎng
+祕書長: mì/shū/zhǎng
+秘書長: mì/shū/zhǎng
+總務長: zǒng/wù/zhǎng
+萬戶長: wàn/hù/zhǎng
+董事長: dǒng/shì/zhǎng
+行銷長: xíng/xiāo/zhǎng
+裁判長: cái/pàn/zhǎng
+護士長: hù/shì/zhǎng
+軍士長: jūn/shì/zhǎng
+里長伯: lǐ/zhǎng/bó
+長不大: zhǎng/bu/dà
+長不高: zhǎng/bu/gāo
+長公主: zhǎng/gōng/zhǔ
+長知識: zhǎng/zhī/shi
+長見識: zhǎng/jiàn/shi
+長記性: zhǎng/jì/xing
+長贅疣: zhǎng/zhuì/yóu
+靈長目: líng/zhǎng/mù
+靈長類: líng/zhǎng/lèi
+停留長智: tíng/liú/zhǎng/zhì
+傲不可長: ào/bù/kě/zhǎng
+參謀總長: cān/móu/zǒng/zhǎng
+團長期間: tuán/zhǎng/qī/jiān
+土生土長: tǔ/shēng/tǔ/zhǎng
+女長當嫁: nǚ/zhǎng/dāng/jià
+女長須嫁: nǚ/zhǎng/xū/jià
+教學相長: jiào/xué/xiāng/zhǎng
+會長期間: huì/zhǎng/qī/jiān
+根生土長: gēn/shēng/tǔ/zhǎng
+檢察總長: jiǎn/chá/zǒng/zhǎng
+此消彼長: cǐ/xiāo/bǐ/zhǎng
+水長船高: shuǐ/zhǎng/chuán/gāo
+漸不可長: jiàn/bù/kě/zhǎng
+潛滋暗長: qián/zī/àn/zhǎng
+草長鶯飛: cǎo/zhǎng/yīng/fēi
+軍長期間: jūn/zhǎng/qī/jiān
+輔世長民: fǔ/shì/zhǎng/mín
+部長期間: bù/zhǎng/qī/jiān
+長什麼樣: zhǎng/shén/me/yàng
+長傲飾非: zhǎng/ào/shì/fēi
+長年三老: zhǎng/nián/sān/lǎo
+長虺成蛇: zhǎng/huǐ/chéng/shé
+長點心眼: zhǎng/diǎn/xīn/yǎn
+鶯飛草長: yīng/fēi/cǎo/zhǎng
+此風不可長: cǐ/fēng/bù/kě/zhǎng
+
 # ==== 长（既定 cháng）
 # 长 cháng
 长处: cháng/chù
@@ -442,19 +676,53 @@
 长短: cháng/duǎn
 长话: cháng/huà
 专长在: zhuān/cháng/zài
+久保长: jiǔ/bǎo/cháng
 保长期: bǎo/cháng/qī
 全长在: quán/cháng/zài
+军长征: jūn/cháng/zhēng
+军长期: jūn/cháng/qī
+取所长: qǔ/suǒ/cháng
 周长在: zhōu/cháng/zài
+学长崎: xué/cháng/qí
+学长征: xué/cháng/zhēng
+局长途: jú/cháng/tú
+州长乐: zhōu/cháng/lè
+州长岛: zhōu/cháng/dǎo
 州长江: zhōu/cháng/jiāng
+州长洲: zhōu/cháng/zhōu
+年长城: nián/cháng/chéng
+年长度: nián/cháng/dù
+年长征: nián/cháng/zhēng
+年长春: nián/cháng/chūn
+年长期: nián/cháng/qī
+年长篇: nián/cháng/piān
+年长野: nián/cháng/yě
 擅长在: shàn/cháng/zài
+擅长大: shàn/cháng/dà
+擅长肉: shàn/cháng/ròu
 时长在: shí/cháng/zài
+显所长: xiǎn/suǒ/cháng
+最长者: zuì/cháng/zhě
+机长期: jī/cháng/qī
 波长在: bō/cháng/zài
 特长在: tè/cháng/zài
+班长途: bān/cháng/tú
 确保长: què/bǎo/cháng
 组长度: zǔ/cháng/dù
+船长崎: chuán/cháng/qí
+部长期: bù/cháng/qī
 部长江: bù/cháng/jiāng
+部长片: bù/cháng/piàn
+部长篇: bù/cháng/piān
+长大约: cháng/dà/yuē
 长大衣: cháng/dà/yī
 长相思: cháng/xiāng/sī
+队长春: duì/cháng/chūn
+院长春: yuàn/cháng/chūn
+院长达: yuàn/cháng/dá
+京师长安: jīng/shī/cháng/ān
+协议长期: xié/yì/cháng/qī
+长不大于: cháng/bù/dà/yú
 长相厮守: cháng/xiāng/sī/shǒu
 # 长 zhǎng
 乡长: xiāng/zhǎng
@@ -604,9 +872,12 @@
 长见识: zhǎng/jiàn/shi
 长记性: zhǎng/jì/xing
 长赘疣: zhǎng/zhuì/yóu
+会长期间: huì/zhǎng/qī/jiān
 停留长智: tíng/liú/zhǎng/zhì
 傲不可长: ào/bù/kě/zhǎng
+军长期间: jūn/zhǎng/qī/jiān
 参谋总长: cān/móu/zǒng/zhǎng
+团长期间: tuán/zhǎng/qī/jiān
 土生土长: tǔ/shēng/tǔ/zhǎng
 女长当嫁: nǚ/zhǎng/dāng/jià
 女长须嫁: nǚ/zhǎng/xū/jià
@@ -620,6 +891,7 @@
 草长莺飞: cǎo/zhǎng/yīng/fēi
 莺飞草长: yīng/fēi/cǎo/zhǎng
 辅世长民: fǔ/shì/zhǎng/mín
+部长期间: bù/zhǎng/qī/jiān
 长什么样: zhǎng/shén/me/yàng
 长傲饰非: zhǎng/ào/shì/fēi
 长年三老: zhǎng/nián/sān/lǎo
@@ -686,6 +958,15 @@
 称愿: chèn/yuàn
 称职: chèn/zhí
 
+# ==== 成（既定 chéng）
+# 成 chéng
+成長條: chéng/cháng/tiáo
+成长条: chéng/cháng/tiáo
+完成長篇: wán/chéng/cháng/piān
+完成长篇: wán/chéng/cháng/piān
+成長方形: chéng/cháng/fāng/xíng
+成长方形: chéng/cháng/fāng/xíng
+
 # ==== 承（既定 chéng）
 # 承 chéng
 承载: chéng/zài
@@ -715,6 +996,11 @@
 # ==== 出（既定 chū）
 # 出 chu
 豁出去: huō/chu/qu
+
+# ==== 處（既定 chǔ）
+# 處 chù
+處長: chù/zhǎng
+處長江: chù/cháng/jiāng
 
 # ==== 处（既定 chù）
 # 处 chù
@@ -832,6 +1118,19 @@
 伺瑕抵隙: sì/xiá/dǐ/xì
 掎挈伺诈: jǐ/qiè/sì/zhà
 黄雀伺蝉: huáng/què/sì/chán
+
+# ==== 次（既定 cì）
+# 次 cì
+次長期: cì/cháng/qī
+次長沙: cì/cháng/shā
+次長談: cì/cháng/tán
+次長途: cì/cháng/tú
+次长期: cì/cháng/qī
+次长沙: cì/cháng/shā
+次长谈: cì/cháng/tán
+次长途: cì/cháng/tú
+次長時間: cì/cháng/shí/jiān
+次长时间: cì/cháng/shí/jiān
 
 # ==== 寸（既定 cùn）
 # 寸 cun
@@ -959,7 +1258,20 @@
 
 # ==== 道（既定 dào）
 # 道 dào
+短道長: duǎn/dào/cháng
+短道长: duǎn/dào/cháng
+道長城: dào/cháng/chéng
+道長度: dào/cháng/dù
+道長期: dào/cháng/qī
+道長約: dào/cháng/yuē
+道长城: dào/cháng/chéng
 道长度: dào/cháng/dù
+道长期: dào/cháng/qī
+道长约: dào/cháng/yuē
+道長爭短: dào/cháng/zhēng/duǎn
+道長論短: dào/cháng/lùn/duǎn
+道长争短: dào/cháng/zhēng/duǎn
+道长论短: dào/cháng/lùn/duǎn
 
 # ==== 得（既定 dé）
 # 得 dé
@@ -975,6 +1287,8 @@
 舍得: shě/de
 认得: rèn/de
 犯得着: fàn/de/zháo
+長得多: cháng/de/duō
+长得多: cháng/de/duō
 靠得住: kào/de/zhù
 
 # ==== 的（既定 de）
@@ -1145,6 +1459,10 @@
 # ==== 对（既定 duì）
 # 对 duì
 对调: duì/diào
+
+# ==== 隊（既定 duì）
+# 隊 duì
+隊長春: duì/cháng/chūn
 
 # ==== 躲（既定 duǒ）
 # 躲 duǒ
@@ -1325,6 +1643,8 @@
 瓜葛: guā/gé
 # 葛 gě
 诸葛: zhū/gě
+省長葛: shěng/cháng/gě
+省长葛: shěng/cháng/gě
 
 # ==== 个（既定 gè）
 # 个 gè
@@ -1374,6 +1694,11 @@
 # 供 gòng
 自供: zì/gòng
 香花供养: xiāng/huā/gòng/yǎng
+
+# ==== 公（既定 gōng）
+# 公 gōng
+公司長: gōng/sī/cháng
+公司长: gōng/sī/cháng
 
 # ==== 佝（既定 gōu）
 # 佝 kòu
@@ -1663,6 +1988,16 @@
 回旋: huí/xuán
 回答: huí/dá
 
+# ==== 会（既定 huì）
+# 会 huì
+会长春: huì/cháng/chūn
+会长期: huì/cháng/qī
+
+# ==== 會（既定 huì）
+# 會 huì
+會長春: huì/cháng/chūn
+會長期: huì/cháng/qī
+
 # ==== 豁（既定 huō）
 # 豁 huō
 豁口: huō/kǒu
@@ -1706,6 +2041,22 @@
 # ==== 家（既定 jiā）
 # 家 jiā
 家畜: jiā/chù
+家長達: jiā/cháng/dá
+家长达: jiā/cháng/dá
+国家长期: guó/jiā/cháng/qī
+国家长远: guó/jiā/cháng/yuǎn
+國家長期: guó/jiā/cháng/qī
+國家長遠: guó/jiā/cháng/yuǎn
+家長家短: jiā/cháng/jiā/duǎn
+家長禮短: jiā/cháng/lǐ/duǎn
+家長裏短: jiā/cháng/lǐ/duǎn
+家長裡短: jiā/cháng/lǐ/duǎn
+家長里短: jiā/cháng/lǐ/duǎn
+家长家短: jiā/cháng/jiā/duǎn
+家长礼短: jiā/cháng/lǐ/duǎn
+家长里短: jiā/cháng/lǐ/duǎn
+东家长西家短: dōng/jiā/cháng/xī/jiā/duǎn
+東家長西家短: dōng/jiā/cháng/xī/jiā/duǎn
 
 # ==== 假（既定 jiǎ）
 # 假 jiǎ
@@ -1825,6 +2176,10 @@
 教练: jiào/liàn
 教育: jiào/yù
 教训: jiào/xùn
+教長期: jiào/cháng/qī
+教長達: jiào/cháng/dá
+教长期: jiào/cháng/qī
+教长达: jiào/cháng/dá
 教学生产: jiào/xué/shēng/chǎn
 教学生动: jiào/xué/shēng/dòng
 教学生态: jiào/xué/shēng/tài
@@ -1923,6 +2278,10 @@
 # ==== 沮（既定 jǔ）
 # 沮 jǔ
 沮丧: jǔ/sàng
+
+# ==== 舉（既定 jǔ）
+# 舉 jǔ
+舉行長: jǔ/xíng/cháng
 
 # ==== 据（既定 jù）
 # 据 jù
@@ -2159,6 +2518,11 @@
 # 快 kuài
 快乐: kuài/lè
 
+# ==== 拉（既定 lā）
+# 拉 lā
+拉長臉: lā/cháng/liǎn
+拉长脸: lā/cháng/liǎn
+
 # ==== 劳（既定 láo）
 # 劳 láo
 劳累: láo/lèi
@@ -2279,6 +2643,7 @@
 
 # ==== 列（既定 liè）
 # 列 liè
+列車長度: liè/chē/cháng/dù
 列车长度: liè/chē/cháng/dù
 
 # ==== 笼（既定 lóng）
@@ -2286,6 +2651,11 @@
 笼络: lǒng/luò
 笼统: lǒng/tǒng
 笼罩: lǒng/zhào
+
+# ==== 路（既定 lù）
+# 路 lù
+路局長春: lù/jú/cháng/chūn
+路局长春: lù/jú/cháng/chūn
 
 # ==== 露（既定 lù）
 # 露 lù
@@ -2343,6 +2713,7 @@
 
 # ==== 盟（既定 méng）
 # 盟 méng
+盟長期: méng/cháng/qī
 盟长期: méng/cháng/qī
 
 # ==== 蒙（既定 méng）
@@ -2474,6 +2845,11 @@
 # 弄 nong
 卖弄: mài/nong
 
+# ==== 排（既定 pái）
+# 排 pái
+排長龍: pái/cháng/lóng
+排长龙: pái/cháng/lóng
+
 # ==== 刨（既定 páo）
 # 刨 páo
 刨梢: páo/shāo
@@ -2540,6 +2916,7 @@
 
 # ==== 其（既定 qí）
 # 其 qí
+其所長: qí/suǒ/cháng
 其所长: qí/suǒ/cháng
 
 # ==== 奇（既定 qí）
@@ -2685,6 +3062,17 @@
 # ==== 区（既定 qū）
 # 区 qū
 区分: qū/fēn
+区长安: qū/cháng/ān
+区长江: qū/cháng/jiāng
+区长洲: qū/cháng/zhōu
+区长达: qū/cháng/dá
+
+# ==== 區（既定 qū）
+# 區 qū
+區長安: qū/cháng/ān
+區長江: qū/cháng/jiāng
+區長洲: qū/cháng/zhōu
+區長達: qū/cháng/dá
 
 # ==== 曲（既定 qū）
 # 曲 qū
@@ -2760,6 +3148,7 @@
 # 人 rén
 人和: rén/hé
 人称: rén/chēng
+人生長短: rén/shēng/cháng/duǎn
 人生长短: rén/shēng/cháng/duǎn
 
 # ==== 若（既定 ruò）
@@ -2918,6 +3307,7 @@
 
 # ==== 身（既定 shēn）
 # 身 shēn
+身長在: shēn/cháng/zài
 身长在: shēn/cháng/zài
 
 # ==== 牲（既定 shēng）
@@ -2936,6 +3326,14 @@
 省城: shěng/chéng
 省心: shěng/xīn
 省略号: shěng/lüè/hào
+省長春: shěng/cháng/chūn
+省長沙: shěng/cháng/shā
+省长春: shěng/cháng/chūn
+省长沙: shěng/cháng/shā
+省長治市: shěng/cháng/zhì/shì
+省長治縣: shěng/cháng/zhì/xiàn
+省长治县: shěng/cháng/zhì/xiàn
+省长治市: shěng/cháng/zhì/shì
 # 省 xǐng
 反省: fǎn/xǐng
 省亲: xǐng/qīn
@@ -2967,6 +3365,31 @@
 # 實 shí
 實行家: shí/xíng/jiā
 
+# ==== 事（既定 shì）
+# 事 shi
+幹事長: gàn/shi/zhǎng
+
+# ==== 市（既定 shì）
+# 市 shì
+市長壽: shì/cháng/shòu
+市長樂: shì/cháng/lè
+市長汀: shì/cháng/tīng
+市长乐: shì/cháng/lè
+市长寿: shì/cháng/shòu
+市长汀: shì/cháng/tīng
+市長安區: shì/cháng/ān/qū
+市長安縣: shì/cháng/ān/xiàn
+市長寧區: shì/cháng/níng/qū
+市長清區: shì/cháng/qīng/qū
+市長興縣: shì/cháng/xīng/xiàn
+市長青園: shì/cháng/qīng/yuán
+市长兴县: shì/cháng/xīng/xiàn
+市长宁区: shì/cháng/níng/qū
+市长安区: shì/cháng/ān/qū
+市长安县: shì/cháng/ān/xiàn
+市长清区: shì/cháng/qīng/qū
+市长青园: shì/cháng/qīng/yuán
+
 # ==== 是（既定 shì）
 # 是 shì
 是的: shì/de
@@ -2981,6 +3404,8 @@
 # ==== 首（既定 shǒu）
 # 首 shǒu
 首创: shǒu/chuàng
+首長達: shǒu/cháng/dá
+首长达: shǒu/cháng/dá
 
 # ==== 数（既定 shù）
 # 数 shù
@@ -3022,6 +3447,15 @@
 # 踏 tā
 踏实: tā/shi
 
+# ==== 台（既定 tái）
+# 台 tái
+台長度: tái/cháng/dù
+台长度: tái/cháng/dù
+
+# ==== 臺（既定 tái）
+# 臺 tái
+臺長度: tái/cháng/dù
+
 # ==== 苔（既定 tái）
 # 苔 tāi
 舌苔: shé/tāi
@@ -3048,6 +3482,10 @@
 # ==== 体（既定 tǐ）
 # 体 tǐ
 体长在: tǐ/cháng/zài
+
+# ==== 體（既定 tǐ）
+# 體 tǐ
+體長在: tǐ/cháng/zài
 
 # ==== 天（既定 tiān）
 # 天 tiān
@@ -3118,6 +3556,13 @@
 # ==== 团（既定 tuán）
 # 团 tuán
 团结: tuán/jié
+团长期: tuán/cháng/qī
+集团长沙: jí/tuán/cháng/shā
+
+# ==== 團（既定 tuán）
+# 團 tuán
+團長期: tuán/cháng/qī
+集團長沙: jí/tuán/cháng/shā
 
 # ==== 拓（既定 tuò）
 # 拓 tuò
@@ -3145,6 +3590,13 @@
 瓦解: wǎ/jiě
 # 瓦 wà
 瓦刀: wà/dāo
+
+# ==== 外（既定 wài）
+# 外 wài
+外長城: wài/cháng/chéng
+外長期: wài/cháng/qī
+外长城: wài/cháng/chéng
+外长期: wài/cháng/qī
 
 # ==== 宛（既定 wǎn）
 # 宛 wǎn
@@ -3185,6 +3637,11 @@
 # 斡 wò
 斡旋: wò/xuán
 
+# ==== 西（既定 xī）
+# 西 xī
+小西行長: xiǎo/xī/xíng/cháng
+小西行长: xiǎo/xī/xíng/cháng
+
 # ==== 銑（既定 xǐ）
 # 銑 xiǎn
 銑鐵: xiǎn/tiě
@@ -3204,6 +3661,16 @@
 # ==== 鲜（既定 xiān）
 # 鲜 xiǎn
 朝鲜族: cháo/xiǎn/zú
+
+# ==== 县（既定 xiàn）
+# 县 xiàn
+县长崎: xiàn/cháng/qí
+县长野: xiàn/cháng/yě
+
+# ==== 縣（既定 xiàn）
+# 縣 xiàn
+縣長崎: xiàn/cháng/qí
+縣長野: xiàn/cháng/yě
 
 # ==== 相（既定 xiāng）
 # 相 xiāng
@@ -3264,9 +3731,21 @@
 校订: jiào/dìng
 校阅: jiào/yuè
 
+# ==== 写（既定 xiě）
+# 写 xiě
+写成长篇: xiě/chéng/cháng/piān
+
+# ==== 寫（既定 xiě）
+# 寫 xiě
+寫成長篇: xiě/chéng/cháng/piān
+
 # ==== 信（既定 xìn）
 # 信 xìn
 信号: xìn/hào
+信長在: xìn/cháng/zài
+信長成: xìn/cháng/chéng
+信长在: xìn/cháng/zài
+信长成: xìn/cháng/chéng
 
 # ==== 兴（既定 xīng）
 # 兴 xīng
@@ -3322,10 +3801,24 @@
 行踪: xíng/zōng
 行车: xíng/chē
 旅行家: lǚ/xíng/jiā
+旅行長: lǚ/xíng/cháng
 旅行长: lǚ/xíng/cháng
+行長度: xíng/cháng/dù
+行長期: xíng/cháng/qī
+行長谷: xíng/cháng/gǔ
+行長途: xíng/cháng/tú
+行長達: xíng/cháng/dá
+行长度: xíng/cháng/dù
+行长期: xíng/cháng/qī
+行长谷: xíng/cháng/gǔ
+行长达: xíng/cháng/dá
+行长途: xíng/cháng/tú
 进行长: jìn/xíng/cháng
+進行長: jìn/xíng/cháng
 飛行家: fēi/xíng/jiā
 飞行家: fēi/xíng/jiā
+行長時間: xíng/cháng/shí/jiān
+行长时间: xíng/cháng/shí/jiān
 # 行 háng
 同行: tóng/háng
 外行: wài/háng
@@ -3337,6 +3830,7 @@
 行情: háng/qíng
 行话: háng/huà
 行距: háng/jù
+行長: háng/zhǎng
 行长: háng/zhǎng
 行间: háng/jiān
 银行: yín/háng
@@ -3362,6 +3856,11 @@
 螺旋: luó/xuán
 # 旋 xuàn
 旋风: xuàn/fēng
+
+# ==== 學（既定 xué）
+# 學 xué
+學長崎: xué/cháng/qí
+學長征: xué/cháng/zhēng
 
 # ==== 血（既定 xuè）
 # 血 xuè
@@ -3486,6 +3985,7 @@
 # ==== 一（既定 yī）
 # 一 yī
 一无所长: yī/wú/suǒ/cháng
+一無所長: yī/wú/suǒ/cháng
 # 一 yì
 一哄而上: yì/hōng/ér/shàng
 
@@ -3562,6 +4062,7 @@
 
 # ==== 有（既定 yǒu）
 # 有 yǒu
+有所長: yǒu/suǒ/cháng
 有所长: yǒu/suǒ/cháng
 有的是: yǒu/de/shì
 
@@ -3869,6 +4370,11 @@
 # 主 zhǔ
 主要是: zhǔ/yào/shì
 
+# ==== 助（既定 zhù）
+# 助 zhù
+助長春: zhù/cháng/chūn
+助长春: zhù/cháng/chūn
+
 # ==== 转（既定 zhuǎn）
 # 转 zhuǎn
 周转: zhōu/zhuǎn
@@ -3916,6 +4422,10 @@
 # ==== 自（既定 zì）
 # 自 zì
 自称: zì/chēng
+
+# ==== 組（既定 zǔ）
+# 組 zǔ
+組長度: zǔ/cháng/dù
 
 # ==== 钻（既定 zuān）
 # 钻 zuān
