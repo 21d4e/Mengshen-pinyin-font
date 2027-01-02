@@ -5,12 +5,13 @@ from typing import Any
 
 import pytest
 
-from mengshen.config import FONT_REVISION, HANDWRITTEN, SERIF, FontType
+from mengshen.config import FONT_REVISION, HANDWRITTEN, SERIF, VENDOR_ID, FontType
 from mengshen.font_types import FontJson, HeadTable
 from mengshen.tables.font_metadata import (
     font_timestamp,
     name_table_for,
     raise_ascent_for_pinyin,
+    set_vendor_id,
     stamp_head,
 )
 
@@ -87,5 +88,36 @@ def test_a_table_the_template_lacks_is_not_created():
     font: FontJson = {"head": {}}
 
     raise_ascent_for_pinyin(font, 1400.0)
+
+    assert font == {"head": {}}
+
+
+def test_the_registered_vendor_id_is_tama():
+    assert VENDOR_ID == "TAMA"
+
+
+@pytest.mark.parametrize(
+    "font_type", [FontType.SERIF, FontType.HANDWRITTEN, FontType.SANS]
+)
+def test_a_builtin_style_is_marked_with_the_vendor_id(font_type):
+    font: FontJson = {"OS_2": {"achVendID": "ADBE", "usWinAscent": 880}}
+
+    set_vendor_id(font, font_type)
+
+    assert font == {"OS_2": {"achVendID": "TAMA", "usWinAscent": 880}}
+
+
+def test_a_font_studio_font_keeps_the_vendor_of_its_source():
+    font: FontJson = {"OS_2": {"achVendID": "ABCD"}}
+
+    set_vendor_id(font, FontType.CUSTOM)
+
+    assert font == {"OS_2": {"achVendID": "ABCD"}}
+
+
+def test_no_os2_table_is_created_for_the_vendor_id():
+    font: FontJson = {"head": {}}
+
+    set_vendor_id(font, FontType.SERIF)
 
     assert font == {"head": {}}

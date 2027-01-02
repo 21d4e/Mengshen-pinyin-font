@@ -2,7 +2,7 @@
 
 from datetime import UTC, datetime
 
-from ..config import FONT_REVISION, FontType, style_of
+from ..config import FONT_REVISION, VENDOR_ID, FontType, style_of
 from ..font_types import FontJson, HeadTable, NameTable
 
 # A font counts time in seconds from this moment, not from 1970.
@@ -43,3 +43,16 @@ def raise_ascent_for_pinyin(font_data: FontJson, height_with_pinyin: float) -> N
     os2 = font_data.get("OS_2", {})
     if "usWinAscent" in os2:
         os2["usWinAscent"] = height_with_pinyin
+
+
+def set_vendor_id(font_data: FontJson, font_type: FontType) -> None:
+    """Mark a built-in style with the registered vendor ID.
+
+    A Font Studio font keeps the vendor ID of its source font, since its
+    outlines are someone else's. A template without an OS/2 table gets none.
+    """
+    if font_type is FontType.CUSTOM:
+        return
+    os2 = font_data.get("OS_2")
+    if os2 is not None:
+        os2["achVendID"] = VENDOR_ID
